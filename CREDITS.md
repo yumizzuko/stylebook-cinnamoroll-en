@@ -2,7 +2,7 @@
 
 ## Project
 
-**yamizzuko** — project lead.
+**yumizzuko** — project lead (also known as yamizzuko, yumi, yami and yamzz).
 
 * **Text hunting**: finding where the game keeps each piece of Japanese text.
 * **All graphical changes**: every label, button, banner, stamp, member card

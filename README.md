@@ -117,7 +117,7 @@ lines that read stiffly before they went into the build 🧸ྀི
 
 ## credits ꩜
 
-**yumizzuko (me)** — project lead: text hunting, testing in melonDS, English editing
+**yumizzuko (me)** — also known as yamizzuko, yumi, yami and yamzz — project lead: text hunting, testing in melonDS, English editing
 and proof-reading (wording, syntax and a smoother read), translation decisions,
 and every graphical change. Each label, button, banner, stamp, member
 card and help page whose text is baked into the game's images was repainted by
