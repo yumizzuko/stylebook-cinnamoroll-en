@@ -33,7 +33,7 @@ stylebook_en.xdelta      xdelta3 patch (147 KB)
    xdelta3 -d -s "Style Book - Cinnamoroll (Japan).nds" stylebook_en.xdelta "Style Book - Cinnamoroll (EN).nds"
    ```
 
-3. the result must be `16,777,216` bytes with sha1 `d93df5b6e3ee83d22158d97adbf18db9bfe9b736`.
+3. the result must be `16,777,216` bytes with sha1 `7423232c479c182a665084587e4e9267350b2fe9`.
 
 see [`PATCHING.md`](PATCHING.md) for a slower walkthrough with the GUI option ꩜
 

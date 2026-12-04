@@ -19,7 +19,7 @@ OUT = os.path.join(ROOT, "work", "out", "verify_patch.nds")
 XDELTA = os.path.join(ROOT, "work", "bin", "xdelta3-3.1.0-x86_64.exe")
 
 CLEAN_SHA1 = "0d6303819b4ce160fc4a2f608f89bd2ae4d4faa8"
-BUILT_SHA1 = "d93df5b6e3ee83d22158d97adbf18db9bfe9b736"
+BUILT_SHA1 = "7423232c479c182a665084587e4e9267350b2fe9"
 
 
 def sha1(path):

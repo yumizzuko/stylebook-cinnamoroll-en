@@ -11519,9 +11519,10 @@ shop item,item 58 foods07 / list name,サンデ－,SUNDAE,translated,4,item reco
 shop item,item 59 foods08 / description,"みんなの
 だいスキな
 あま～い
-ド－ナツです","Sweet
-fave
-donut.",translated,4+5+4+6,item record field; max 8 cells per line
+ド－ナツです","A sweet
+donut
+everyone
+loves!",translated,4+5+4+6,item record field; max 8 cells per line
 shop item,item 59 foods08 / detail name,ド－ナツ,DONUT,translated,4,item record field; max 8 cells per line
 shop item,item 59 foods08 / list name,ド－ナツ,DONUT,translated,4,item record field; max 13 cells per line
 shop item,item 60 foods09 / description,"ラッキ－な
@@ -11674,9 +11675,9 @@ speech bubble,arm9:0x08FDBC,"スマイルポイントが
 points for
 this one!",translated,9+8+8,relocated bubble; max 12 cells per line
 speech bubble,arm9:0x08FDF4,"これいじょう
-ゲットできません！","No more
-of these,
-sorry!",translated,6+9,relocated bubble; max 12 cells per line
+ゲットできません！","You already
+have that
+item!",translated,6+9,relocated bubble; max 12 cells per line
 speech bubble,arm9:0x08FE70,"自分のプロフィ－ルと
 友だちのプロフィ－ルを
 見ることができるよ！","See your own
@@ -11691,7 +11692,7 @@ speech bubble,arm9:0x08FF4C,"にっきの
 コーナーだよ！","Your diary
 corner!",translated,4+7,relocated bubble; max 12 cells per line
 speech bubble,arm9:0x08FF64,"にっきは１日に
-１回しかかけませんよ","One diary
+１回しかかけませんよ","One entry
 a day!",translated,7+10,relocated bubble; max 12 cells per line
 speech bubble,arm9:0x0900B8,１ページ目をかこう！,"Write page
 1!",translated,10,relocated bubble; max 12 cells per line
