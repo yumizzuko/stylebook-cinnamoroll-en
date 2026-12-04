@@ -73,6 +73,17 @@ in [`WORKSPACE.md`](WORKSPACE.md).
 | HELP tutorial images (from 007 to 025...) | not translated (in progress) |
 | ... and probably more (especially all of the Wireless DS Connection dialogue) | _still gotta figure it out_ |
 
+## what remains and will remain unchanged ꩜
+
+some things are left Japanese on purpose — they are not bugs and they will not
+change in later releases:
+
+| Item | Why it stays |
+|---|---|
+| Voice clips, music and sound effects | all audio is untouched: the Japanese voice clips, the background music and every jingle stay exactly as shipped |
+| The yen sign (`円`) | money amounts still use the Japanese `円` mark instead of `¥` |
+| The game's original logo | the *Style Book - Cinnamoroll* logo on the starting screen is kept exactly as it is, not repainted |
+
 ## help review the English ! ꩜
 
 this translation has not been checked by a native speaker, and it is **greatly
