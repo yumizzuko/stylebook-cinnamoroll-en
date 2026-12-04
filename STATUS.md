@@ -19,7 +19,8 @@
   yet, so those labels stay Japanese.
 * **Money book units.** `%d万` and `%d億` are format strings the code reads in
   place and they still print Japanese units; the carry-over row (`くりこしきん`)
-  is untranslated for the same reason.
+  and twelve `円` labels (`0x8FA9C`-`0x8FAC8`) are untranslated for the same
+  reason.
 * **Schedule header numbers.** The month view prints `12` and the day view `12/4`
   above the bubble on their own line. That number comes from a formatter inside
   the ARM9 code rather than a translatable string, so it stays. The bubble text
@@ -34,8 +35,8 @@
 * **Stamps.** Six of the ten stamp tiles are repainted; the rest keep their
   Japanese kana.
 * **Holiday names.** The calendar's holiday labels are still Japanese.
-* **132 diary comments.** The sixth column of each `commentNN.csv` is stored
-  without quotes, and `tools/comment_csv.py` only rewrites quoted fields, so
-  those cells stay Japanese. They also have no English entry yet. See
-  `translation/README.md`; `translation/japanese_strings.csv` lists them with
-  `status = untranslated`.
+* **132 diary comments.** 132 non-empty cells (131 in the sixth column, plus
+  `comment03.csv` row 34 column 2) are stored without quotes, and
+  `tools/comment_csv.py` only rewrites quoted fields, so those cells stay
+  Japanese. They also have no English entry yet. See `translation/README.md`;
+  `translation/japanese_strings.csv` lists them with `status = untranslated`.
