@@ -74,7 +74,9 @@ LEVELS = [(0x94750, "セレブレベル", "CELEB LEVEL"),
 # name is not a string: it is baked into prof_05's art and is erased there.
 # Names stop at 7 letters: the value is drawn from x 56 in a box about 125 px
 # wide, and a fullwidth glyph is 16 px, so eight letters already reach the rim.
-# The three signs whose Latin name is longer use the classical description.
+# The three signs whose Latin name is longer than the box use the shortened
+# name (first letters plus a full stop), not a description: AQUAR. / SAGIT. /
+# CAPRI.
 ZODIAC = [
     (0x91708, 0x91398, "おひつじ", "ARIES"),
     (0x9170C, 0x9133C, "おうし", "TAURUS"),
@@ -84,9 +86,9 @@ ZODIAC = [
     (0x9171C, 0x9136C, "おとめ", "VIRGO"),
     (0x91720, 0x913D4, "てんびん", "LIBRA"),
     (0x91724, 0x9135C, "さそり", "SCORPIO"),
-    (0x91728, 0x912E4, "いて", "ARCHER"),
-    (0x9172C, 0x91334, "やぎ", "GOAT"),
-    (0x91730, 0x913E0, "みずがめ", "PITCHER"),
+    (0x91728, 0x912E4, "いて", "SAGIT."),
+    (0x9172C, 0x91334, "やぎ", "CAPRI."),
+    (0x91730, 0x913E0, "みずがめ", "AQUAR."),
     (0x91734, 0x9131C, "うお", "PISCES"),
 ]
 
