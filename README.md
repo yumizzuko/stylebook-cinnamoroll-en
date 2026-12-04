@@ -45,6 +45,15 @@ Things left in Japanese and known limitations are tracked in
 mechanisms, the data tables, the painting rules and the gotchas — is written up
 in [`WORKSPACE.md`](WORKSPACE.md).
 
+## Help review the English
+
+This translation has not been checked by a native speaker, and it is **greatly
+encouraged** that a native or genuinely skilled Japanese speaker reads back
+through it. If a line sounds off, choppy or just unlike something a person
+would say, please open an issue or a pull request — both accuracy and the way
+the English reads are fair game, and the build verifies that a replacement still
+fits its box before it can be merged.
+
 ## Build it yourself
 
 Everything is rebuilt from the clean ROM by one script, which also writes the
@@ -73,10 +82,26 @@ What each tool does:
 `extracted/` (the unpacked ROM) is not in the repository — regenerating it is a
 local step, and it contains retail data.
 
+## Where the translation comes from
+
+The Japanese was read straight out of the game — the Shift-JIS strings in ARM9,
+the `commentNN.csv` friend messages and the text painted into the help pages —
+and translated by the AI agent from its own knowledge of Japanese. No
+machine-translation service, no pre-existing fan translation and no script dump
+from elsewhere was used, and no online dictionary was queried while writing it:
+the readings come from the model's trained language knowledge, with the game's
+own context (who is speaking, which screen, which kana are used) settling the
+ambiguous cases.
+
+That is also why the review call above matters. Afterwards **yamizzuko** went over
+the English: proof-reading, adjusting wording, repairing syntax and smoothing
+lines that read stiffly before they went into the build.
+
 ## Credits
 
-**yamizzuko** — project lead: text hunting, testing in melonDS, translation
-decisions, and every graphical change. Each label, button, banner, stamp, member
+**yamizzuko** — project lead: text hunting, testing in melonDS, English editing
+and proof-reading (wording, syntax and a smoother read), translation decisions,
+and every graphical change. Each label, button, banner, stamp, member
 card and help page whose text is baked into the game's images was repainted by
 hand in **IbisPaint**.
 
