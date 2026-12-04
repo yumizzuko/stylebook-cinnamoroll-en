@@ -190,7 +190,7 @@ the built ROM and confirms each rewritten pointer resolves to the English text.
 xdelta3 -f -e -9 -B 33554432 -s "Style Book - Cinnamoroll (Japan).nds" \
         stylebook_en_demo.nds stylebook_en.xdelta
 xdelta3 -f -d -s "Style Book - Cinnamoroll (Japan).nds" \
-        stylebook_en.xdelta patched.nds        # sha1 dac06a30… when it matches
+        stylebook_en.xdelta patched.nds        # sha1 453790d5… when it matches
 ```
 
 The patch is ~147 KB even though 15 M bytes differ: the build re-packs the
