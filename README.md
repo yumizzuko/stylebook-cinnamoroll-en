@@ -1,18 +1,24 @@
+⢀⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡀
+⢇⠈⠑⠄⣀⠀⠀⠀⠀⠀⠀⠀⣀⠠⠊⠁⡸
+⢨⡑⠀⠀⠀⢉⡐⢆⠀⡠⢂⡉⠀⠀⠀⢊⡅
+⠀⠘⠭⢀⡄⢣⡤⠜⠀⠡⢤⡞⢠⡀⠭⠃⠀
+⠀⠀⠀⠀⠉⠁⠀⠀⠀⠀⠀⠈⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+
 # 🪽 Style Book - Cinnamoroll / スタイルブック ～シナモロール～ — English fan translation 🪽
 
-An English translation of **Style Book - Cinnamoroll** - a Japanese-only release now available for all in English, delivered as an
+an English translation of **Style Book - Cinnamoroll** - a Japanese-only release now available for all in English, delivered as an
 xdelta patch that is applied to your own copy of the retail Japanese ROM ! ꒰১  ິ໒꒱
 
 > This repository contains **no ROM data**. You need to supply the Japanese ROM
 > yourself. If you do not own a cartridge you cannot legally obtain one from us.
 
-## Patch it
+## patch it ꩜
 
 ```
 stylebook_en.xdelta      xdelta3 patch (147 KB)
 ```
 
-1. Get the Japanese ROM:
+1. get the Japanese ROM:
    - name: `Style Book - Cinnamoroll (Japan).nds`
    - size: `16,777,216` bytes
    - format: **decrypted**
@@ -22,22 +28,22 @@ stylebook_en.xdelta      xdelta3 patch (147 KB)
    The No-Intro set lists this game twice. Use the **decrypted** dump above.
    The encrypted dump (`1e01a6e3171625daa3c21afac4780cabfc3892af`) is a different
    file and the patch will refuse it.
-2. Apply the patch. Easiest is **Delta Patcher**, a free GUI with xdelta3 built
+2. apply the patch. easiest way is **Delta Patcher**, a free GUI with xdelta3 built
    in (<https://github.com/marco-calautti/DeltaPatcher/releases>): pick the ROM
    as *Original file*, `stylebook_en.xdelta` as *XDelta patch*, choose an output
    name and click **Apply patch**. Android users can use **UniPatcher**.
 
-   Or install `xdelta3` (<https://github.com/jmacd/xdelta-gpl/releases>) and run:
+   or install `xdelta3` (<https://github.com/jmacd/xdelta-gpl/releases>) and run:
 
    ```bash
    xdelta3 -d -s "Style Book - Cinnamoroll (Japan).nds" stylebook_en.xdelta "Style Book - Cinnamoroll (EN).nds"
    ```
 
-3. The result must be `16,777,216` bytes with sha1 `dac06a303ce85e90deb9ee526959fbc6e483fc7d`.
+3. the result must be `16,777,216` bytes with sha1 `dac06a303ce85e90deb9ee526959fbc6e483fc7d`.
 
-See [`PATCHING.md`](PATCHING.md) for a slower walkthrough with the GUI option.
+see [`PATCHING.md`](PATCHING.md) for a slower walkthrough with the GUI option ꩜
 
-## What is translated
+## what is translated ꩜
 
 | Area | State |
 |---|---|
@@ -61,18 +67,18 @@ item-name width and the speckle on some help pages), is listed in
 mechanisms, the data tables, the painting rules and the gotchas — is written up
 in [`WORKSPACE.md`](WORKSPACE.md).
 
-## Help review the English
+## help review the English ! ꩜
 
-This translation has not been checked by a native speaker, and it is **greatly
+this translation has not been checked by a native speaker, and it is **greatly
 encouraged** that a native or genuinely skilled Japanese speaker reads back
-through it. If a line sounds off, choppy or just unlike something a person
+through it. if a line sounds off, choppy or just unlike something a person
 would say, please open an issue or a pull request — both accuracy and the way
 the English reads are fair game, and the build verifies that a replacement still
-fits its box before it can be merged.
+fits its box before it can be merged ! ໒꒰ྀིᵔ ᵕ ᵔ ꒱ྀི১
 
-## Build it yourself
+## build it yourself ꩜
 
-Everything is rebuilt from the clean ROM by one script, which also writes the
+everything is rebuilt from the clean ROM by one script, which also writes the
 hand-painted PNGs back into the ROM's tiles:
 
 ```bash
@@ -80,10 +86,10 @@ python -m pip install -r requirements.txt
 python tools/build_demo.py        # writes work/out/stylebook_en_demo.nds
 ```
 
-The build prints `file sizes unchanged: True` and `verify: OK` when the result is
+the build prints `file sizes unchanged: True` and `verify: OK` when the result is
 sound; every edited file keeps its original size.
 
-What each tool does:
+what each tool does:
 
 | Path | Purpose |
 |---|---|
@@ -98,24 +104,24 @@ What each tool does:
 `extracted/` (the unpacked ROM) is not in the repository — regenerating it is a
 local step, and it contains retail data.
 
-## Where the translation comes from
+## where the translation comes from ꩜
 
-The Japanese was read straight out of the game — the Shift-JIS strings in ARM9,
+the Japanese was read straight out of the game — the Shift-JIS strings in ARM9,
 the `commentNN.csv` friend messages and the text painted into the help pages —
-and translated by the AI agent from its own knowledge of Japanese. No
+and translated by the AI agent from its own knowledge of Japanese. no
 machine-translation service, no pre-existing fan translation and no script dump
 from elsewhere was used, and no online dictionary was queried while writing it:
 the readings come from the model's trained language knowledge, with the game's
 own context (who is speaking, which screen, which kana are used) settling the
 ambiguous cases.
 
-That is also why the review call above matters. Afterwards **yamizzuko** went over
+that is also why the review call above matters. afterwards **I (yumizzuko)** went over
 the English: proof-reading, adjusting wording, repairing syntax and smoothing
-lines that read stiffly before they went into the build.
+lines that read stiffly before they went into the build 🧸ྀི
 
-## Credits
+## credits ꩜
 
-**yamizzuko (me)** — project lead: text hunting, testing in melonDS, English editing
+**yumizzuko (me)** — project lead: text hunting, testing in melonDS, English editing
 and proof-reading (wording, syntax and a smoother read), translation decisions,
 and every graphical change. Each label, button, banner, stamp, member
 card and help page whose text is baked into the game's images was repainted by
@@ -125,14 +131,30 @@ hand in **IbisPaint**.
 of the code, the English text, the build and this documentation, written with
 free tools available online.
 
-The build stands on other people's work — ndspy, Pillow, xdelta3, dsd, Capstone,
+the build stands on other people's work — ndspy, Pillow, xdelta3, dsd, Capstone,
 Python, melonDS and IbisPaint are credited with their authors and licenses in
 [`CREDITS.md`](CREDITS.md), together with the game's copyright notice.
 
-## Legal
+## legal ꩜
 
 Fan translation, non-commercial, no ROM included. *Style Book - Cinnamoroll* and
 all of its characters and artwork belong to Sanrio and the game's developers and
 publishers. The source code of the translation tools is MIT licensed (see
 `LICENSE`); the translated text and repainted art are shared for use with a
 legally owned copy of the game only. Full attributions are in [`CREDITS.md`](CREDITS.md).
+
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⣤⡤⠤⠤⠤⣤⣄⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡤⠞⠋⠁⠀⠀⠀⠀⠀⠀⠀⠉⠛⢦⣤⠶⠦⣤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⢀⣴⠞⢋⡽⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠃⠀⠀⠙⢶⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⣰⠟⠁⠀⠘⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢰⡀⠀⠀⠉⠓⠦⣤⣤⣤⣤⣤⣤⣄⣀⠀⠀⠀
+⠀⠀⠀⠀⣠⠞⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣴⣷⡄⠀⠀⢻⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠻⣆⠀
+⠀⠀⣠⠞⠁⠀⠀⣀⣠⣏⡀⠀⢠⣶⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠹⠿⡃⠀⠀⠀⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⡆
+⢀⡞⠁⠀⣠⠶⠛⠉⠉⠉⠙⢦⡸⣿⡿⠀⠀⠀⡄⢀⣀⣀⡶⠀⠀⠀⢀⡄⣀⠀⣢⠟⢦⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⠃
+⡞⠀⠀⠸⠁⠀⠀⠀⠀⠀⠀⠀⢳⢀⣠⠀⠀⠀⠉⠉⠀⠀⣀⠀⠀⠀⢀⣠⡴⠞⠁⠀⠀⠈⠓⠦⣄⣀⠀⠀⠀⠀⣀⣤⠞⠁⠀
+⣧⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣼⠀⠁⠀⢀⣀⣀⡴⠋⢻⡉⠙⠾⡟⢿⣅⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠉⠙⠛⠉⠉⠀⠀⠀⠀
+⠘⣦⡀⠀⠀⠀⠀⠀⠀⣀⣤⠞⢉⣹⣯⣍⣿⠉⠟⠀⠀⣸⠳⣄⡀⠀⠀⠙⢧⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠈⠙⠒⠒⠒⠒⠚⠋⠁⠀⡴⠋⢀⡀⢠⡇⠀⠀⠀⠀⠃⠀⠀⠀⠀⠀⢀⡾⠋⢻⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⡇⠀⢸⡀⠸⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠀⠀⢠⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⣇⠀⠀⠉⠋⠻⣄⠀⠀⠀⠀⠀⣀⣠⣴⠞⠋⠳⠶⠞⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠳⠦⢤⠤⠶⠋⠙⠳⣆⣀⣈⡿⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
