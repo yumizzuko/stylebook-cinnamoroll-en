@@ -70,7 +70,7 @@ ROWS = [
     ("foods05", "PUDDING", "CUSTARD", "Yummy|custard|pudding."),
     ("foods06", "PETIT CAKE", "PETIT|CAKE", "A tiny|cake for|a snack."),
     ("foods07", "SUNDAE", "SUNDAE", "Ice|cream and|cream on|top."),
-("foods08", "DONUT", "DONUT", "A sweet|donut|everyone|loves!"),
+("foods08", "DONUT", "DONUT", "the fav|sweet|everyone|loves!"),
     ("foods09", "LUCKY COOKIE", "LUCKY|COOKIE", "A lucky|legend|cookie."),
     ("fuku", "GIFT BAG", "GIFT BAG", "A bag of|goodies."),
     ("fuku", "GIFT BAG", "GIFT BAG", "First|sale bag."),

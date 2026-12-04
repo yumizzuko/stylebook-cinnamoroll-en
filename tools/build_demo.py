@@ -33,17 +33,16 @@ DIALOG_PTR_ARM9 = 0x2088364
 DIALOG_STR_ARM9 = 0x2088CCC
 DIALOG_EN = "You will lose\nall you wrote.\nTap Back once\nto confirm."
 
-# --- the member card's level name ------------------------------------------
-# The card prints the player's level from a pointer table at ARM9 0x94810
-# (RAM 0x02094810); entry 0 is ポップレベル, the level a new card shows.  Only
-# that entry is translated - the other ten ranks would need the same move.
+# --- the member card's level names -----------------------------------------
+# The card prints the player's rank from an 11-entry pointer table at ARM9
+# 0x94810 (RAM 0x02094810); entry 0 is ポップレベル, the rank a new card shows.
+# Ranks are drawn through the same Shift-JIS converter as the bubbles, so plain
+# ASCII comes out as the previous glyph repeated: every rank is relocated into
+# the text block as fullwidth English, one pointer each, exactly like the
+# bubbles.  Names stay within 11 fullwidth glyphs, the widest the card line
+# holds next to the SP value.
 LEVEL_TABLE_ARM9 = 0x94810
 LEVEL_JP_RAM = 0x02094760
-LEVEL_EN = "POP LEVEL"
-# The card prints the rank from the pointer table at 0x94810; the strings it
-# points at are plain Shift-JIS and the card draws ASCII fine (it prints the
-# "SP" suffix that way), so every rank is shortest-form English written over
-# its own Japanese, which is always longer than the replacement.
 LEVELS = [(0x94750, "セレブレベル", "CELEB LEVEL"),
           (0x94760, "ポップレベル", "POP LEVEL"),
           (0x94770, "マジカルレベル", "MAGIC"),
@@ -702,7 +701,7 @@ ITEMS = [
     ("foods05", "PUDDING", "CUSTARD", "Sweet\ncustard\npud."),
     ("foods06", "PETIT CAKE", "PETIT\nCAKE", "Tiny\ncake\nsnack."),
     ("foods07", "SUNDAE", "SUNDAE", "Ice\ncream\nand\ncream."),
-    ("foods08", "DONUT", "DONUT", "A sweet\ndonut\neveryone\nloves!"),
+    ("foods08", "DONUT", "DONUT", "the fav\nsweet\neveryone\nloves!"),
     ("foods09", "LUCKY COOKIE", "LUCKY\nCOOKIE", "A lucky\ncookie."),
     ("fuku", "GIFT BAG", "GIFT BAG", "Full of\ntreats."),
     ("fuku", "GIFT BAG", "GIFT BAG", "First\nsale\nbag."),
@@ -2629,10 +2628,14 @@ def main():
     while len(blob) % 4:
         blob.append(0)
 
-    level_at = IT.BSS_END + len(blob)
-    blob += IT.encode(LEVEL_EN) + b"\x00"
-    while len(blob) % 4:
-        blob.append(0)
+    level_at = {}
+    for off, jp, en in LEVELS:
+        if len(en) > 11:
+            sys.exit(f"rank {en!r} is {len(en)} letters, the card line fits 11")
+        level_at[off] = IT.BSS_END + len(blob)
+        blob += IT.encode(en) + b"\x00"
+        while len(blob) % 4:
+            blob.append(0)
 
     # the speech bubbles word-wrap at 12 characters, so a longer line gets its
     # tail pushed onto a line of its own
@@ -2707,11 +2710,21 @@ def main():
                  f"0x{word:08X}, expected 0x{DIALOG_STR_ARM9:08X}")
     arm9[rel:rel + 4] = struct.pack("<I", dialog_at)
 
-    word = struct.unpack_from("<I", arm9, LEVEL_TABLE_ARM9)[0]
-    if word != LEVEL_JP_RAM:
-        sys.exit(f"level table entry 0 is 0x{word:08X}, expected "
-                 f"0x{LEVEL_JP_RAM:08X}")
-    arm9[LEVEL_TABLE_ARM9:LEVEL_TABLE_ARM9 + 4] = struct.pack("<I", level_at)
+    seen = set()
+    for i in range(len(LEVELS)):
+        slot = LEVEL_TABLE_ARM9 + i * 4
+        word = struct.unpack_from("<I", arm9, slot)[0]
+        if i == 0 and word != LEVEL_JP_RAM:
+            sys.exit(f"level table entry 0 is 0x{word:08X}, expected "
+                     f"0x{LEVEL_JP_RAM:08X}")
+        off = word - 0x02000000
+        if off not in level_at:
+            sys.exit(f"rank table entry {i} points at 0x{word:08X}, "
+                     f"which is not a known rank")
+        seen.add(off)
+        arm9[slot:slot + 4] = struct.pack("<I", level_at[off])
+    if len(seen) != len(LEVELS):
+        sys.exit("the rank table does not use every translated name")
 
     old = DATE_JP.encode("cp932")
     if arm9[DATE_ARM9:DATE_ARM9 + len(old)] != old:
@@ -2726,7 +2739,7 @@ def main():
         arm9[field:field + 4] = struct.pack("<I", addr)
 
     for off, jp, en in (MONEY_DATES + SCHED_DATES + SCHED_NUMS
-                         + MONEY_LABELS + LEVELS):
+                         + MONEY_LABELS):
         old = jp.encode("cp932")
         if arm9[off:off + len(old)] != old:
             sys.exit(f"money text at 0x{off:X} moved")
@@ -3081,13 +3094,15 @@ def main():
     else:
         print(f"dialog: {len(raw)}B at RAM 0x{addr:08X}")
         print("   " + raw.decode('cp932').replace("\n", " / "))
-    addr = struct.unpack_from("<I", check.arm9, LEVEL_TABLE_ARM9)[0]
-    raw = check.arm9[addr - 0x02000000:].split(b"\x00")[0]
-    if addr != level_at or raw != IT.encode(LEVEL_EN):
-        print("  !! level name does not read back")
-        bad += 1
-    else:
-        print(f"level name: {len(raw)}B at RAM 0x{addr:08X}")
+    rank_en = {level_at[off]: en for off, jp, en in LEVELS}
+    for i in range(len(LEVELS)):
+        addr = struct.unpack_from("<I", check.arm9,
+                                  LEVEL_TABLE_ARM9 + i * 4)[0]
+        raw = check.arm9[addr - 0x02000000:].split(b"\x00")[0]
+        if addr not in rank_en or raw != IT.encode(rank_en[addr]):
+            print(f"  !! rank table entry {i} does not read back")
+            bad += 1
+    print(f"ranks: {len(LEVELS)} fullwidth names in the text block")
     raw = check.arm9[DATE_ARM9:].split(b"\x00")[0]
     if raw != DATE_EN.encode("ascii"):
         print("  !! date format does not read back")

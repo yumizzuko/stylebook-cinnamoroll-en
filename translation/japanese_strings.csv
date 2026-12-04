@@ -10930,17 +10930,17 @@ intro,arm9:0x090B88,"キミはどちらの手で
 文字をかきますか？","Which hand
 is used?",translated,9+9,"intro 5 bottom; bottom-screen bubble with the portrait: 11 cells is marginal and the 11th glyph loses its '?' (seen on hardware), so lines stay at 10"
 item / speech,arm9:0x093828,まちがい！,,untranslated,5,"in ARM9, not translated by the current build; still Japanese in game"
-member card rank,arm9:0x094750,セレブレベル,CELEB LEVEL,translated,6,rank name read in place
-member card rank,arm9:0x094760,ポップレベル,POP LEVEL,translated,6,rank name read in place
-member card rank,arm9:0x094770,マジカルレベル,MAGIC,translated,7,rank name read in place
-member card rank,arm9:0x094780,ミラクルレベル,MIRACLE,translated,7,rank name read in place
-member card rank,arm9:0x094790,プリティレベル,PRETTY,translated,7,rank name read in place
-member card rank,arm9:0x0947A0,キュートレベル,CUTE LEVEL,translated,7,rank name read in place
-member card rank,arm9:0x0947B0,スィートレベル,SWEET LEVEL,translated,7,rank name read in place
-member card rank,arm9:0x0947C0,プチセレブレベル,PETIT CELEB,translated,8,rank name read in place
-member card rank,arm9:0x0947D4,ゴージャスレベル,GORGEOUS,translated,8,rank name read in place
-member card rank,arm9:0x0947E8,プレミアムレベル,PREMIUM,translated,8,rank name read in place
-member card rank,arm9:0x0947FC,プチキュートレベル,PETIT CUTE,translated,9,rank name read in place
+member card rank,arm9:0x094750,セレブレベル,CELEB LEVEL,translated,6,"relocated rank name; fullwidth, max 11 cells"
+member card rank,arm9:0x094760,ポップレベル,POP LEVEL,translated,6,"relocated rank name; fullwidth, max 11 cells"
+member card rank,arm9:0x094770,マジカルレベル,MAGIC,translated,7,"relocated rank name; fullwidth, max 11 cells"
+member card rank,arm9:0x094780,ミラクルレベル,MIRACLE,translated,7,"relocated rank name; fullwidth, max 11 cells"
+member card rank,arm9:0x094790,プリティレベル,PRETTY,translated,7,"relocated rank name; fullwidth, max 11 cells"
+member card rank,arm9:0x0947A0,キュートレベル,CUTE LEVEL,translated,7,"relocated rank name; fullwidth, max 11 cells"
+member card rank,arm9:0x0947B0,スィートレベル,SWEET LEVEL,translated,7,"relocated rank name; fullwidth, max 11 cells"
+member card rank,arm9:0x0947C0,プチセレブレベル,PETIT CELEB,translated,8,"relocated rank name; fullwidth, max 11 cells"
+member card rank,arm9:0x0947D4,ゴージャスレベル,GORGEOUS,translated,8,"relocated rank name; fullwidth, max 11 cells"
+member card rank,arm9:0x0947E8,プレミアムレベル,PREMIUM,translated,8,"relocated rank name; fullwidth, max 11 cells"
+member card rank,arm9:0x0947FC,プチキュートレベル,PETIT CUTE,translated,9,"relocated rank name; fullwidth, max 11 cells"
 menu / shop,arm9:0x090670,"シールは
 このいちでいいかな？",,untranslated,4+10,"in ARM9, not translated by the current build; still Japanese in game"
 menu / shop,arm9:0x090700,"このアイテムを
@@ -11519,8 +11519,8 @@ shop item,item 58 foods07 / list name,サンデ－,SUNDAE,translated,4,item reco
 shop item,item 59 foods08 / description,"みんなの
 だいスキな
 あま～い
-ド－ナツです","A sweet
-donut
+ド－ナツです","the fav
+sweet
 everyone
 loves!",translated,4+5+4+6,item record field; max 8 cells per line
 shop item,item 59 foods08 / detail name,ド－ナツ,DONUT,translated,4,item record field; max 8 cells per line
