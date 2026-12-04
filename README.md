@@ -1,7 +1,7 @@
-# Style Book - Cinnamoroll — English fan translation
+# 🪽 Style Book - Cinnamoroll / スタイルブック ～シナモロール～ — English fan translation 🪽
 
-An English translation of **Style Book - Cinnamoroll** (Japan, NDS), delivered as an
-xdelta patch that is applied to your own copy of the retail Japanese ROM.
+An English translation of **Style Book - Cinnamoroll** - a Japanese-only release now available for all in English, delivered as an
+xdelta patch that is applied to your own copy of the retail Japanese ROM ! ꒰১  ິ໒꒱
 
 > This repository contains **no ROM data**. You need to supply the Japanese ROM
 > yourself. If you do not own a cartridge you cannot legally obtain one from us.
@@ -106,7 +106,7 @@ lines that read stiffly before they went into the build.
 
 ## Credits
 
-**yamizzuko** — project lead: text hunting, testing in melonDS, English editing
+**yamizzuko (me)** — project lead: text hunting, testing in melonDS, English editing
 and proof-reading (wording, syntax and a smoother read), translation decisions,
 and every graphical change. Each label, button, banner, stamp, member
 card and help page whose text is baked into the game's images was repainted by
