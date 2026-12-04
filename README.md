@@ -33,14 +33,21 @@ See [`PATCHING.md`](PATCHING.md) for a slower walkthrough with the GUI option.
 | Area | State |
 |---|---|
 | Diaries / comments (1,568 entries) | translated |
-| Intro, menus, tools, help screens | translated, some screens repainted |
-| Profiles, zodiac, blood type, favourites | translated |
-| Schedule section | translated (month/day view, editor, bubbles) |
-| Shop section | translated (items, descriptions, prices, dialogs) |
-| Member card, smile points, ranks | translated |
-| How-to-play pages (help001–006) | repainted pictures |
+| Intro, title screen, main menus, toolbar | translated |
+| Profiles: field labels, zodiac, blood type, favourites | translated |
+| Schedule bubbles and date lines | translated |
+| Schedule on-screen labels (TIME, DETAILS, TODAY, CALENDAR, BIRTHDAY, DIARY, DAY/WEEK/MONTH, TITLE, START/END, NOTE, H/M) | **still Japanese** — painted art in `images_to_translate/schedule/`, not yet imported by the build |
+| Shop item names, descriptions and dialogs | translated (prices are plain numbers) |
+| Tools and CONNECT screens | translated |
+| Help menu and how-to-play pages (help001–006) | translated / repainted |
+| Member card, smile points, all eleven ranks | translated |
+| Diary stamps | 6 of 10 repainted; the other 4 keep their kana |
+| Calendar holiday names | still Japanese |
+| Money book: 万 / 億 amount units and the carry-over row | still Japanese |
 
-Things left in Japanese and known limitations are tracked in
+Everything above that is still Japanese, plus the cosmetic limitations (the
+header date the schedule draws from code, the bubble font's missing glyphs, the
+item-name width and the speckle on some help pages), is listed in
 [`STATUS.md`](STATUS.md). How the build works internally — the three text
 mechanisms, the data tables, the painting rules and the gotchas — is written up
 in [`WORKSPACE.md`](WORKSPACE.md).
