@@ -46,7 +46,29 @@ Ignored by git: all ROMs and saves, `extracted/`, `decompiled/`, `disasm/`,
 ## How the text is stored
 
 Three different mechanisms, and the section you are translating decides which
-one applies.
+one applies. This table is the short version — one row per screen, listing every
+mechanism that screen actually needs.
+
+### Which mechanism a screen uses
+
+| Section | Relocated string | Fixed-slot string (in place) | Baked art |
+|---|---|---|---|
+| Intro | intro dialogue, `intro_text.py` (`0x94874`–`0x94BB0`) | — | `t_i_02` "TOUCH HERE!" prompt, "LOOK UP / READ IT" banner (`paint_note`) |
+| Profile | `ZODIAC` (table `0x91708`), `FAV_VALUES` (table `0x91774`) | six pal records at `0x90C24` (nickname, likes 1–3, hobby, talent, self intro); FAV CHARA name; SIGN SETTING on/off (`0x91824`, `0x9182C`) | `prof_01` member card, `prof_06` face select, `prof_07` birthday picker; field tabs/labels (`paint_prof_fields`); FRIENDS buttons and signature menu (`paint_prof_buttons`, `paint_signature`); `prof_10` category table (`paint_fav_table`) |
+| Schedule | the six `BUBBLES` entries (month view, day view, start/end time) | `SCHED_DATES` (two `%4d年%2d月%2d日(%s)` copies), `SCHED_NUMS` (lone `月` → `/`) | **not done yet:** `c_day` and `sche01` label maps — TIME, DETAILS, TODAY, CALENDAR, BIRTHDAY, DIARY, DAY/WEEK/MONTH, TITLE, START, END, NOTE, H/M. Exports wait in `images_to_translate/schedule/`; no PNG is read by the build |
+| Shop | all 69 `ITEMS` records (`0x7662C`, stride `0x18`); shop `BUBBLES` (welcome, pick item, confirm, got it, no more, not enough points, gift-bag halves, who for, `Wrong!`, smile points) | — | `shop_i` / `shop_i4` header plates (`paint_diary_art`); `SHOP` pill (`PILLS`) |
+| Tools | tool picker, save-data menu, CONNECT/memory bubbles (`BUBBLES`) | — | `paint_commu_pills` buttons, stop button, status panel (`patch_commu_panel`), CONNECT cards (`paint_connect_art`), `memory01`–`03` / `pocket_02`–`05`, `apr_01` picker buttons |
+| Help | the guide bubble on every page (`BUBBLES`, table `0x5B71C`) | — | 25-row `helpmenu` (`paint_help_menu`); pages `help001a`–`help006b` (`BG_IMAGES`); six of ten stamps (`stamp_sheet.py`) |
+| Diary, lists, money book | diary bubbles, portal status lines (`BUBBLES`); `DATE_ARM9`, `WEEKDAY_ARM9` | `commentNN.csv` (fixed byte budget, see §4); `EMPTY.` placeholders (`0x9078A`, `0x94E7E`, `0x950BE`); `MONEY_DATES`, `MONEY_LABELS` | `diary_i3` / `diary_i4` buttons and item-menu plate (`paint_diary_art`); `diary10_2`; stamps |
+
+How to decide for a string you found:
+
+* a pointer in ARM9 leads to it → relocated string (§1);
+* the code addresses a fixed field directly, or a `%d` format string → in place
+  (§2), and the slot must be long enough;
+* there is no string at all, and kana is visible in an NSCR/NCGR/NCER → baked
+  art (§3), exported with `bg_image.py` or `stamp_sheet.py`;
+* it is one row of a `commentNN.csv` → the byte-budgeted corpus (§4).
 
 ### 1. ARM9 string, relocated and repointed
 
