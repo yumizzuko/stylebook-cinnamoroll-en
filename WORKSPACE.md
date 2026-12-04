@@ -7,9 +7,10 @@ Everything here was produced from the untouched retail ROM:
 
 ```
 Style Book - Cinnamoroll (Japan).nds
-size  16,777,216 bytes
-sha1  0d6303819b4ce160fc4a2f608f89bd2ae4d4faa8
-code  ABSJ   title "STYLEBOOK-CN"   maker B2
+size    16,777,216 bytes
+format  decrypted  (encrypted dump sha1 1e01a6e3171625daa3c21afac4780cabfc3892af)
+sha1    0d6303819b4ce160fc4a2f608f89bd2ae4d4faa8
+code    ABSJ   title "STYLEBOOK-CN"   maker B2
 ```
 
 The ROM layer was unpacked with `dsd-windows-x86_64.exe` (in the parent folder).

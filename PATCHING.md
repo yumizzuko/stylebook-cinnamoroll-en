@@ -9,11 +9,17 @@ You need two things: the Japanese ROM you own, and a patcher — Delta Patcher
 |---|---|
 | file name | `Style Book - Cinnamoroll (Japan).nds` |
 | size | 16,777,216 bytes |
+| format | **decrypted** |
 | sha1 | `0d6303819b4ce160fc4a2f608f89bd2ae4d4faa8` |
 
 On Windows, `certutil -hashfile "Style Book - Cinnamoroll (Japan).nds" SHA1` prints
 the hash. Any other hash means a trimmed, bad dump or a different region, and the
 patch will refuse to apply.
+
+The No-Intro set has two entries for this game. This patch needs the **decrypted**
+one (the hash above). The encrypted dump has SHA1
+`1e01a6e3171625daa3c21afac4780cabfc3892af` and is a different file; decrypt it
+first, or use the decrypted dump, and the patch will apply.
 
 ## 2. Apply it without the command line (recommended)
 
