@@ -6,7 +6,7 @@ xdelta patch that is applied to your own copy of the retail Japanese ROM ! ꒰�
 > This repository contains **no ROM data**. You need to supply the Japanese ROM
 > yourself. If you do not own a cartridge you cannot legally obtain one from us.
 
-## patch it ꩜
+## how to patch the game ꩜
 
 ```
 stylebook_en.xdelta      xdelta3 patch (147 KB)
@@ -61,7 +61,7 @@ item-name width and the speckle on some help pages), is listed in
 mechanisms, the data tables, the painting rules and the gotchas — is written up
 in [`WORKSPACE.md`](WORKSPACE.md).
 
-## what isn't translated yet / known bugs (that i know of)
+## what isn't translated yet / known bugs (that i know of) ꩜
 
 | Area | State |
 |---|---|
