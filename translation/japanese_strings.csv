@@ -11026,10 +11026,10 @@ profile pal,arm9:0x0911D8,"ばぶぶ－！
 Goo goo!",translated,5+5,fixed field in a pal record; slot is 52 bytes
 profile values,arm9:0x0912B4,本,BOOK,translated,1,favourite value; fits 7 letters
 profile values,arm9:0x0912DC,しし,LEO,translated,2,zodiac value; fits 7 letters
-profile values,arm9:0x0912E4,いて,ARCHER,translated,2,zodiac value; fits 7 letters
+profile values,arm9:0x0912E4,いて,SAGIT.,translated,2,zodiac value; fits 7 letters
 profile values,arm9:0x09131C,うお,PISCES,translated,2,zodiac value; fits 7 letters
 profile values,arm9:0x09132C,かに,CANCER,translated,2,zodiac value; fits 7 letters
-profile values,arm9:0x091334,やぎ,GOAT,translated,2,zodiac value; fits 7 letters
+profile values,arm9:0x091334,やぎ,CAPRI.,translated,2,zodiac value; fits 7 letters
 profile values,arm9:0x09133C,おうし,TAURUS,translated,3,zodiac value; fits 7 letters
 profile values,arm9:0x091344,ふたご,GEMINI,translated,3,zodiac value; fits 7 letters
 profile values,arm9:0x09135C,さそり,SCORPIO,translated,3,zodiac value; fits 7 letters
@@ -11044,7 +11044,7 @@ profile values,arm9:0x0913B0,のみもの,DRINK,translated,4,favourite value; fi
 profile values,arm9:0x0913BC,どうぶつ,ANIMAL,translated,4,favourite value; fits 7 letters
 profile values,arm9:0x0913C8,ブランド,BRAND,translated,4,favourite value; fits 7 letters
 profile values,arm9:0x0913D4,てんびん,LIBRA,translated,4,zodiac value; fits 7 letters
-profile values,arm9:0x0913E0,みずがめ,PITCHER,translated,4,zodiac value; fits 7 letters
+profile values,arm9:0x0913E0,みずがめ,AQUAR.,translated,4,zodiac value; fits 7 letters
 profile values,arm9:0x0913EC,たべもの,FOOD,translated,4,favourite value; fits 7 letters
 profile values,arm9:0x0913F8,スポ－ツ,SPORTS,translated,4,favourite value; fits 7 letters
 profile values,arm9:0x091404,きょうか,SUBJECT,translated,4,favourite value; fits 7 letters
