@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Style Book - Cinnamoroll English translation contributors
+Copyright (c) 2026 yamizzuko and the Style Book - Cinnamoroll English translation contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -24,3 +24,6 @@ This licence covers the translation tooling only. No game data is distributed:
 Style Book - Cinnamoroll, its characters and artwork are the property of Sanrio
 and the game's developers and publishers. The patch and the translated text are
 fan work for use with a legally owned copy of the game.
+
+Third-party tools and libraries, and the game's copyright, are credited in
+CREDITS.md.
