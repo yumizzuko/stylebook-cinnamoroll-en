@@ -1,6 +1,7 @@
 # Patching the ROM (step by step)
 
-You need two things: the Japanese ROM you own, and `xdelta3`.
+You need two things: the Japanese ROM you own, and a patcher — Delta Patcher
+(the easy, graphical way) or `xdelta3` (the command line).
 
 ## 1. Check your ROM
 
@@ -14,15 +15,41 @@ On Windows, `certutil -hashfile "Style Book - Cinnamoroll (Japan).nds" SHA1` pri
 the hash. Any other hash means a trimmed, bad dump or a different region, and the
 patch will refuse to apply.
 
-## 2. Get xdelta3
+## 2. Apply it without the command line (recommended)
 
-Download the release for your OS from
+**Delta Patcher** is a free, open-source GUI that has xdelta3 built in, so there
+is nothing to install and no terminal to open. It runs on Windows, macOS and
+Linux.
+
+1. Download it from <https://github.com/marco-calautti/DeltaPatcher/releases>
+   (or <https://deltapatcher.net>) and unzip it.
+2. Run `DeltaPatcher.exe`. It opens in **apply** mode.
+3. **Original file:** your Japanese `Style Book - Cinnamoroll (Japan).nds`.
+4. **XDelta patch:** `stylebook_en.xdelta`.
+5. **Output file:** pick a name such as `Style Book - Cinnamoroll (EN).nds`.
+6. Click **Apply patch** and wait a few seconds.
+
+Use **Delta Patcher 3.1.5 or newer**. This patch is LZMA-compressed, and the
+older 3.0.x builds cannot read that. Checksum checking is on by default: if you
+see a checksum/"source file" error, the ROM is not the one listed above.
+
+Two things that trip people up: extract the ROM from its `.zip` first (patch the
+`.nds`, not the archive), and keep the patch's `.xdelta` extension — Delta
+Patcher's file picker only offers `.xdelta` files.
+
+On **Android**, [UniPatcher](https://f-droid.org/en/packages/org.emunix.unipatcher/)
+applies xdelta patches on the phone. On **macOS**, [MultiPatch](https://projects.sappharad.com/multipatch)
+also works.
+
+## 2b. Or use the command line
+
+Download xdelta3 for your OS from
 <https://github.com/jmacd/xdelta-gpl/releases> and put the executable somewhere
 on your PATH (Windows: `xdelta3-3.1.0-x86_64.exe`, rename it to `xdelta3.exe`).
 
-## 3. Apply the patch
+## 3. Apply it with xdelta3 (command line)
 
-Command line, from the folder holding both files:
+From the folder holding both files:
 
     xdelta3 -d -s "Style Book - Cinnamoroll (Japan).nds" stylebook_en.xdelta "Style Book - Cinnamoroll (EN).nds"
 
@@ -42,5 +69,5 @@ file next to the ROM.
 supplied is not the one the patch was built from - re-check the sha1 above rather
 than trying to force it.
 
-Graphical option: **Flips** or **Delta Patcher** can apply xdelta patches if you
-prefer clicking to typing.
+**Flips** cannot apply this patch: it only handles IPS and BPS. Use Delta
+Patcher (above) or xdelta3 itself.
