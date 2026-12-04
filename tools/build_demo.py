@@ -2604,6 +2604,8 @@ def apply_cell(sprite, cell, spec):
 
 
 def main():
+    # debug renders go here, and a fresh clone has no out/ directory yet
+    os.makedirs(os.path.join(ROOT, 'work', 'out'), exist_ok=True)
     original = open(os.path.join(ROOT, IT.ROM), 'rb').read()
     rom = ndspy.rom.NintendoDSRom(original)
     arm9 = bytearray(rom.arm9)
