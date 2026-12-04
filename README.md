@@ -62,6 +62,9 @@ mechanisms, the data tables, the painting rules and the gotchas — is written u
 in [`WORKSPACE.md`](WORKSPACE.md).
 
 ## what isn't translated yet / known bugs (that i know of)
+
+| Area | State |
+|---|---|
 | Schedule on-screen field labels (TIME, DETAILS, TODAY, CALENDAR, DAY/WEEK/MONTH, TITLE, START/END, NOTE, H/M) | not translated (in progress) |
 | Calendar holiday names | not translated |
 | 4 of the 10 diary stamps | not translated (in progress) |
