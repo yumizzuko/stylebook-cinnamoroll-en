@@ -17,14 +17,18 @@ stylebook_en.xdelta      xdelta3 patch (147 KB)
    - size: `16,777,216` bytes
    - sha1: `0d6303819b4ce160fc4a2f608f89bd2ae4d4faa8`
    - ROM code `ABSJ`, title `STYLEBOOK-CN`, maker `B2`
-2. Install `xdelta3` (Windows builds: <https://github.com/jmacd/xdelta-gpl/releases>).
-3. Apply the patch:
+2. Apply the patch. Easiest is **Delta Patcher**, a free GUI with xdelta3 built
+   in (<https://github.com/marco-calautti/DeltaPatcher/releases>): pick the ROM
+   as *Original file*, `stylebook_en.xdelta` as *XDelta patch*, choose an output
+   name and click **Apply patch**. Android users can use **UniPatcher**.
+
+   Or install `xdelta3` (<https://github.com/jmacd/xdelta-gpl/releases>) and run:
 
    ```bash
    xdelta3 -d -s "Style Book - Cinnamoroll (Japan).nds" stylebook_en.xdelta "Style Book - Cinnamoroll (EN).nds"
    ```
 
-4. The result must be `16,777,216` bytes with sha1 `dac06a303ce85e90deb9ee526959fbc6e483fc7d`.
+3. The result must be `16,777,216` bytes with sha1 `dac06a303ce85e90deb9ee526959fbc6e483fc7d`.
 
 See [`PATCHING.md`](PATCHING.md) for a slower walkthrough with the GUI option.
 
