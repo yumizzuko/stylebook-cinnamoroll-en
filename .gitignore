@@ -1,0 +1,35 @@
+# ROM images, saves and emulator state are never committed
+*.nds
+*.sav
+*.dsv
+*.ml1
+*.ml2
+*.old
+
+# Generated from the clean ROM, regenerate with dsd-windows-x86_64.exe
+/extracted/
+/decompiled/
+/disasm/
+/dsda/
+
+# Build scratch
+/work/out/
+/work/bin/
+/work/*.zip
+/work/patched_check.nds
+/work/build.log
+/work/items_table.txt
+
+# Exports that the tools regenerate on demand
+/images_to_translate/
+
+# Screenshots and logs kept locally
+/bugs and errors/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors / OS
+.DS_Store
+Thumbs.db
