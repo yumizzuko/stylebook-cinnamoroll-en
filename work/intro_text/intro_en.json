@@ -1,0 +1,167 @@
+{
+ "note": "English for the ARM9 intro strings of Style Book - Cinnamoroll (JP). Line count must match the Japanese so the bubble layout holds; max 12 characters per line (widest original line). Text is rendered as fullwidth Shift-JIS, so only A-Z a-z 0-9 space ! ? . , - : are drawable; the ASCII apostrophe has no glyph in this font, so lines are worded around it. Byte length is free: build relocates the strings. Edit freely, then: python tools/intro_text.py check && python tools/intro_text.py build.",
+ "strings": {
+  "0x094874": {
+   "en": "What a nice\nnickname!",
+   "frames": [
+    "(after nickname entry)"
+   ],
+   "jp": "すてきな\nニックネームだね！",
+   "note": "reaction to the nickname the player types"
+  },
+  "0x094890": {
+   "en": "What a cute\nface!",
+   "frames": [
+    "(after face entry)"
+   ],
+   "jp": "なかなか\nかわいいかおだね！",
+   "note": "reaction to the face the player picks"
+  },
+  "0x0948AC": {
+   "en": "Tell me your\nbirthday!",
+   "frames": [
+    "(birthday entry)"
+   ],
+   "jp": "キミのたんじょう日を\n教えてよ",
+   "note": ""
+  },
+  "0x0948CC": {
+   "en": "What is your\nnickname?",
+   "frames": [
+    "(nickname entry)"
+   ],
+   "jp": "キミのニックネームは\nなんですか？",
+   "note": ""
+  },
+  "0x0948F0": {
+   "en": "Hi! I am\nCinnamoroll!",
+   "frames": [
+    "intro 1"
+   ],
+   "jp": "はじめまして！\nボク、シナモンです！",
+   "note": "first bubble of the game"
+  },
+  "0x094914": {
+   "en": "To use this\nStyle Book",
+   "frames": [
+    "intro 2"
+   ],
+   "jp": "これからスタイルブックを\nつかうために",
+   "note": "widest original line in the intro (12 cells)"
+  },
+  "0x09493C": {
+   "en": "Which face\nlooks like\nyours?",
+   "frames": [
+    "(face pick)"
+   ],
+   "jp": "じぶんのかおに\nにているのは\nどれかな？",
+   "note": ""
+  },
+  "0x094964": {
+   "en": "Let us make\nyour Members\nCard.",
+   "frames": [
+    "intro 3"
+   ],
+   "jp": "キミの\nメンバーズカードを\nつくります。",
+   "note": ""
+  },
+  "0x09498C": {
+   "en": "Your family\nname!\nMax 8 chars",
+   "frames": [
+    "intro 3 (name bars: みょうじ)"
+   ],
+   "jp": "キミの名字を\n教えてよ！\n８文字以内でこたえてね",
+   "note": "'Max 8 chars' must stay true: the game caps input at 8"
+  },
+  "0x0949BC": {
+   "en": "Your first\nname!\nMax 8 chars",
+   "frames": [
+    "intro 3 (name bars: なまえ)"
+   ],
+   "jp": "キミの名前を\n教えてよ！\n８文字以内でこたえてね",
+   "note": ""
+  },
+  "0x0949EC": {
+   "en": "Are you left\nhanded or\nright?",
+   "frames": [
+    "intro 5 top"
+   ],
+   "jp": "さいしょにおしえて！\nキミは右きき？\nそれとも左きき？",
+   "max_cells": [
+    12,
+    12,
+    10
+   ],
+   "note": "line 3 stops at 10 cells: the DS doodle in the bubble's bottom right corner starts at ~cell 10.2, so a 12-cell line ran into it"
+  },
+  "0x094A24": {
+   "en": "I will ask\nyou easy\nquestions!",
+   "frames": [
+    "intro 4"
+   ],
+   "jp": "カンタンなしつもんに\n答えてもらうね！\nすぐにおわるから！",
+   "note": ""
+  },
+  "0x094A60": {
+   "en": "Registration\ncomplete!\nCard coming!",
+   "frames": [
+    "(registration finished)"
+   ],
+   "jp": "とうろくがおわりました！\nメンバーズカードを\nはっこうしまーす！",
+   "note": ""
+  },
+  "0x094AF0": {
+   "en": "Birthday\nall OK?",
+   "frames": [
+    "(birthday confirm)"
+   ],
+   "jp": "たんじょう日は\nあっているかな？",
+   "max_cells": 10,
+   "note": "small confirm bubble: measured from the demo, its text area ends inside the 11th cell (~10.9 cells), so 11+ character lines get their last glyph cut"
+  },
+  "0x094B30": {
+   "en": "Is this\nyour face?",
+   "frames": [
+    "(face confirm)"
+   ],
+   "jp": "にがおえは\nあっている？",
+   "note": "narrow bubble: 10 cells max, the ? of an 11-cell line is clipped"
+  },
+  "0x094B58": {
+   "en": "\nIs it OK?",
+   "max_cells": 10,
+   "frames": [
+    "(confirm prompt, variant 1)"
+   ],
+   "jp": "\nでいいかな？",
+   "note": "appended after the value being confirmed; keep the leading newline"
+  },
+  "0x094B68": {
+   "en": "\nIs it OK?",
+   "max_cells": 10,
+   "frames": [
+    "(confirm prompt, variant 2)"
+   ],
+   "jp": "\nでいいかな？",
+   "note": "second copy, same usage"
+  },
+  "0x094B78": {
+   "en": "\nIs it OK?",
+   "max_cells": 10,
+   "frames": [
+    "(confirm prompt, variant 3)"
+   ],
+   "jp": "\nでいいかな？",
+   "note": "third copy, same usage"
+  },
+  "0x094B88": {
+   "en": "Which hand\nis used?",
+   "frames": [
+    "intro 5 bottom"
+   ],
+   "jp": "キミはどちらの手で\n文字をかきますか？",
+   "max_cells": 10,
+   "note": "bottom-screen bubble with the portrait: 11 cells is marginal and the 11th glyph loses its '?' (seen on hardware), so lines stay at 10"
+  }
+ }
+}

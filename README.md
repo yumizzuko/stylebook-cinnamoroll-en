@@ -1,0 +1,80 @@
+# Style Book - Cinnamoroll — English fan translation
+
+An English translation of **Style Book - Cinnamoroll** (Japan, NDS), delivered as an
+xdelta patch that is applied to your own copy of the retail Japanese ROM.
+
+> This repository contains **no ROM data**. You need to supply the Japanese ROM
+> yourself. If you do not own a cartridge you cannot legally obtain one from us.
+
+## Patch it
+
+```
+stylebook_en.xdelta      xdelta3 patch (147 KB)
+```
+
+1. Get the Japanese ROM:
+   - name: `Style Book - Cinnamoroll (Japan).nds`
+   - size: `16,777,216` bytes
+   - sha1: `cdba10b5240ea71e381ee635ee8f5724eab62210`
+   - ROM code `ABSJ`, title `STYLEBOOK-CN`, maker `B2`
+2. Install `xdelta3` (Windows builds: <https://github.com/jmacd/xdelta-gpl/releases>).
+3. Apply the patch:
+
+   ```bash
+   xdelta3 -d -s "Style Book - Cinnamoroll (Japan).nds" stylebook_en.xdelta "Style Book - Cinnamoroll (EN).nds"
+   ```
+
+4. The result must be `16,777,216` bytes with sha1 `dac06a303ce85e90deb9ee526959fbc6e483fc7d`.
+
+See [`PATCHING.md`](PATCHING.md) for a slower walkthrough with the GUI option.
+
+## What is translated
+
+| Area | State |
+|---|---|
+| Diaries / comments (1,568 entries) | translated |
+| Intro, menus, tools, help screens | translated, some screens repainted |
+| Profiles, zodiac, blood type, favourites | translated |
+| Schedule section | translated (month/day view, editor, bubbles) |
+| Shop section | translated (items, descriptions, prices, dialogs) |
+| Member card, smile points, ranks | translated |
+| How-to-play pages (help001–006) | repainted pictures |
+
+Things left in Japanese and known limitations are tracked in
+[`STATUS.md`](STATUS.md).
+
+## Build it yourself
+
+Everything is rebuilt from the clean ROM by one script, so no binary art is
+edited by hand:
+
+```bash
+python -m pip install -r requirements.txt
+python tools/build_demo.py        # writes work/out/stylebook_en_demo.nds
+```
+
+The build prints `file sizes unchanged: True` and `verify: OK` when the result is
+sound; every edited file keeps its original size.
+
+What each tool does:
+
+| Path | Purpose |
+|---|---|
+| `tools/build_demo.py` | the whole build: strings, art, checks |
+| `tools/intro_text.py` | fullwidth encoding + relocation arena |
+| `tools/nitro2d.py` | NCGR / NCLR / NSCR / NCER readers |
+| `tools/bg_image.py` | write a painted PNG back into a screen's tiles |
+| `tools/stamp_sheet.py` | export / import the diary stamp picker |
+| `tools/comment_csv.py` | comment table checks (`check`, `todo`, `coverage`) |
+| `work/` | one-off scripts used to research and convert the data |
+
+`extracted/` (the unpacked ROM) is not in the repository — regenerating it is a
+local step, and it contains retail data.
+
+## Legal
+
+Fan translation, non-commercial, no ROM included. *Style Book - Cinnamoroll* and
+all of its characters and artwork belong to Sanrio and the game's developers and
+publishers. The source code of the translation tools is MIT licensed (see
+`LICENSE`); the translated text and repainted art are shared for use with a
+legally owned copy of the game only.
