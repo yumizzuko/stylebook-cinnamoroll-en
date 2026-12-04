@@ -34,3 +34,8 @@
 * **Stamps.** Six of the ten stamp tiles are repainted; the rest keep their
   Japanese kana.
 * **Holiday names.** The calendar's holiday labels are still Japanese.
+* **132 diary comments.** The sixth column of each `commentNN.csv` is stored
+  without quotes, and `tools/comment_csv.py` only rewrites quoted fields, so
+  those cells stay Japanese. They also have no English entry yet. See
+  `translation/README.md`; `translation/japanese_strings.csv` lists them with
+  `status = untranslated`.

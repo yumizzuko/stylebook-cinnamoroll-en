@@ -82,6 +82,17 @@ would say, please open an issue or a pull request — both accuracy and the way
 the English reads are fair game, and the build verifies that a replacement still
 fits its box before it can be merged ! ໒꒰ྀིᵔ ᵕ ᵔ ꒱ྀི১
 
+## retranslate from the Japanese ꩜
+
+[`translation/japanese_strings.csv`](translation/japanese_strings.csv) has every
+Japanese string the game draws — 2,301 rows from the intro, menus, speech
+bubbles, shop, profiles, save messages and the 1,700 diary comments — next to
+the English the current patch shows, where the line appears and its width
+limit. Filter `status = untranslated` to see what is still Japanese. The
+[`translation/README.md`](translation/README.md) explains the columns, the
+fixed-width rules and the gaps the survey found. Regenerate it with
+`python tools/export_text_csv.py`.
+
 ## build it yourself ꩜
 
 everything is rebuilt from the clean ROM by one script, which also writes the
@@ -105,6 +116,7 @@ what each tool does:
 | `tools/bg_image.py` | write a painted PNG back into a screen's tiles |
 | `tools/stamp_sheet.py` | export / import the diary stamp picker |
 | `tools/comment_csv.py` | comment table checks (`check`, `todo`, `coverage`) |
+| `tools/export_text_csv.py` | export every Japanese string + current English to `translation/japanese_strings.csv` |
 | `work/` | one-off scripts used to research and convert the data |
 
 `extracted/` (the unpacked ROM) is not in the repository — regenerating it is a
