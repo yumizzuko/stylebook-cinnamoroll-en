@@ -62,7 +62,7 @@ From the folder holding both files:
 `-d` = decode (apply), `-s` = the clean ROM it patches from.
 
 The result must be 16,777,216 bytes with sha1
-`d93df5b6e3ee83d22158d97adbf18db9bfe9b736`.
+`7423232c479c182a665084587e4e9267350b2fe9`.
 
 ## 4. Play it
 
