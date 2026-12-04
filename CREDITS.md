@@ -9,6 +9,8 @@
   and how-to-play page whose text is baked into the game's image data was
   repainted by hand in **IbisPaint**. The build only writes those finished PNGs
   back into the ROM's tiles; it does not redraw them.
+* **English editing and proof-reading**: adjusting the wording, fixing syntax
+  and smoothing lines that read stiffly, before they went into the build.
 * **Testing**: playing the patched ROM in melonDS and reporting what still
   looked wrong, which is what drove most of the fixes.
 * Translation decisions and review.
@@ -20,8 +22,9 @@
 * All of the code: the build, the asset importers, the relocation arena and
   every helper script in `tools/` and `work/`.
 * Writing the English text (the 1,568 diary entries, menus, intro, schedule,
-  shop, profiles and help bubbles), and encoding/relocating it to fit the
-  game's font and fixed slots.
+  shop, profiles and help bubbles) from the model's own Japanese knowledge — no
+  machine translation, no existing fan translation, no online dictionary — and
+  encoding/relocating it to fit the game's font and fixed slots.
 * Building, verifying and packaging the translation, and writing this
 documentation.
 
