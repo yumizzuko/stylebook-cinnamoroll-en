@@ -85,13 +85,15 @@ fits its box before it can be merged ! ໒꒰ྀིᵔ ᵕ ᵔ ꒱ྀི১
 ## retranslate from the Japanese ꩜
 
 [`translation/japanese_strings.csv`](translation/japanese_strings.csv) has every
-Japanese string the game draws — 2,301 rows from the intro, menus, speech
-bubbles, shop, profiles, save messages and the 1,700 diary comments — next to
-the English the current patch shows, where the line appears and its width
-limit. Filter `status = untranslated` to see what is still Japanese. The
+Japanese string the game stores as text — 2,296 rows from the intro, menus,
+speech bubbles, shop, profiles, save messages and the 1,700 diary comments —
+next to the English the current patch shows, where the line appears and its
+width limit. A full scan of ARM9 and every ROM file found no text outside those
+sources; text painted into graphics is not a string and is not listed. Filter
+`status = untranslated` to see what is still Japanese. The
 [`translation/README.md`](translation/README.md) explains the columns, the
-fixed-width rules and the gaps the survey found. Regenerate it with
-`python tools/export_text_csv.py`.
+fixed-width rules, the coverage check and the gaps the survey found. Regenerate
+it with `python tools/export_text_csv.py`.
 
 ## build it yourself ꩜
 

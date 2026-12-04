@@ -21,7 +21,6 @@ not a string.  ``images_to_translate/`` holds those exports.
 Default output: translation/japanese_strings.csv
 """
 import csv
-import io
 import json
 import os
 import struct
@@ -39,8 +38,10 @@ OUT = os.path.join(ROOT, 'translation', 'japanese_strings.csv')
 PALS = ['Cinnamoroll', 'Cappuccino', 'Mocha', 'Chiffon', 'Espresso', 'Milk']
 
 # ARM9 text lives between these two addresses; everything outside is code/data.
+# 0x8EF70 is the weekday table, 0x9524C the end of the last save-message string.
 TEXT_MIN = 0x88000
-TEXT_MAX = 0x95300
+TEXT_MAX = 0x95260
+TEXT_SINGLE = 0x8EF00   # one-character labels only make sense inside this area
 
 EXTRA = set(' \n!?.,:()-~&%+*/'
             '\u3000\u3001\u3002\u300c\u300d\u300e\u300f'
@@ -71,6 +72,47 @@ def clean(text):
 def has_jp(text):
     return any('\u3040' <= c <= '\u30ff' or '\u4e00' <= c <= '\u9fff'
                for c in text)
+
+
+def csv_fields(line):
+    """[(text, quoted)] for the six fields of one comment row.
+
+    The game's CSVs are simple: comma separated, optional double quotes, no
+    escaped quotes.  ``csv.reader`` shifts fields when a stray quote occurs, so
+    the row is parsed directly - and the quoted flag matters, because the build
+    only rewrites quoted fields.
+    """
+    out = []
+    i, n = 0, len(line)
+    while i <= n:
+        if i < n and line[i] == '"':
+            i += 1
+            buf = []
+            while i < n:
+                if line[i] == '"':
+                    if i + 1 < n and line[i + 1] == '"':
+                        buf.append('"')
+                        i += 2
+                        continue
+                    i += 1
+                    break
+                buf.append(line[i])
+                i += 1
+            out.append((''.join(buf), True))
+            if i < n and line[i] == ',':
+                i += 1
+            else:
+                break
+        else:
+            start = i
+            while i < n and line[i] != ',':
+                i += 1
+            out.append((line[start:i], False))
+            if i < n:
+                i += 1
+            else:
+                break
+    return out
 
 
 def area_for(off):
@@ -116,8 +158,11 @@ def jp_scan(arm9):
                 text = raw.decode('cp932')
             except UnicodeDecodeError:
                 text = None
+            # single characters are noise in the code before 0x8EF00 (glyph
+            # tables, stray bytes), but real labels after it (円, 月, weekdays)
+            min_chars = 1 if i >= TEXT_SINGLE else 2
             if text and has_jp(text) and clean(text) \
-                    and len(text.replace('\n', '')) >= 2:
+                    and len(text.replace('\n', '')) >= min_chars:
                 rows.append((i, text))
         i = j + 1
     return rows
@@ -150,11 +195,14 @@ def main(argv):
               encoding='utf-8') as f:
         intro = json.load(f)['strings']
     for sid, meta in intro.items():
+        # intro_en.json keys are absolute ROM offsets; everything else in this
+        # file works in ARM9 offsets (ROM offset - 0x4000), so convert here or
+        # the ids collide with unrelated ARM9 strings.
+        off = int(sid, 16) - 0x4000
         frames = '; '.join(meta.get('frames') or [])
         note = '; '.join(x for x in (frames, meta.get('note', '')) if x)
-        add('intro', sid.lower().replace('0x', 'arm9:0x'), meta['jp'],
-            meta['en'], note or 'intro dialogue bubble',
-            int(sid, 16))
+        add('intro', 'arm9:0x%06X' % off, meta['jp'], meta['en'],
+            note or 'intro dialogue bubble', off)
 
     # ------------------------------------------------------- build tables
     for ptr, off, jp, en in BD.BUBBLES:
@@ -213,7 +261,7 @@ def main(argv):
             off = p - BASE
             jp = arm9[off:arm9.index(0, off)].decode('cp932')
             limit = (13, 8, 8)[k]
-            add('shop item', 'item %s / %s' % (icon, label), jp, en,
+            add('shop item', 'item %02d %s / %s' % (i, icon, label), jp, en,
                 'item record field; max %d cells per line' % limit, off)
 
     # -------------------------------------------------------- comments
@@ -221,16 +269,18 @@ def main(argv):
     for name in CC.CSVS:
         data = CC.csv_data(rom, lut, name)
         text = data.decode('cp932')
-        for r, row in enumerate(csv.reader(io.StringIO(text)), 1):
-            for c, jp in enumerate(row, 1):
+        for r, line in enumerate(text.split('\r\n'), 1):
+            if not line:
+                continue
+            for c, (jp, quoted) in enumerate(csv_fields(line), 1):
                 if not jp:
                     continue
                 pal = PALS[c - 1] if 1 <= c <= len(PALS) else 'pal %d' % c
                 note = ('from %s; fixed slot, keep every line within the '
                         'Japanese cell count' % pal)
-                if c == 6:
-                    note += ('; this column is stored unquoted, so the '
-                             'current build does not rewrite it')
+                if not quoted:
+                    note += ('; stored without quotes, so the current build '
+                             'does not rewrite it')
                 add('diary comment', '%s r%02d c%d' % (name, r, c), jp,
                     TABLE.get(jp), note)
 
@@ -238,9 +288,11 @@ def main(argv):
     for off, jp in jp_scan(arm9):
         if off in seen_offsets:
             continue
-        add(area_for(off), 'arm9:0x%06X' % off, jp, '',
-            'in ARM9, not covered by the current build - may be unused or '
-            'shown in Japanese', off)
+        note = 'in ARM9, not translated by the current build; still Japanese '
+        note += 'in game'
+        if len(jp.replace('\n', '')) == 1:
+            note += ' (single-character label)'
+        add(area_for(off), 'arm9:0x%06X' % off, jp, '', note, off)
 
     rows.sort(key=lambda r: (r['area'], r['id']))
 

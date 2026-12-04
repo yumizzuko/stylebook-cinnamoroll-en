@@ -1,8 +1,10 @@
 # Japanese strings for retranslation
 
-`japanese_strings.csv` is every Japanese text string the game draws, plus the
-English the current patch ships for it. It exists so a Japanese speaker can
-check or redo the translation without touching the build.
+`japanese_strings.csv` is every Japanese string the game stores **as text** —
+every ARM9 string and every cell of the 13 diary-comment CSVs — plus the English
+the current patch ships for it. It exists so a Japanese speaker can check or
+redo the translation without touching the build. Text painted into graphics is
+not a string and is not in this file; see "What is not in this file" below.
 
 Regenerate it after changing the translation tables:
 
@@ -28,14 +30,41 @@ read it too.
 
 ## What is in it
 
-2301 rows: 2062 translated, 239 untranslated.
+2296 rows: 2062 translated, 234 untranslated.
 
 * **1700 diary comments** from the 13 `commentNN.csv` files, 1568 translated.
 * **207 shop item strings** (list name, detail name, description for 69 records).
 * **158 speech bubbles**, 19 intro lines, 158 profile/member-card values,
   13 date format strings, 47 pal profile fields, 11 rank names.
-* **132 untranslated diary comments and 107 untranslated ARM9 strings** - these
+* **132 untranslated diary comments and 102 untranslated ARM9 strings** - these
   are described below.
+
+## Coverage check
+
+The exporter does not trust its idea of where text lives. A full audit scanned
+all 611,800 bytes of ARM9, all of ARM7, the banner and all 1,155 files in the
+ROM filesystem:
+
+* ARM9 has 747 clean Japanese runs. Every one containing kana (421 of them)
+  lies between `0x88C38` and `0x9524C`; the 314 runs outside that range are
+  stray single kanji inside compiled code (大, 榊, 灘, …) with no kana, i.e.
+  byte patterns, not text.
+* In the filesystem only the 13 `commentNN.csv` files contain Japanese text.
+  The remaining hits are pixel bytes in two NCGR graphics and sound-name bytes
+  in `sound_data.sdat` - not text.
+* ARM7 and the banner contain no Japanese.
+
+The audit also caught two mistakes in the first export, both fixed here:
+
+* single-character labels were skipped because the scan required two
+  characters, which missed the twelve `円` strings in the money-book data;
+* the intro offsets in `intro_en.json` are absolute ROM offsets, but they were
+  written as ARM9 offsets, so 18 intro lines appeared a second time as
+  "untranslated" and one real system string (`0x94964`) was hidden by the
+  collision.
+
+The export is now 2296 rows, and every one of the 421 kana-containing ARM9 runs
+is represented.
 
 ## Width rules (important)
 
@@ -63,10 +92,10 @@ These are real Japanese strings still reachable in the code but not covered by
 * **Calendar holidays** at `0x8EF88`-`0x8F0B8` (休日, 元日, 海の日, ...) and the
   substitute-holiday names at `0x8F170`/`0x8F180`. The calendar still shows
   these in Japanese.
-* **Money book units** `くりこしきん`, and the `%d万` / `%d億` format strings.
-* **Profile registration dialogue** at `0x90890`-`0x90B88` (the first-run
-  questions and reactions). The same lines also exist translated in the intro
-  block at `0x94874`; these copies are separate and currently Japanese.
+* **Money book units** `くりこしきん`, the `%d万` / `%d億` format strings and the
+  twelve `円` labels at `0x8FA9C`-`0x8FAC8`.
+* The first-run profile questions are **not** in this list: they are the intro
+  strings at ARM9 `0x90874`-`0x90BB0` and are already translated.
 * **Save/data management and system messages** at `0x93E00`-`0x95260`: memory
   warnings, "clear the save data?", DS card errors, name-length warnings.
 * **Small confirmation lines** such as `まちがい！`, `このアイテムを\nつかいますか？`,
@@ -78,10 +107,12 @@ These are real Japanese strings still reachable in the code but not covered by
 ## Diary comment caveat
 
 The corpus has 1700 non-empty comment cells, but only 1568 are translated. The
-missing 132 are all in the **sixth column**, which is stored **without quotes**
-in the CSV. `tools/comment_csv.py` only rewrites quoted fields, so those cells
-are left as Japanese and there is no English for them in `comment_en.py`. Any
-retranslation of them needs a matching change in the rewriter as well.
+missing 132 cells are stored **without quotes** in the CSV: 131 of them are in
+the sixth column, plus `comment03.csv` row 34 column 2 (`はるやすみ～♪`).
+`tools/comment_csv.py` only rewrites quoted fields, so those cells stay Japanese
+and there is no English for them in `comment_en.py`. Any retranslation of them
+needs a matching change in the rewriter as well; the CSV marks every one of them
+with "stored without quotes" in `notes`.
 
 ## What is not in this file
 

@@ -2,36 +2,36 @@
 ARM9 string,arm9:0x088C38,"文字数が
 オーバーしています！
 これ以上の文字は
-記録できません！",,untranslated,4+10+8+8,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+記録できません！",,untranslated,4+10+8+8,"in ARM9, not translated by the current build; still Japanese in game"
 ARM9 string,arm9:0x08F504,"さん
-ですね",,untranslated,2+3,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08EF88,休日,,untranslated,2,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08EF90,休日,,untranslated,2,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08EF98,元日,,untranslated,2,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08EFA0,休日,,untranslated,2,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08EFA8,休日,,untranslated,2,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08EFB0,海の日,,untranslated,3,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08EFB8,海の日,,untranslated,3,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08EFC0,体育の日,,untranslated,4,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08EFCC,文化の日,,untranslated,4,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08EFD8,春分の日,,untranslated,4,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08EFE4,秋分の日,,untranslated,4,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08EFF0,体育の日,,untranslated,4,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08EFFC,みどりの日,,untranslated,5,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08F008,みどりの日,,untranslated,5,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08F014,こどもの日,,untranslated,5,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08F020,せいじんの日,,untranslated,6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08F030,せいじんの日,,untranslated,6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08F040,しょうわの日,,untranslated,6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08F050,けいろうの日,,untranslated,6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08F060,けいろうの日,,untranslated,6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08F070,てんのう誕生日,,untranslated,7,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08F080,てんのう誕生日,,untranslated,7,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08F090,きんろう感謝の日,,untranslated,8,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08F0A4,けんぽうきねん日,,untranslated,8,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08F0B8,けんこくきねんの日,,untranslated,9,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08F170,ふりかえ休日,,untranslated,6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-calendar holiday,arm9:0x08F180,こくみんの休日,,untranslated,7,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+ですね",,untranslated,2+3,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08EF88,休日,,untranslated,2,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08EF90,休日,,untranslated,2,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08EF98,元日,,untranslated,2,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08EFA0,休日,,untranslated,2,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08EFA8,休日,,untranslated,2,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08EFB0,海の日,,untranslated,3,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08EFB8,海の日,,untranslated,3,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08EFC0,体育の日,,untranslated,4,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08EFCC,文化の日,,untranslated,4,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08EFD8,春分の日,,untranslated,4,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08EFE4,秋分の日,,untranslated,4,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08EFF0,体育の日,,untranslated,4,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08EFFC,みどりの日,,untranslated,5,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08F008,みどりの日,,untranslated,5,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08F014,こどもの日,,untranslated,5,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08F020,せいじんの日,,untranslated,6,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08F030,せいじんの日,,untranslated,6,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08F040,しょうわの日,,untranslated,6,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08F050,けいろうの日,,untranslated,6,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08F060,けいろうの日,,untranslated,6,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08F070,てんのう誕生日,,untranslated,7,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08F080,てんのう誕生日,,untranslated,7,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08F090,きんろう感謝の日,,untranslated,8,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08F0A4,けんぽうきねん日,,untranslated,8,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08F0B8,けんこくきねんの日,,untranslated,9,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08F170,ふりかえ休日,,untranslated,6,"in ARM9, not translated by the current build; still Japanese in game"
+calendar holiday,arm9:0x08F180,こくみんの休日,,untranslated,7,"in ARM9, not translated by the current build; still Japanese in game"
 date format,arm9:0x08EF6C,金,Fri,translated,1,weekday text rewritten in place (same slot)
 date format,arm9:0x08EF70,月,Mon,translated,1,weekday text rewritten in place (same slot)
 date format,arm9:0x08EF74,火,Tue,translated,1,weekday text rewritten in place (same slot)
@@ -89,7 +89,7 @@ sent a
 comment!
 so nice
 huh? 心",translated,8+8+8+7+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r02 c6,ばぶ笑,,untranslated,3,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r02 c6,ばぶ笑,,untranslated,3,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r03 c1,"友達ニックネーム
 から　コメント
 もらえたね～。
@@ -135,7 +135,7 @@ sent a
 note!
 now
 answer!",translated,8+8+6+4+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r03 c6,ばぶばぶ笑,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r03 c6,ばぶばぶ笑,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r04 c1,"あしたは
 ○ニックネーム○
 の　たんじょうび
@@ -193,7 +193,7 @@ diary comment,comment00.csv r06 c5,"たしか　あしたは
 友達ニックネーム
 b-day
 is it?",translated,8+8+8+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r06 c6,ばぶ？,,untranslated,3,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r06 c6,ばぶ？,,untranslated,3,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r07 c1,"シールを
 つかったんだね。
 シールって
@@ -217,7 +217,7 @@ diary comment,comment00.csv r07 c5,"シールを
 stick
 so
 fun 心!",translated,4+5+4+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r07 c6,ばぶばぶぶ！,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r07 c6,ばぶばぶぶ！,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r08 c1,"あたらしい
 リーフレットは
 きもちいいよね笑","New
@@ -243,7 +243,7 @@ diary comment,comment00.csv r08 c5,"このリーフレット
 スキだなぁ片","Leaflet
 is so
 nice 心",translated,8+7+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r08 c6,ばぶばぶ笑,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r08 c6,ばぶばぶ笑,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r09 c1,"あたらしい
 いろえんぴつで
 にっきを　かくと
@@ -269,7 +269,7 @@ diary comment,comment00.csv r09 c5,"こんな
 あるんだね笑","Wow
 pencils
 exist!",translated,3+7+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r09 c6,ばぶ～笑,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r09 c6,ばぶ～笑,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r10 c1,"きょうの
 フードorドリンク
 おいしかったよ！
@@ -303,7 +303,7 @@ diary comment,comment00.csv r10 c5,"きょうの
 ありがとう笑","So
 tasty!
 Thank!",translated,4+9+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r10 c6,ばぶ笑,,untranslated,3,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r10 c6,ばぶ笑,,untranslated,3,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r11 c1,"フードorドリンク
 すっごく
 おいしかったよ片
@@ -345,7 +345,7 @@ drink
 really
 ○ニックネーム○
 thank 心",translated,9+5+8+8+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r11 c6,ばぶ～ばぶ～笑,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r11 c6,ばぶ～ばぶ～笑,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r12 c1,"いっしゅうかん
 まいにち　にっき
 かいたね！
@@ -387,7 +387,7 @@ day
 note
 wow!
 great 心",translated,7+4+4+4+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r12 c6,ばぶばぶ驚,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r12 c6,ばぶばぶ驚,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r13 c1,"こんげつ
 まいにち　にっき　かいたね驚
 らいげつも
@@ -427,7 +427,7 @@ all
 day
 notes!
 wow 心",translated,4+4+4+7+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r13 c6,ばぶぶっ驚,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r13 c6,ばぶぶっ驚,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r14 c1,"ずっと　にっき
 かかれてないから
 しんぱい
@@ -461,7 +461,7 @@ post",translated,7+7+4+5,"from Chiffon; fixed slot, keep every line within the J
 diary comment,comment00.csv r14 c5,"わすれられたかと
 おもったよ～…泣","I was
 worried!",translated,8+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r14 c6,ばぶ…泣,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r14 c6,ばぶ…泣,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r15 c1,"え～ん涙
 ひさしぶり～！
 わすれられたかと
@@ -497,7 +497,7 @@ diary comment,comment00.csv r15 c5,"よかった～。
 I
 was
 forgot 汗",translated,6+5+7+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r15 c6,ば・ばぶ～…汗,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r15 c6,ば・ばぶ～…汗,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r16 c1,"こんしゅうも
 いっしゅうかん
 がんばろ～！","This
@@ -525,7 +525,7 @@ diary comment,comment00.csv r16 c5,"○ニックネーム○
 がんばろ～！","○ニックネーム○
 week
 go on!",translated,8+6+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r16 c6,ばぶば～ぶ片,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r16 c6,ばぶば～ぶ片,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r17 c1,"あしたの
 じゅんびは
 もう　できた？","All
@@ -547,7 +547,7 @@ huh?",translated,3+7+4,"from Chiffon; fixed slot, keep every line within the Jap
 diary comment,comment00.csv r17 c5,"きょうは
 どうだった？","How
 was it",translated,4+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r17 c6,ばぶばぶ。,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r17 c6,ばぶばぶ。,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r18 c1,"きょうの
 ごごからのこと
 かいた？","Did
@@ -571,7 +571,7 @@ to go in",translated,4+5+8,"from Chiffon; fixed slot, keep every line within the
 diary comment,comment00.csv r18 c5,"がっこうって
 たのしそう～。","School
 is fun!",translated,6+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r18 c6,ばぶばぶ？,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r18 c6,ばぶばぶ？,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r19 c1,"もうちょっとで
 こんしゅうも
 おわり！
@@ -599,7 +599,7 @@ diary comment,comment00.csv r19 c5,"いつも
 is fun
 to learn
 lots!",translated,3+7+8+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r19 c6,ばぶっ！,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r19 c6,ばぶっ！,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r20 c1,"こんしゅうも
 たのしかったね！","Good
 week!",translated,6+8,"from Cinnamoroll; fixed slot, keep every line within the Japanese cell count"
@@ -625,7 +625,7 @@ diary comment,comment00.csv r20 c5,"こんしゅうも
 たのしかったね笑","A very
 fun
 week 心",translated,6+4+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r20 c6,ば～ぶ　ば～ぶ。,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r20 c6,ば～ぶ　ば～ぶ。,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r21 c1,"にちようびは
 どこに　いくの？","Sunday
 where?",translated,6+8,"from Cinnamoroll; fixed slot, keep every line within the Japanese cell count"
@@ -653,7 +653,7 @@ diary comment,comment00.csv r21 c5,"にちようびの
 きまってた？","Sunday
 plan
 ready?",translated,6+4+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r21 c6,ばぶぶ！,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r21 c6,ばぶぶ！,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r22 c1,"あしたの
 じゅんびは
 バッチリ？","All
@@ -679,7 +679,7 @@ diary comment,comment00.csv r22 c5,"また
 がんばろう片","On
 we go
 at it!",translated,2+7+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r22 c6,ばぶぶぶ！！,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r22 c6,ばぶぶぶ！！,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r23 c1,"あした
 たのしいことが
 あるといいね～片","May
@@ -703,7 +703,7 @@ play?",translated,4+8+7,"from Chiffon; fixed slot, keep every line within the Ja
 diary comment,comment00.csv r23 c5,"あしたは　なに
 しようかな～。","What to
 do now?",translated,7+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r23 c6,ばぶば～ぶ！,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r23 c6,ばぶば～ぶ！,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r24 c1,"あしたは
 カフェの
 おてつだい
@@ -739,7 +739,7 @@ diary comment,comment00.csv r24 c5,"あしたは
 I go
 for
 drive?",translated,4+5+3+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r24 c6,ばぶばぶ。,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r24 c6,ばぶばぶ。,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r25 c1,"あしたは
 きょうよりも
 もっと
@@ -777,7 +777,7 @@ diary comment,comment00.csv r25 c5,"きょうは
 read a
 lot of
 books! 心",translated,4+7+8+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r25 c6,ばぶばぶ？,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r25 c6,ばぶばぶ？,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r26 c1,"○ニックネーム○
 と　いっしょだと
 いつも
@@ -807,7 +807,7 @@ diary comment,comment00.csv r26 c5,"○ニックネーム○
 we
 are pal
 fun 心",translated,8+5+7+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r26 c6,ばぶっ！,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r26 c6,ばぶっ！,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r27 c1,"○ニックネーム○
 の　にっきを
 よんでると
@@ -847,7 +847,7 @@ diary comment,comment00.csv r27 c5,"○ニックネーム○
 すきだよ笑","○ニックネーム○
 Love
 this!",translated,8+5+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r27 c6,ば～ぶ　ば～ぶ笑,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r27 c6,ば～ぶ　ば～ぶ笑,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r28 c1,"あしたも
 げんきに
 がんばろ～！","Up
@@ -867,7 +867,7 @@ diary comment,comment00.csv r28 c5,"あしたも
 がんばろう！","Have
 fun
 today!",translated,4+4+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r28 c6,ばぶぶ！,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r28 c6,ばぶぶ！,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r29 c1,"ボク
 あしたも
 がんばるよ～笑","I
@@ -899,7 +899,7 @@ diary comment,comment00.csv r29 c5,"あしたも
 good
 fun
 days!",translated,4+5+5+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r29 c6,ばぶぶぶ！！,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r29 c6,ばぶぶぶ！！,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r30 c1,"まいにち
 たのしいことが
 あると
@@ -929,7 +929,7 @@ diary comment,comment00.csv r30 c5,"まいにち
 for
 it
 reading",translated,4+5+2+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r30 c6,ばぶぶ！　ばぶ！,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r30 c6,ばぶぶ！　ばぶ！,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r31 c1,"○ニックネーム○
 の　まわりには
 きょうが
@@ -971,7 +971,7 @@ grown
 up day.
 You all
 grown!",translated,4+7+8+8+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r31 c6,ばぶばぶ？,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r31 c6,ばぶばぶ？,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r32 c1,"きょうから
 だんだん
 くらくなるのが
@@ -1003,7 +1003,7 @@ even day
 light
 dark
 same",translated,4+8+7+4+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r32 c6,ばぶっ！,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r32 c6,ばぶっ！,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r33 c1,"きょうは
 うみの日だから
 みんなで　うみに
@@ -1043,7 +1043,7 @@ diary comment,comment00.csv r33 c5,"うみの日に
 day, we
 swam
 so fun!",translated,5+8+7+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r33 c6,ば～ぶ　ば～ぶ。,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r33 c6,ば～ぶ　ば～ぶ。,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r34 c1,"きょうは
 けいろうの日。
 おじいちゃん
@@ -1087,7 +1087,7 @@ diary comment,comment00.csv r34 c5,"けいろうの日。
 day.
 Be
 kind!",translated,7+6+5+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r34 c6,ばぶぶ！,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r34 c6,ばぶぶ！,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r35 c1,"きょうから
 だんだん　はやく
 くらくなるね～。","Night
@@ -1117,7 +1117,7 @@ even day
 night
 and day
 same",translated,4+8+7+8+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r35 c6,ばぶぶぶ！！,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r35 c6,ばぶぶぶ！！,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r36 c1,"きょうは
 みんなで
 いろんなスポーツ
@@ -1155,7 +1155,7 @@ all
 play
 some
 sport!",translated,4+4+5+4+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r36 c6,ばぶぶ！　ばぶ！,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r36 c6,ばぶぶ！　ばぶ！,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r37 c1,"きょうは
 ははの日だよ笑
 おかあさんに
@@ -1191,7 +1191,7 @@ diary comment,comment00.csv r37 c5,"きょうは
 day! A
 mom
 gift?",translated,4+7+3+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r37 c6,ばぶぶぶ！！,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r37 c6,ばぶぶぶ！！,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r38 c1,"きょうは
 ちちの日笑
 おとうさんに
@@ -1233,7 +1233,7 @@ day, so
 for
 dad,
 yes?",translated,4+7+7+5+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment00.csv r38 c6,ばぶぶ！　ばぶ！,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment00.csv r38 c6,ばぶぶ！　ばぶ！,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment00.csv r39 c1,"ことしは
 ○ニックネーム○
 と　いっしょで
@@ -1318,7 +1318,7 @@ diary comment,comment01.csv r01 c5,"さむい日が
 cold
 warm ok
 too!",translated,5+4+7+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment01.csv r01 c6,ばぶー茶,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment01.csv r01 c6,ばぶー茶,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment01.csv r02 c1,"○ニックネーム○
 きょう
 さむかったね～。
@@ -1354,7 +1354,7 @@ diary comment,comment01.csv r02 c5,"○ニックネーム○
 なに　かったの？","○ニックネーム○
 what'd u
 buy??",translated,8+8+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment01.csv r02 c6,ばぶ　ばぶー覚,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment01.csv r02 c6,ばぶ　ばぶー覚,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment01.csv r03 c1,"さむいけど
 がんばろー！","cold,
 go go!",translated,5+6,"from Cinnamoroll; fixed slot, keep every line within the Japanese cell count"
@@ -1384,7 +1384,7 @@ year too
 I just
 can't
 wait 片",translated,4+8+6+5+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment01.csv r03 c6,ばぶ？TV,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment01.csv r03 c6,ばぶ？TV,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment01.csv r04 c1,"さむいけど
 おさんぽ
 たのしいな～笑","brrr,
@@ -1418,7 +1418,7 @@ diary comment,comment01.csv r04 c5,"シナモンくんに
 Cinna
 how
 study筆",translated,7+6+4+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment01.csv r04 c6,ば・ばぶ～照,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment01.csv r04 c6,ば・ばぶ～照,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment01.csv r05 c1,"○ニックネーム○
 かぜひかないよう
 きをつけてね片","○ニックネーム○
@@ -1448,7 +1448,7 @@ diary comment,comment01.csv r05 c5,"ことしも
 よろしくね！","this
 me:
 pals!!",translated,4+3+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment01.csv r05 c6,ばぶばぶ？汗,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment01.csv r05 c6,ばぶばぶ？汗,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment01.csv r06 c1,"あたらしい
 としに　なると
 なんだか
@@ -1482,7 +1482,7 @@ diary comment,comment01.csv r06 c5,"１月は　えいごで
 って　いうのさ。","Jan is
 January
 in Eng.!",translated,8+7+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment01.csv r06 c6,ばぶばぶばぶ紙,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment01.csv r06 c6,ばぶばぶばぶ紙,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment01.csv r07 c1,"まいにち
 さむいから
 いやに
@@ -1518,7 +1518,7 @@ is a
 new
 one
 start 笑",translated,4+5+4+4+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment01.csv r07 c6,ば～ぶ？本,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment01.csv r07 c6,ば～ぶ？本,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment01.csv r08 c1,"きょう　いいこと
 あったかな？","any
 good?",translated,8+6,"from Cinnamoroll; fixed slot, keep every line within the Japanese cell count"
@@ -1548,7 +1548,7 @@ play!
 with
 pals!
 fun!! 笑",translated,4+5+4+7+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment01.csv r08 c6,ばぶばぶば～笑,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment01.csv r08 c6,ばぶばぶば～笑,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment01.csv r09 c1,"あけまして
 おめでと～！
 ことしも
@@ -1592,7 +1592,7 @@ fun
 fun 片",translated,5+6+4+4+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
 diary comment,comment01.csv r09 c6,"ばぶばぶぶ
 ばぶばぶ～片","babu
-babu 片",translated,5+6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+babu 片",translated,5+6,"from Milk; fixed slot, keep every line within the Japanese cell count"
 diary comment,comment01.csv r10 c1,"どんな　はつゆめ
 みたのかな？
 おしえてよ～。","what
@@ -2159,7 +2159,7 @@ diary comment,comment02.csv r01 c5,"きょう　ゲーム
 game!
 I'm the
 best!!",translated,7+5+8+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment02.csv r01 c6,ばぶー笑,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment02.csv r01 c6,ばぶー笑,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment02.csv r02 c1,"きょうも
 さむいね～。
 ぶるぶる……。","cold
@@ -2193,7 +2193,7 @@ diary comment,comment02.csv r02 c5,"２月は　えいごで
 called
 -
 Febru!!",translated,8+6+2+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment02.csv r02 c6,ばぶ　ばぶー家,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment02.csv r02 c6,ばぶ　ばぶー家,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment02.csv r03 c1,"いまのクラスとも
 もうすこしで
 おわかれ？
@@ -2231,7 +2231,7 @@ diary comment,comment02.csv r03 c5,"かぜを
 warm
 & don't
 get cold",translated,3+7+7+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment02.csv r03 c6,ばぶ♪,,untranslated,3,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment02.csv r03 c6,ばぶ♪,,untranslated,3,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment02.csv r04 c1,"さむくて
 こおっちゃうかと
 おもったよ～汗","so
@@ -2271,7 +2271,7 @@ diary comment,comment02.csv r04 c5,"へやの　なかは
 warm!!
 out is
 cold!",translated,7+7+8+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment02.csv r04 c6,ば・ばぶ～雪,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment02.csv r04 c6,ば・ばぶ～雪,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment02.csv r05 c1,"ふゆでも
 さんぽは
 たのしいよ笑","even
@@ -2309,7 +2309,7 @@ diary comment,comment02.csv r05 c5,"へやで
 room!
 music
 playing",translated,3+5+5+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment02.csv r05 c6,ばぶばぶ丸,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment02.csv r05 c6,ばぶばぶ丸,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment02.csv r06 c1,"らいげつは
 ボクの
 たんじょうび！
@@ -2351,7 +2351,7 @@ diary comment,comment02.csv r06 c5,"○ニックネーム○
 what
 music重
 like?",translated,8+5+6+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment02.csv r06 c6,ばぶばぶばぶ心,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment02.csv r06 c6,ばぶばぶばぶ心,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment02.csv r07 c1,"さむさなんて
 みんなで
 ふきとばせー笑","cold?
@@ -2389,7 +2389,7 @@ to a
 hot tub
 so nice
 yay 笑",translated,4+5+8+7+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment02.csv r07 c6,ば～ぶ？茶,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment02.csv r07 c6,ば～ぶ？茶,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment02.csv r08 c1,"こたつって
 いいよね～笑
 ○ニックネーム○
@@ -2423,7 +2423,7 @@ diary comment,comment02.csv r08 c5,"アイススケート
 むずかしいね。","ice
 skating
 is hard",translated,7+7+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment02.csv r08 c6,ばぶばぶば～笑,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment02.csv r08 c6,ばぶばぶば～笑,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment02.csv r09 c1,"２月の
 はじまり～！
 さむいけど
@@ -2484,7 +2484,7 @@ eat age
 beans!",translated,5+3+8+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
 diary comment,comment02.csv r11 c6,"ばぶぶ　ばぶー！
 ばぶぶ　ばぶー！","bababoo
-bababoo",translated,8+8,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+bababoo",translated,8+8,"from Milk; fixed slot, keep every line within the Japanese cell count"
 diary comment,comment02.csv r12 c1,"きょうは
 みるくくんの
 たんじょうび
@@ -2532,7 +2532,7 @@ diary comment,comment02.csv r12 c6,"ばぶばぶばぶ！
 bababab
 babu!
 babu!
-babu~",translated,7+7+7+7+7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+babu~",translated,7+7+7+7+7,"from Milk; fixed slot, keep every line within the Japanese cell count"
 diary comment,comment02.csv r14 c1,"きょうは
 みんなで
 スケートに
@@ -2989,7 +2989,7 @@ diary comment,comment03.csv r01 c5,"３月は　えいごで
 いうんだよ～。","March
 is in
 English",translated,8+6+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment03.csv r01 c6,ばぶー笑,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment03.csv r01 c6,ばぶー笑,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment03.csv r02 c1,"エスプレッソくん
 に　ゲームで
 なかなか
@@ -3033,7 +3033,7 @@ diary comment,comment03.csv r02 c5,"クラスのみんなと
 swap
 with
 class 笑",translated,8+6+4+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment03.csv r02 c6,ばぶ　ばぶー陽,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment03.csv r02 c6,ばぶ　ばぶー陽,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment03.csv r03 c1,"だんだん
 あたたかく
 なってきたね～笑","warm
@@ -3067,7 +3067,7 @@ days:
 drive
 is
 fun! 笑",translated,4+5+5+5+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment03.csv r03 c6,ばぶ？茶,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment03.csv r03 c6,ばぶ？茶,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment03.csv r04 c1,"みるくくんは
 ボクのことを
 いつも
@@ -3109,7 +3109,7 @@ diary comment,comment03.csv r04 c5,"ボクたちの
 fate
 now?
 hmm?",translated,5+4+5+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment03.csv r04 c6,ば・ばぶ～驚,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment03.csv r04 c6,ば・ばぶ～驚,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment03.csv r05 c1,"この１ねんかん
 いろんなことが
 あったね～。","this yr
@@ -3143,7 +3143,7 @@ diary comment,comment03.csv r05 c5,"ねるのって
 Cappu's
 right!!
 I get",translated,5+6+8+7+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment03.csv r05 c6,ばぶばぶ？,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment03.csv r05 c6,ばぶばぶ？,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment03.csv r06 c1,"いまのうちに
 クラスの
 ともだちと
@@ -3179,7 +3179,7 @@ diary comment,comment03.csv r06 c5,"シナモンくんって
 came
 sky!!
 know?",translated,8+5+6+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment03.csv r06 c6,ばぶばぶばぶ♪,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment03.csv r06 c6,ばぶばぶばぶ♪,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment03.csv r07 c1,"クラスの
 みんなと
 プロフこうかん
@@ -3215,7 +3215,7 @@ diary comment,comment03.csv r07 c5,"きのう
 a moth
 fly
 yay笑",translated,3+6+5+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment03.csv r07 c6,ば～ぶ？部,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment03.csv r07 c6,ば～ぶ？部,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment03.csv r08 c1,"みんなとクラスが
 かわっても
 ボクは
@@ -3251,7 +3251,7 @@ slept照",translated,5+6+8+8+7,"from Chiffon; fixed slot, keep every line within
 diary comment,comment03.csv r08 c5,"はるに　なると
 きもちいいよね笑","spring
 nice 笑",translated,7+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment03.csv r08 c6,ばぶばぶば～笑,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment03.csv r08 c6,ばぶばぶば～笑,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment03.csv r09 c1,"３月も
 いっしょに
 がんばろ～笑","Mar
@@ -3411,7 +3411,7 @@ diary comment,comment03.csv r14 c6,"ばぶばぶばぶ！！
 ばぶば～ぶ贈
 ばぶばぶばぶ笑","babuba!!
 babu!!
-babu 笑",translated,8+6+7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+babu 笑",translated,8+6+7,"from Milk; fixed slot, keep every line within the Japanese cell count"
 diary comment,comment03.csv r15 c1,"きょう
 さんぽしてたら
 つくしんぼ
@@ -3616,7 +3616,7 @@ spring
 bkr
 out?
 where?",translated,2+6+3+4+6,"from Cinnamoroll; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment03.csv r34 c2,はるやすみ～♪,,untranslated,7,"from Cappuccino; fixed slot, keep every line within the Japanese cell count"
+diary comment,comment03.csv r34 c2,はるやすみ～♪,,untranslated,7,"from Cappuccino; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment03.csv r34 c3,"もう
 はるやすみ
 かな？","is
@@ -3789,7 +3789,7 @@ diary comment,comment04.csv r01 c5,"きょう
 on a
 drive
 yay! 笑",translated,3+4+5+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment04.csv r01 c6,ばぶー♪,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment04.csv r01 c6,ばぶー♪,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment04.csv r02 c1,"ゴールデン
 ウィークの
 よてい
@@ -3821,7 +3821,7 @@ diary comment,comment04.csv r02 c5,"はるは
 きもちいいね～笑","so
 warm
 nice 笑",translated,3+6+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment04.csv r02 c6,ばぶ　ばぶー！部,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment04.csv r02 c6,ばぶ　ばぶー！部,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment04.csv r03 c1,"おこづかいちょう
 は　ちゃんと
 つかってる？","your
@@ -3857,7 +3857,7 @@ diary comment,comment04.csv r03 c5,"あたらしい
 できたかな？","new
 pals
 any?",translated,5+4+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment04.csv r03 c6,ばぶ？紙,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment04.csv r03 c6,ばぶ？紙,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment04.csv r04 c1,"はるだね～。
 あたたかいね～笑","it's
 warm 笑",translated,6+8,"from Cinnamoroll; fixed slot, keep every line within the Japanese cell count"
@@ -3887,7 +3887,7 @@ diary comment,comment04.csv r04 c5,"４月は　えいごで
 って　いうんだ。","April
 is
 April!!",translated,8+5+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment04.csv r04 c6,ば・ばぶ～驚,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment04.csv r04 c6,ば・ばぶ～驚,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment04.csv r05 c1,"あたらしい
 ともだちと
 プロフこうかん
@@ -3921,7 +3921,7 @@ diary comment,comment04.csv r05 c5,"はるは　いろんな
 gives us
 new
 stuff 笑",translated,8+8+4+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment04.csv r05 c6,ばぶばぶ？茶,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment04.csv r05 c6,ばぶばぶ？茶,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment04.csv r06 c1,"あたらしい
 ともだちが
 できたら
@@ -3963,7 +3963,7 @@ diary comment,comment04.csv r06 c5,"クラスの
 all the
 names
 yet?",translated,4+8+7+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment04.csv r06 c6,ばぶばぶばぶ◎,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment04.csv r06 c6,ばぶばぶばぶ◎,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment04.csv r07 c1,"○ニックネーム○
 の　にっき
 スキだよ片","○ニックネーム○
@@ -3993,7 +3993,7 @@ w/ Cappu
 Zz...
 today
 ok?",translated,4+8+5+6+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment04.csv r07 c6,ば～ぶ？汗,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment04.csv r07 c6,ば～ぶ？汗,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment04.csv r08 c1,"きょう
 ちょうちょと
 いっしょに
@@ -4033,7 +4033,7 @@ diary comment,comment04.csv r08 c5,"あたらしい
 prof
 w/ new
 hm?",translated,5+5+7+3,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment04.csv r08 c6,ばぶばぶば～筆,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment04.csv r08 c6,ばぶばぶば～筆,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment04.csv r09 c1,"エイプリル
 フールで
 みんなから
@@ -4538,7 +4538,7 @@ diary comment,comment05.csv r01 c5,"５月は　えいごで
 いうんだ～。","May
 is
 'May'!",translated,8+5+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment05.csv r01 c6,ばぶー♪,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment05.csv r01 c6,ばぶー♪,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment05.csv r02 c1,"きょう
 いつのまにか
 カフェテラスで
@@ -4582,7 +4582,7 @@ a diary
 daily!
 ○ニックネーム○
 u?",translated,8+7+8+8+2,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment05.csv r02 c6,ばぶ　ばぶー笑,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment05.csv r02 c6,ばぶ　ばぶー笑,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment05.csv r03 c1,"○ニックネーム○
 が　にっきを
 かくのを　いつも
@@ -4620,7 +4620,7 @@ read
 so much
 learn!
 wow 笑",translated,6+5+7+6+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment05.csv r03 c6,ばぶ？筆,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment05.csv r03 c6,ばぶ？筆,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment05.csv r04 c1,"○ニックネーム○
 は　スケジュール
 つかってる？","○ニックネーム○
@@ -4650,7 +4650,7 @@ diary comment,comment05.csv r04 c5,"あしたは
 きこうかな～TO","what
 music
 tomo?",translated,4+8+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment05.csv r04 c6,ばばぶ～紙,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment05.csv r04 c6,ばばぶ～紙,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment05.csv r05 c1,"カフェシナモン
 は　きょうも
 おきゃくさんが
@@ -4690,7 +4690,7 @@ diary comment,comment05.csv r05 c5,"モーツアルトの
 tune!
 so calm
 inside ~",translated,7+7+8+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment05.csv r05 c6,ばぶばぶ？茶,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment05.csv r05 c6,ばぶばぶ？茶,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment05.csv r06 c1,"やきたての
 シナモンロールを
 たべると
@@ -4720,7 +4720,7 @@ diary comment,comment05.csv r06 c5,"ドライブにいくと
 きもちいいんだ笑","drive:
 wind is
 nice 笑",translated,8+7+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment05.csv r06 c6,ばぶばぶばぶ片,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment05.csv r06 c6,ばぶばぶばぶ片,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment05.csv r07 c1,"きょうも
 カフェシナモン
 の　おねえさんの
@@ -4760,7 +4760,7 @@ diary comment,comment05.csv r07 c5,"５月は　なんだか
 sky
 looks
 green!!",translated,8+3+6+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment05.csv r07 c6,ば～ぶ？部,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment05.csv r07 c6,ば～ぶ？部,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment05.csv r08 c1,"きょうは
 こうえんで
 みんなと
@@ -4796,7 +4796,7 @@ diary comment,comment05.csv r08 c5,"あしたは
 よもうかな？","what
 book本
 next?",translated,4+7+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment05.csv r08 c6,ばぶばぶば～心,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment05.csv r08 c6,ばぶばぶば～心,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment05.csv r09 c1,"ゴールデン
 ウィークの
 まっただなか！
@@ -5322,7 +5322,7 @@ diary comment,comment06.csv r01 c5,"あめの日傘は
 よみたいね。","rainy傘
 read a本
 or nap",translated,6+8+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment06.csv r01 c6,ばぶー傘,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment06.csv r01 c6,ばぶー傘,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment06.csv r02 c1,"きょう
 あじさいが
 きれいだったよ笑","the
@@ -5354,7 +5354,7 @@ diary comment,comment06.csv r02 c5,"６月は　えいごで
 いうんだよ。","June
 in Eng
 = June",translated,8+7+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment06.csv r02 c6,ばぶ　ばぶー雲,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment06.csv r02 c6,ばぶ　ばぶー雲,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment06.csv r03 c1,"きょうは
 みんなで
 サッカー部を
@@ -5388,7 +5388,7 @@ diary comment,comment06.csv r03 c5,"きょう
 frog
 jumped
 out! ah!",translated,3+4+7+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment06.csv r03 c6,ばぶ♪,,untranslated,3,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment06.csv r03 c6,ばぶ♪,,untranslated,3,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment06.csv r04 c1,"きょう
 たのしい　ゆめを
 みちゃった！
@@ -5424,7 +5424,7 @@ diary comment,comment06.csv r04 c5,"にじの　はしは
 the
 end?
 where?",translated,7+3+5+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment06.csv r04 c6,ば・ばぶ～部,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment06.csv r04 c6,ば・ばぶ～部,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment06.csv r05 c1,"○ニックネーム○
 だ～いすき！
 にっきを　よむと
@@ -5456,7 +5456,7 @@ happy!!!",translated,5+6+4+4+8,"from Chiffon; fixed slot, keep every line within
 diary comment,comment06.csv r05 c5,"カサ傘で　そらを
 とべるかなぁ？雲","can I
 fly傘?雲",translated,8+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment06.csv r05 c6,ばぶばぶ？茶,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment06.csv r05 c6,ばぶばぶ？茶,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment06.csv r06 c1,"きょうも
 おてつだい～笑
 ○ニックネーム○
@@ -5498,7 +5498,7 @@ diary comment,comment06.csv r06 c5,"もう　つゆいり
 season
 here!!
 yuck嫌",translated,7+7+6+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment06.csv r06 c6,ばぶばぶばぶ丸,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment06.csv r06 c6,ばぶばぶばぶ丸,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment06.csv r07 c1,"あめの日傘が
 おおいから
 さんぽに　いく日
@@ -5536,7 +5536,7 @@ diary comment,comment06.csv r07 c5,"きょうは
 a movie
 at
 home 笑",translated,4+8+4+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment06.csv r07 c6,ば～ぶ？陽,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment06.csv r07 c6,ば～ぶ？陽,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment06.csv r08 c1,"きょう
 コルネと
 いっしょに
@@ -5576,7 +5576,7 @@ book本
 read?
 any
 picks?",translated,4+7+6+5+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment06.csv r08 c6,ばぶばぶば～筆,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment06.csv r08 c6,ばぶばぶば～筆,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment06.csv r09 c1,"こんげつも
 あめ傘に
 まけないよう
@@ -6137,7 +6137,7 @@ diary comment,comment07.csv r01 c5,"７月は　えいごで
 いうんだ～。","July is
 'July'
 in Eng",translated,8+7+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment07.csv r01 c6,ばぶー！,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment07.csv r01 c6,ばぶー！,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment07.csv r02 c1,"プールは
 たのしいな～笑","pool
 fun 笑",translated,4+7,"from Cinnamoroll; fixed slot, keep every line within the Japanese cell count"
@@ -6159,7 +6159,7 @@ hm?",translated,8+5+3,"from Chiffon; fixed slot, keep every line within the Japa
 diary comment,comment07.csv r02 c5,"みんな　プール
 たのしそう。","all at
 pool!!",translated,7+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment07.csv r02 c6,ばぶ　ばぶー笑,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment07.csv r02 c6,ばぶ　ばぶー笑,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment07.csv r03 c1,"まいにち
 あついね～汗
 とけちゃいそう！","hot
@@ -6191,7 +6191,7 @@ diary comment,comment07.csv r03 c5,"うみ　って
 body
 floats
 weird!",translated,5+4+8+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment07.csv r03 c6,ばぶ？筆,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment07.csv r03 c6,ばぶ？筆,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment07.csv r04 c1,"ひかげをさがして
 さんぽを
 してきたよ～笑","found
@@ -6227,7 +6227,7 @@ diary comment,comment07.csv r04 c5,"なつやすみには
 read
 my 本
 books!",translated,7+4+4+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment07.csv r04 c6,ばばぶ～♪,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment07.csv r04 c6,ばばぶ～♪,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment07.csv r05 c1,"きょう
 サッカー部して
 あそんだよ。
@@ -6265,7 +6265,7 @@ fun!!
 ○ニックネーム○
 ever
 no?",translated,7+6+8+7+3,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment07.csv r05 c6,ばぶばぶ？汗,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment07.csv r05 c6,ばぶばぶ？汗,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment07.csv r06 c1,"きょうの
 しゅくだいは
 ばっちり？","your
@@ -6297,7 +6297,7 @@ lots of
 book 本
 today.
 fun 笑",translated,4+8+6+7+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment07.csv r06 c6,ばぶばぶばぶ！,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment07.csv r06 c6,ばぶばぶばぶ！,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment07.csv r07 c1,"ことしの　なつも
 サーフィンに
 チャレンジ！","this
@@ -6329,7 +6329,7 @@ diary comment,comment07.csv r07 c5,"なつやすみって
 ワクワク笑","summer
 yay
 so 笑",translated,7+4+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment07.csv r07 c6,ば～ぶ心,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment07.csv r07 c6,ば～ぶ心,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment07.csv r08 c1,"カフェシナモン
 で　つめたい
 ジュースが
@@ -6369,7 +6369,7 @@ it!!
 ○ニックネーム○
 book 本
 = fun",translated,6+4+8+7+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment07.csv r08 c6,ばぶばぶば～！部,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment07.csv r08 c6,ばぶばぶば～！部,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment07.csv r09 c1,"うみびらき！
 みんなで
 たのしく
@@ -6862,7 +6862,7 @@ diary comment,comment08.csv r01 c5,"はなびの
 so
 loud
 jump驚",translated,4+3+4+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment08.csv r01 c6,ばぶー♪,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment08.csv r01 c6,ばぶー♪,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment08.csv r02 c1,"きょう
 みんなでプールに
 いったんだよ～笑","we
@@ -6894,7 +6894,7 @@ diary comment,comment08.csv r02 c5,"ラジオたいそう
 いってる？","morning
 work
 out?",translated,7+4+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment08.csv r02 c6,ばぶ　ばぶー重,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment08.csv r02 c6,ばぶ　ばぶー重,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment08.csv r03 c1,"ボク　はなび
 だいすき～笑","I love
 booms!",translated,6+6,"from Cinnamoroll; fixed slot, keep every line within the Japanese cell count"
@@ -6926,7 +6926,7 @@ diary comment,comment08.csv r03 c5,"８月は　えいごで
 いうんだ～。","Aug =
 August
 in Eng",translated,8+8+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment08.csv r03 c6,ばぶ汗,,untranslated,3,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment08.csv r03 c6,ばぶ汗,,untranslated,3,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment08.csv r04 c1,"カフェ・シナモン
 の　おねえさんに
 アイス　かって
@@ -6964,7 +6964,7 @@ gig!!笑
 ○ニックネーム○
 been to
 a gig?",translated,6+7+8+8+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment08.csv r04 c6,ば・ばぶ～驚,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment08.csv r04 c6,ば・ばぶ～驚,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment08.csv r05 c1,"きょう
 みんなで　うみに
 いってきたんだ。
@@ -7004,7 +7004,7 @@ day:
 book本
 shade
 rest!",translated,5+4+5+5+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment08.csv r05 c6,ばぶばぶ片,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment08.csv r05 c6,ばぶばぶ片,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment08.csv r06 c1,"なつやすみ
 いっぱい
 あそんじゃおう！","sum-
@@ -7038,7 +7038,7 @@ diary comment,comment08.csv r06 c5,"なつやすみの
 どう？","summer
 work?
 hm?",translated,6+6+3,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment08.csv r06 c6,ばぶばぶばぶ笑,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment08.csv r06 c6,ばぶばぶばぶ笑,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment08.csv r07 c1,"なつやすみの
 しゅくだいは
 もう　できた？","summer
@@ -7074,7 +7074,7 @@ with all
 = fun!
 ○ニックネーム○
 you?",translated,4+8+6+8+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment08.csv r07 c6,ば～ぶ？部,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment08.csv r07 c6,ば～ぶ？部,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment08.csv r08 c1,"きょう
 みんなで
 ムシとりに
@@ -7112,7 +7112,7 @@ diary comment,comment08.csv r08 c5,"○ニックネーム○
 fest
 yet?
 go??",translated,8+4+5+4,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment08.csv r08 c6,ばぶばぶば～！部,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment08.csv r08 c6,ばぶばぶば～！部,,untranslated,8,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment08.csv r09 c1,"きょうから８月。
 なつ　ほんばん
 ってかんじだね！","hello
@@ -7692,7 +7692,7 @@ swim!!",translated,3+5+6+3+7,"from Chiffon; fixed slot, keep every line within t
 diary comment,comment09.csv r01 c5,"しんがっきは
 どうかな？","new
 term?",translated,6+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment09.csv r01 c6,ばぶー笑,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment09.csv r01 c6,ばぶー笑,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment09.csv r02 c1,"また　あたらしい
 たいふうが
 くるかな？","a new
@@ -7726,7 +7726,7 @@ diary comment,comment09.csv r02 c5,"なつが　おわった
 かんじだね。","summer
 is
 over!!",translated,8+4+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment09.csv r02 c6,ばぶ　ばぶー泣,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment09.csv r02 c6,ばぶ　ばぶー泣,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment09.csv r03 c1,"きょうは
 エスプレッソくん
 に　べんきょう
@@ -7766,7 +7766,7 @@ diary comment,comment09.csv r03 c5,"９月は　えいごで
 って　いうんだ。","Sep = in
 Eng:
 Sept!!",translated,8+6+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment09.csv r03 c6,ばぶ？筆,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment09.csv r03 c6,ばぶ？筆,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment09.csv r04 c1,"まだまだ
 あつい日も
 あるよね～。","so
@@ -7796,7 +7796,7 @@ pract.
 today!
 band
 fun ♪",translated,7+6+7+4+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment09.csv r04 c6,ば・ばぶ～♪,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment09.csv r04 c6,ば・ばぶ～♪,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment09.csv r05 c1,"○ニックネーム○
 の　にっきを
 たのしみに
@@ -7836,7 +7836,7 @@ diary comment,comment09.csv r05 c5,"がっこう
 started
 fun??
 go too!!",translated,4+7+5+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment09.csv r05 c6,ばぶばぶ？傘,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment09.csv r05 c6,ばぶばぶ？傘,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment09.csv r06 c1,"おてつだいって
 たのしいな～笑","helping
 fun! 笑",translated,7+7,"from Cinnamoroll; fixed slot, keep every line within the Japanese cell count"
@@ -7868,7 +7868,7 @@ diary comment,comment09.csv r06 c5,"モカちゃんが
 brush!
 shiny!!
 now!!",translated,6+6+7+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment09.csv r06 c6,ばぶばぶばぶ心,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment09.csv r06 c6,ばぶばぶばぶ心,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment09.csv r07 c1,"なつやすみが
 なつかしいね～。","miss
 break!!",translated,6+8,"from Cinnamoroll; fixed slot, keep every line within the Japanese cell count"
@@ -7902,7 +7902,7 @@ film
 today
 films
 fun! 笑",translated,8+4+5+6+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment09.csv r07 c6,ば～ぶ？陽,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment09.csv r07 c6,ば～ぶ？陽,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment09.csv r08 c1,"あしたも
 うんどうかいの
 れんしゅう？
@@ -7934,7 +7934,7 @@ diary comment,comment09.csv r08 c5,"はやく
 ならないかな～。","oh
 cool
 days now",translated,3+4+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment09.csv r08 c6,ばぶばぶば～汗,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment09.csv r08 c6,ばぶばぶば～汗,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment09.csv r09 c1,"きょうは
 みんなと
 ひさしぶりに
@@ -8347,7 +8347,7 @@ time!
 art is
 boom!!
 wow 笑",translated,6+5+6+7+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment10.csv r01 c6,ばぶーTO,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment10.csv r01 c6,ばぶーTO,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment10.csv r02 c1,"これから
 だんだん　さむく
 なるのかな？","will
@@ -8381,7 +8381,7 @@ diary comment,comment10.csv r02 c5,"どくしょの
 fall 本
 read all
 the!!",translated,5+6+8+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment10.csv r02 c6,ばぶ　ばぶー♪,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment10.csv r02 c6,ばぶ　ばぶー♪,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment10.csv r03 c1,"スポーツの
 あきだね～。
 きょうは　なにか
@@ -8415,7 +8415,7 @@ diary comment,comment10.csv r03 c5,"１０月は
 is
 Oct!!
 in Eng.!",translated,4+4+6+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment10.csv r03 c6,ばぶ重,,untranslated,3,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment10.csv r03 c6,ばぶ重,,untranslated,3,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment10.csv r04 c1,"げいじゅつの
 あきだね～。
 そうだっ！
@@ -8455,7 +8455,7 @@ diary comment,comment10.csv r04 c5,"あきって
 music
 so
 slow!!",translated,4+5+5+9,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment10.csv r04 c6,ば・ばぶ～心,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment10.csv r04 c6,ば・ばぶ～心,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment10.csv r05 c1,"しょくよくの
 あきだね～。
 ボクは　まいにち
@@ -8499,7 +8499,7 @@ diary comment,comment10.csv r05 c5,"きょうは
 Mozart
 today
 now!",translated,4+7+5+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment10.csv r05 c6,ばぶばぶ？茶,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment10.csv r05 c6,ばぶばぶ？茶,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment10.csv r06 c1,"あかとんぼが
 きもちよさそうに
 とんでたよ～笑","red
@@ -8533,7 +8533,7 @@ diary comment,comment10.csv r06 c5,"○ニックネーム○
 so art
 arty!
 wow",translated,8+6+7+3,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment10.csv r06 c6,ばぶばぶばぶ筆,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment10.csv r06 c6,ばぶばぶばぶ筆,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment10.csv r07 c1,"○ニックネーム○
 の　にっきを
 よんでると
@@ -8565,7 +8565,7 @@ diary comment,comment10.csv r07 c5,"○ニックネーム○
 ほん本が　スキ？","○ニックネーム○
 what
 books?",translated,8+5+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment10.csv r07 c6,ば～ぶ？本,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment10.csv r07 c6,ば～ぶ？本,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment10.csv r08 c1,"まいにち
 がっこう
 たのしいよね笑","each
@@ -8599,7 +8599,7 @@ Cinna:
 slow
 tea茶
 today ~",translated,8+6+4+7+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment10.csv r08 c6,ばぶばぶば～！,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment10.csv r08 c6,ばぶばぶば～！,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment10.csv r09 c1,"きょうから
 １０月だね！
 あき　ほんばん！
@@ -9142,7 +9142,7 @@ my
 bday!
 yay!
 glad!",translated,5+3+6+5+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment11.csv r01 c6,ばぶー汗,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment11.csv r01 c6,ばぶー汗,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment11.csv r02 c1,"あたたかい
 のみものが
 おいしい
@@ -9182,7 +9182,7 @@ diary comment,comment11.csv r02 c5,"１１月は
 in
 Eng. =
 November",translated,4+4+6+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment11.csv r02 c6,ばぶ　ばぶー♪,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment11.csv r02 c6,ばぶ　ばぶー♪,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment11.csv r03 c1,"やきたての
 シナモンロールが
 すっごく
@@ -9218,7 +9218,7 @@ diary comment,comment11.csv r03 c5,"あした
 drive
 out!!
 fun 笑",translated,3+5+6+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment11.csv r03 c6,ばぶTO,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment11.csv r03 c6,ばぶTO,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment11.csv r04 c1,"ことしの　ふゆは
 ゆき雪が
 たくさん
@@ -9262,7 +9262,7 @@ looked
 so cozy
 nap!
 ahh ~",translated,3+7+8+4+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment11.csv r04 c6,ば・ばぶ～驚,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment11.csv r04 c6,ば・ばぶ～驚,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment11.csv r05 c1,"あしたも
 カフェ・シナモン
 で　がんばるよ笑","tomo
@@ -9292,7 +9292,7 @@ diary comment,comment11.csv r05 c5,"おんせんに
 to spa!
 ahh
 fresh 笑",translated,5+7+4+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment11.csv r05 c6,ばぶばぶ笑,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment11.csv r05 c6,ばぶばぶ笑,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment11.csv r06 c1,"いつも
 ○ニックネーム○
 の　にっき本を
@@ -9328,7 +9328,7 @@ diary comment,comment11.csv r06 c5,"ボクの
 ひ・み・つ！","my
 dream
 secret",translated,3+5+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment11.csv r06 c6,ばぶばぶばぶ心,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment11.csv r06 c6,ばぶばぶばぶ心,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment11.csv r07 c1,"きょうも
 た～くさん
 おてつだい
@@ -9362,7 +9362,7 @@ diary comment,comment11.csv r07 c5,"○ニックネーム○
 no!
 catch
 cold!!",translated,8+3+6+7,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment11.csv r07 c6,ば～ぶ丸,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment11.csv r07 c6,ば～ぶ丸,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment11.csv r08 c1,"きょうも
 こうえんを
 さんぽ
@@ -9394,7 +9394,7 @@ diary comment,comment11.csv r08 c5,"えんそうかいTO
 するよね汗","recital
 now
 nervy",translated,8+7+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment11.csv r08 c6,ばぶばぶば～◎,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment11.csv r08 c6,ばぶばぶば～◎,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment11.csv r09 c1,"きょうは
 こうちゃの日。
 カフェで
@@ -9914,7 +9914,7 @@ diary comment,comment12.csv r01 c5,"クリスマスって
 a
 nice
 word! 笑",translated,7+4+4+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment12.csv r01 c6,ばぶー笑,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment12.csv r01 c6,ばぶー笑,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment12.csv r02 c1,"きょうも
 おてつだい
 がんばるよ！","help
@@ -9938,7 +9938,7 @@ out! 笑",translated,4+5+8+8,"from Chiffon; fixed slot, keep every line within t
 diary comment,comment12.csv r02 c5,"うう～
 さむいね～嫌","brr
 cold嫌",translated,3+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment12.csv r02 c6,ばぶ　ばぶー♪,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment12.csv r02 c6,ばぶ　ばぶー♪,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment12.csv r03 c1,"あっというまに
 ことしも
 おわっちゃうね。","so fast
@@ -9972,7 +9972,7 @@ diary comment,comment12.csv r03 c5,"もうすこしで
 おわっちゃうね。","almost
 the
 end now",translated,6+4+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment12.csv r03 c6,ばぶ？贈,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment12.csv r03 c6,ばぶ？贈,,untranslated,4,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment12.csv r04 c1,"ねんがじょうの
 じゅんびは
 ばっちりかな？","year
@@ -10006,7 +10006,7 @@ diary comment,comment12.csv r04 c5,"１２月は
 in
 Eng. is
 December",translated,4+4+7+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment12.csv r04 c6,ば・ばぶ～泣,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment12.csv r04 c6,ば・ばぶ～泣,,untranslated,6,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment12.csv r05 c1,"サンタさんて
 たくさん
 プレゼント贈
@@ -10044,7 +10044,7 @@ diary comment,comment12.csv r05 c5,"あさ
 puddle
 has
 ice!!",translated,2+6+4+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment12.csv r05 c6,ばぶばぶ笑,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment12.csv r05 c6,ばぶばぶ笑,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment12.csv r06 c1,"コルネと
 いっしょに
 そらの　さんぽ。
@@ -10074,7 +10074,7 @@ diary comment,comment12.csv r06 c5,"こんげつは
 しなきゃ！","this
 month
 scrub",translated,5+6+5,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment12.csv r06 c6,ばぶばぶばぶ雪,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment12.csv r06 c6,ばぶばぶばぶ雪,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment12.csv r07 c1,"これから
 もっと　さむく
 なるのかな～？","brr?
@@ -10104,7 +10104,7 @@ diary comment,comment12.csv r07 c5,"きょうは
 Xmas
 film
 yay笑",translated,4+6+4+4,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment12.csv r07 c6,ば～ぶ？家,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment12.csv r07 c6,ば～ぶ？家,,untranslated,5,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment12.csv r08 c1,"ことしは
 ○ニックネーム○
 と　ともだちに
@@ -10138,7 +10138,7 @@ diary comment,comment12.csv r08 c5,"ことしは
 としだったなぁ笑","what
 nice
 fun笑",translated,4+4+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
-diary comment,comment12.csv r08 c6,ばぶばぶば～筆,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+diary comment,comment12.csv r08 c6,ばぶばぶば～筆,,untranslated,7,"from Milk; fixed slot, keep every line within the Japanese cell count; stored without quotes, so the current build does not rewrite it"
 diary comment,comment12.csv r09 c1,"きょうから
 １２月だね～。
 ことしも　あと
@@ -10586,7 +10586,7 @@ Xmas!!!!
 waaai!",translated,8+8+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
 diary comment,comment12.csv r32 c6,"ばぶ～
 ばぶばぶぶ！！！","ba
-babubabu",translated,3+8,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+babubabu",translated,3+8,"from Milk; fixed slot, keep every line within the Japanese cell count"
 diary comment,comment12.csv r33 c1,"○ニックネーム○
 の　おうちに
 サンタさん
@@ -10632,7 +10632,7 @@ guitar
 zing ♪",translated,5+6+4+6+6,"from Espresso; fixed slot, keep every line within the Japanese cell count"
 diary comment,comment12.csv r33 c6,"ばぶ～
 ばぶばぶぶ！！！","ba
-babubabu",translated,3+8,"from Milk; fixed slot, keep every line within the Japanese cell count; this column is stored unquoted, so the current build does not rewrite it"
+babubabu",translated,3+8,"from Milk; fixed slot, keep every line within the Japanese cell count"
 diary comment,comment12.csv r34 c1,"もう　クリスマス
 おわっちゃったね
 なんだか
@@ -10857,79 +10857,79 @@ year
 fun 心!!",translated,8+6+8+4+8,"from Espresso; fixed slot, keep every line within the Japanese cell count"
 friend list,arm9:0x0919E8,"さくじょしたい
 友だちのデータを
-タッチしてね",,untranslated,7+8+6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-intro,arm9:0x094874,"すてきな
+タッチしてね",,untranslated,7+8+6,"in ARM9, not translated by the current build; still Japanese in game"
+intro,arm9:0x090874,"すてきな
 ニックネームだね！","What a nice
 nickname!",translated,4+9,(after nickname entry); reaction to the nickname the player types
-intro,arm9:0x094890,"なかなか
+intro,arm9:0x090890,"なかなか
 かわいいかおだね！","What a cute
 face!",translated,4+9,(after face entry); reaction to the face the player picks
-intro,arm9:0x0948ac,"キミのたんじょう日を
+intro,arm9:0x0908AC,"キミのたんじょう日を
 教えてよ","Tell me your
 birthday!",translated,10+4,(birthday entry)
-intro,arm9:0x0948cc,"キミのニックネームは
+intro,arm9:0x0908CC,"キミのニックネームは
 なんですか？","What is your
 nickname?",translated,10+6,(nickname entry)
-intro,arm9:0x0948f0,"はじめまして！
+intro,arm9:0x0908F0,"はじめまして！
 ボク、シナモンです！","Hi! I am
 Cinnamoroll!",translated,7+10,intro 1; first bubble of the game
-intro,arm9:0x094914,"これからスタイルブックを
+intro,arm9:0x090914,"これからスタイルブックを
 つかうために","To use this
 Style Book",translated,12+6,intro 2; widest original line in the intro (12 cells)
-intro,arm9:0x09493c,"じぶんのかおに
+intro,arm9:0x09093C,"じぶんのかおに
 にているのは
 どれかな？","Which face
 looks like
 yours?",translated,7+6+5,(face pick)
-intro,arm9:0x094964,"キミの
+intro,arm9:0x090964,"キミの
 メンバーズカードを
 つくります。","Let us make
 your Members
 Card.",translated,3+9+6,intro 3
-intro,arm9:0x09498c,"キミの名字を
+intro,arm9:0x09098C,"キミの名字を
 教えてよ！
 ８文字以内でこたえてね","Your family
 name!
 Max 8 chars",translated,6+5+11,intro 3 (name bars: みょうじ); 'Max 8 chars' must stay true: the game caps input at 8
-intro,arm9:0x0949bc,"キミの名前を
+intro,arm9:0x0909BC,"キミの名前を
 教えてよ！
 ８文字以内でこたえてね","Your first
 name!
 Max 8 chars",translated,6+5+11,intro 3 (name bars: なまえ)
-intro,arm9:0x0949ec,"さいしょにおしえて！
+intro,arm9:0x0909EC,"さいしょにおしえて！
 キミは右きき？
 それとも左きき？","Are you left
 handed or
 right?",translated,10+7+8,"intro 5 top; line 3 stops at 10 cells: the DS doodle in the bubble's bottom right corner starts at ~cell 10.2, so a 12-cell line ran into it"
-intro,arm9:0x094a24,"カンタンなしつもんに
+intro,arm9:0x090A24,"カンタンなしつもんに
 答えてもらうね！
 すぐにおわるから！","I will ask
 you easy
 questions!",translated,10+8+9,intro 4
-intro,arm9:0x094a60,"とうろくがおわりました！
+intro,arm9:0x090A60,"とうろくがおわりました！
 メンバーズカードを
 はっこうしまーす！","Registration
 complete!
 Card coming!",translated,12+9+9,(registration finished)
-intro,arm9:0x094af0,"たんじょう日は
+intro,arm9:0x090AF0,"たんじょう日は
 あっているかな？","Birthday
 all OK?",translated,7+8,"(birthday confirm); small confirm bubble: measured from the demo, its text area ends inside the 11th cell (~10.9 cells), so 11+ character lines get their last glyph cut"
-intro,arm9:0x094b30,"にがおえは
+intro,arm9:0x090B30,"にがおえは
 あっている？","Is this
 your face?",translated,5+6,"(face confirm); narrow bubble: 10 cells max, the ? of an 11-cell line is clipped"
-intro,arm9:0x094b58,"
+intro,arm9:0x090B58,"
 でいいかな？","
 Is it OK?",translated,0+6,"(confirm prompt, variant 1); appended after the value being confirmed; keep the leading newline"
-intro,arm9:0x094b68,"
+intro,arm9:0x090B68,"
 でいいかな？","
 Is it OK?",translated,0+6,"(confirm prompt, variant 2); second copy, same usage"
-intro,arm9:0x094b78,"
+intro,arm9:0x090B78,"
 でいいかな？","
 Is it OK?",translated,0+6,"(confirm prompt, variant 3); third copy, same usage"
-intro,arm9:0x094b88,"キミはどちらの手で
+intro,arm9:0x090B88,"キミはどちらの手で
 文字をかきますか？","Which hand
 is used?",translated,9+9,"intro 5 bottom; bottom-screen bubble with the portrait: 11 cells is marginal and the 11th glyph loses its '?' (seen on hardware), so lines stay at 10"
-item / speech,arm9:0x093828,まちがい！,,untranslated,5,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+item / speech,arm9:0x093828,まちがい！,,untranslated,5,"in ARM9, not translated by the current build; still Japanese in game"
 member card rank,arm9:0x094750,セレブレベル,CELEB LEVEL,translated,6,rank name read in place
 member card rank,arm9:0x094760,ポップレベル,POP LEVEL,translated,6,rank name read in place
 member card rank,arm9:0x094770,マジカルレベル,MAGIC,translated,7,rank name read in place
@@ -10942,11 +10942,23 @@ member card rank,arm9:0x0947D4,ゴージャスレベル,GORGEOUS,translated,8,ra
 member card rank,arm9:0x0947E8,プレミアムレベル,PREMIUM,translated,8,rank name read in place
 member card rank,arm9:0x0947FC,プチキュートレベル,PETIT CUTE,translated,9,rank name read in place
 menu / shop,arm9:0x090670,"シールは
-このいちでいいかな？",,untranslated,4+10,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+このいちでいいかな？",,untranslated,4+10,"in ARM9, not translated by the current build; still Japanese in game"
 menu / shop,arm9:0x090700,"このアイテムを
-つかいますか？",,untranslated,7+7,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-menu / shop,arm9:0x090780,          なにもありません,,untranslated,18,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-money book,arm9:0x08F940,くりこしきん,,untranslated,6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+つかいますか？",,untranslated,7+7,"in ARM9, not translated by the current build; still Japanese in game"
+menu / shop,arm9:0x090780,          なにもありません,,untranslated,18,"in ARM9, not translated by the current build; still Japanese in game"
+money book,arm9:0x08F940,くりこしきん,,untranslated,6,"in ARM9, not translated by the current build; still Japanese in game"
+money book,arm9:0x08FA9C,円,,untranslated,1,"in ARM9, not translated by the current build; still Japanese in game (single-character label)"
+money book,arm9:0x08FAA0,円,,untranslated,1,"in ARM9, not translated by the current build; still Japanese in game (single-character label)"
+money book,arm9:0x08FAA4,円,,untranslated,1,"in ARM9, not translated by the current build; still Japanese in game (single-character label)"
+money book,arm9:0x08FAA8,円,,untranslated,1,"in ARM9, not translated by the current build; still Japanese in game (single-character label)"
+money book,arm9:0x08FAAC,円,,untranslated,1,"in ARM9, not translated by the current build; still Japanese in game (single-character label)"
+money book,arm9:0x08FAB0,円,,untranslated,1,"in ARM9, not translated by the current build; still Japanese in game (single-character label)"
+money book,arm9:0x08FAB4,円,,untranslated,1,"in ARM9, not translated by the current build; still Japanese in game (single-character label)"
+money book,arm9:0x08FAB8,円,,untranslated,1,"in ARM9, not translated by the current build; still Japanese in game (single-character label)"
+money book,arm9:0x08FABC,円,,untranslated,1,"in ARM9, not translated by the current build; still Japanese in game (single-character label)"
+money book,arm9:0x08FAC0,円,,untranslated,1,"in ARM9, not translated by the current build; still Japanese in game (single-character label)"
+money book,arm9:0x08FAC4,円,,untranslated,1,"in ARM9, not translated by the current build; still Japanese in game (single-character label)"
+money book,arm9:0x08FAC8,円,,untranslated,1,"in ARM9, not translated by the current build; still Japanese in game (single-character label)"
 money book,arm9:0x08FC14,さいしょのおかね,START MONEY,translated,8,first row label read in place
 profile / system,arm9:0x09078A,なにもありません,EMPTY.,translated,8,read in place; slot is 17 bytes
 profile / system,arm9:0x091824,オフ,OFF,translated,2,read in place; slot is 8 bytes
@@ -11012,49 +11024,6 @@ profile pal,arm9:0x0911B6,おてつだい,HELPING,translated,5,fixed field in a 
 profile pal,arm9:0x0911D8,"ばぶぶ－！
 ばぶばぶ！","Goo goo ga!
 Goo goo!",translated,5+5,fixed field in a pal record; slot is 52 bytes
-profile registration,arm9:0x090890,"なかなか
-かわいいかおだね！",,untranslated,4+9,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x0908AC,"キミのたんじょう日を
-教えてよ",,untranslated,10+4,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x0908CC,"キミのニックネームは
-なんですか？",,untranslated,10+6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x0908F0,"はじめまして！
-ボク、シナモンです！",,untranslated,7+10,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x090914,"これからスタイルブックを
-つかうために",,untranslated,12+6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x09093C,"じぶんのかおに
-にているのは
-どれかな？",,untranslated,7+6+5,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x090964,"キミの
-メンバーズカードを
-つくります。",,untranslated,3+9+6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x09098C,"キミの名字を
-教えてよ！
-８文字以内でこたえてね",,untranslated,6+5+11,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x0909BC,"キミの名前を
-教えてよ！
-８文字以内でこたえてね",,untranslated,6+5+11,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x0909EC,"さいしょにおしえて！
-キミは右きき？
-それとも左きき？",,untranslated,10+7+8,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x090A24,"カンタンなしつもんに
-答えてもらうね！
-すぐにおわるから！",,untranslated,10+8+9,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x090A60,"とうろくがおわりました！
-メンバーズカードを
-はっこうしまーす！",,untranslated,12+9+9,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x090AF0,"たんじょう日は
-あっているかな？",,untranslated,7+8,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x090B30,"にがおえは
-あっている？",,untranslated,5+6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x090B58,"
-でいいかな？",,untranslated,0+6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x090B68,"
-でいいかな？",,untranslated,0+6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x090B78,"
-でいいかな？",,untranslated,0+6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-profile registration,arm9:0x090B88,"キミはどちらの手で
-文字をかきますか？",,untranslated,9+9,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
 profile values,arm9:0x0912B4,本,BOOK,translated,1,favourite value; fits 7 letters
 profile values,arm9:0x0912DC,しし,LEO,translated,2,zodiac value; fits 7 letters
 profile values,arm9:0x0912E4,いて,ARCHER,translated,2,zodiac value; fits 7 letters
@@ -11088,530 +11057,530 @@ profile values,arm9:0x091454,ファッション,FASHION,translated,6,favourite v
 profile values,arm9:0x091464,アクセサリ－,JEWELRY,translated,6,favourite value; fits 7 letters
 profile values,arm9:0x091474,テレビばんぐみ,TV SHOW,translated,7,favourite value; fits 7 letters
 profile values,arm9:0x0914AC,スポ－ツせんしゅ,ATHLETE,translated,8,favourite value; fits 7 letters
-save / system,arm9:0x093E6C,ください,,untranslated,4,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093E78,きました,,untranslated,4,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093E9C,してください,,untranslated,6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093EAC,なってきました,,untranslated,7,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093EBC,金にしてください,,untranslated,8,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093ED0,おこづかいちょうの,,untranslated,9,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093EE4,スケジュールのセーブ,,untranslated,10,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093EFC,エリアが少なくなって,,untranslated,10,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093F14,セーブエリアが少なく,,untranslated,10,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093F2C,少なくなってきました,,untranslated,10,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093F44,１年前の金額はくりこし,,untranslated,11,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093F5C,メモリーチェックで残り,,untranslated,11,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093F74,日数を確認してください,,untranslated,11,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093F8C,１年前のデータはクリア,,untranslated,11,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093FA4,にっきのセーブエリアが,,untranslated,11,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093FBC,メモリーチェックで残り,,untranslated,11,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093FD4,日数を確認してください,,untranslated,11,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-save / system,arm9:0x093FEC,メモリーチェックで残り,,untranslated,11,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-shop item,item binsen01 / description,"ふつうの
-ノ－トタイプの
-リーフです","A plain
-diary
-page.",translated,4+7+5,item record field; max 8 cells per line
-shop item,item binsen01 / detail name,"リーフ
-Ｎｏ．０１","LEAF
-NO.01",translated,3+5,item record field; max 8 cells per line
-shop item,item binsen01 / list name,リーフＮｏ．０１,LEAF 01,translated,8,item record field; max 13 cells per line
-shop item,item binsen02 / description,"ちょっと楽しい
-シナモンたちの
-リーフです","Themed
-with
-Cinna!",translated,7+7+5,item record field; max 8 cells per line
-shop item,item binsen02 / detail name,"リーフ
-Ｎｏ．０２","LEAF
-NO.02",translated,3+5,item record field; max 8 cells per line
-shop item,item binsen02 / list name,リーフＮｏ．０２,LEAF 02,translated,8,item record field; max 13 cells per line
-shop item,item binsen03 / description,"水色ベ－スの
-シナモンたちの
-リーフです","Cinna
-page in
-cyan.",translated,6+7+5,item record field; max 8 cells per line
-shop item,item binsen03 / detail name,"リーフ
-Ｎｏ．０３","LEAF
-NO.03",translated,3+5,item record field; max 8 cells per line
-shop item,item binsen03 / list name,リーフＮｏ．０３,LEAF 03,translated,8,item record field; max 13 cells per line
-shop item,item binsen04 / description,"ピンクベ－スの
-シナモンたちの
-リーフです","Cinna
-page in
-pink.",translated,7+7+5,item record field; max 8 cells per line
-shop item,item binsen04 / detail name,"リーフ
-Ｎｏ．０４","LEAF
-NO.04",translated,3+5,item record field; max 8 cells per line
-shop item,item binsen04 / list name,リーフＮｏ．０４,LEAF 04,translated,8,item record field; max 13 cells per line
-shop item,item binsen05 / description,"水色と白の
-ストライプの
-リーフです","Blue
-and
-white.",translated,5+6+5,item record field; max 8 cells per line
-shop item,item binsen05 / detail name,"リーフ
-Ｎｏ．０５","LEAF
-NO.05",translated,3+5,item record field; max 8 cells per line
-shop item,item binsen05 / list name,リーフＮｏ．０５,LEAF 05,translated,8,item record field; max 13 cells per line
-shop item,item binsen06 / description,"コ－ヒ－を
-イメ－ジさせる
-リーフです","Coffee
-colored
-page.",translated,5+7+5,item record field; max 8 cells per line
-shop item,item binsen06 / detail name,"リーフ
-Ｎｏ．０６","LEAF
-NO.06",translated,3+5,item record field; max 8 cells per line
-shop item,item binsen06 / list name,リーフＮｏ．０６,LEAF 06,translated,8,item record field; max 13 cells per line
-shop item,item binsen07 / description,"夏を
-イメ－ジさせる
-リーフです","Summer
-page.",translated,2+7+5,item record field; max 8 cells per line
-shop item,item binsen07 / detail name,"リーフ
-Ｎｏ．０７","LEAF
-NO.07",translated,3+5,item record field; max 8 cells per line
-shop item,item binsen07 / list name,リーフＮｏ．０７,LEAF 07,translated,8,item record field; max 13 cells per line
-shop item,item binsen08 / description,"秋を
-イメ－ジさせる
-リーフです","Autumn
-page.",translated,2+7+5,item record field; max 8 cells per line
-shop item,item binsen08 / detail name,"リーフ
-Ｎｏ．０８","LEAF
-NO.08",translated,3+5,item record field; max 8 cells per line
-shop item,item binsen08 / list name,リーフＮｏ．０８,LEAF 08,translated,8,item record field; max 13 cells per line
-shop item,item binsen09 / description,"パステルカラーのすてきな
-リーフです","A cute
-pastel
-page.",translated,12+5,item record field; max 8 cells per line
-shop item,item binsen09 / detail name,"リーフ
-Ｎｏ．０９","LEAF
-NO.09",translated,3+5,item record field; max 8 cells per line
-shop item,item binsen09 / list name,リーフＮｏ．０９,LEAF 09,translated,8,item record field; max 13 cells per line
-shop item,item binsen10 / description,"３色の
-オシャレな
-リーフです","Stylish
-3 color
-page.",translated,3+5+5,item record field; max 8 cells per line
-shop item,item binsen10 / detail name,"リーフ
-Ｎｏ．１０","LEAF
-NO.10",translated,3+5,item record field; max 8 cells per line
-shop item,item binsen10 / list name,リーフＮｏ．１０,LEAF 10,translated,8,item record field; max 13 cells per line
-shop item,item binsen11 / description,"空と雲の
-かわいい
-リーフです","A cute
-sky and
-clouds.",translated,4+4+5,item record field; max 8 cells per line
-shop item,item binsen11 / detail name,"リーフ
-Ｎｏ．１１","LEAF
-NO.11",translated,3+5,item record field; max 8 cells per line
-shop item,item binsen11 / list name,リーフＮｏ．１１,LEAF 11,translated,8,item record field; max 13 cells per line
-shop item,item binsen12 / description,"夜空を
-デザインした
-リーフです","A night
-sky.",translated,3+6+5,item record field; max 8 cells per line
-shop item,item binsen12 / detail name,"リーフ
-Ｎｏ．１２","LEAF
-NO.12",translated,3+5,item record field; max 8 cells per line
-shop item,item binsen12 / list name,リーフＮｏ．１２,LEAF 12,translated,8,item record field; max 13 cells per line
-shop item,item drinks01 / description,"ミルクを
-いっぱい入れた
-エスプレッソ
-コ－ヒ－です","Espre
-and hot
-milk.",translated,4+7+6+6,item record field; max 8 cells per line
-shop item,item drinks01 / detail name,カフェラテ,"CAFE
-LATTE",translated,5,item record field; max 8 cells per line
-shop item,item drinks01 / list name,カフェラテ,CAFE LATTE,translated,5,item record field; max 13 cells per line
-shop item,item drinks02 / description,"イタリアで
-飲まれている
-とってもにがい
-コ－ヒ－です","Strong,
-bitter
-coffee.",translated,5+6+7+6,item record field; max 8 cells per line
-shop item,item drinks02 / detail name,エスプレッソ,ESPRESSO,translated,6,item record field; max 8 cells per line
-shop item,item drinks02 / list name,エスプレッソ,ESPRESSO,translated,6,item record field; max 13 cells per line
-shop item,item drinks03 / description,"あわだてた
-ミルクとシナモンパウダ－が
-入ったコ－ヒ－","Cappu
-and
-spice.",translated,5+13+7,item record field; max 8 cells per line
-shop item,item drinks03 / detail name,カプチ－ノ,CAPUCINO,translated,5,item record field; max 8 cells per line
-shop item,item drinks03 / list name,カプチ－ノ,CAPUCINO,translated,5,item record field; max 13 cells per line
-shop item,item drinks04 / description,"かおりが
-とてもステキな
-コ－ヒ－です","Coffee
-with a
-sweet
-smell.",translated,4+7+6,item record field; max 8 cells per line
-shop item,item drinks04 / detail name,モカ,MOCHA,translated,2,item record field; max 8 cells per line
-shop item,item drinks04 / list name,モカ,MOCHA,translated,2,item record field; max 13 cells per line
-shop item,item drinks05 / description,"あたたかい
-ミルクです
-のむと
-ホッとしますよ","Warm
-milk.
-Cozy.",translated,5+5+3+7,item record field; max 8 cells per line
-shop item,item drinks05 / detail name,ホットミルク,HOT MILK,translated,6,item record field; max 8 cells per line
-shop item,item drinks05 / list name,ホットミルク,HOT MILK,translated,6,item record field; max 13 cells per line
-shop item,item drinks06 / description,"シナモンの
-かおりの
-する紅茶です","Tea
-with a
-mint
-scent.",translated,5+4+6,item record field; max 8 cells per line
-shop item,item drinks06 / detail name,シナモンティ－,"CINNAMON
-TEA",translated,7,item record field; max 8 cells per line
-shop item,item drinks06 / list name,シナモンティ－,MINT TEA,translated,7,item record field; max 13 cells per line
-shop item,item drinks07 / description,"あたたかい
-チョコ風味の
-ドリンクです","Warm
-choco
-drink.",translated,5+6+6,item record field; max 8 cells per line
-shop item,item drinks07 / detail name,ココア,COCOA,translated,3,item record field; max 8 cells per line
-shop item,item drinks07 / list name,ココア,COCOA,translated,3,item record field; max 13 cells per line
-shop item,item drinks08 / description,"モカ豆から
-作った
-アイスコ－ヒ－","Cold
-mocha
-coffee.",translated,5+3+7,item record field; max 8 cells per line
-shop item,item drinks08 / detail name,"アイス
-カフェモカ","ICED
-MOCHA",translated,3+5,item record field; max 8 cells per line
-shop item,item drinks08 / list name,アイスカフェモカ,ICE MOCHA,translated,8,item record field; max 13 cells per line
-shop item,item foods01 / description,デニッシュにシナモンを入れてグルグルまきにしたパンです,"Sweet
-roll of
-milk.",translated,27,item record field; max 8 cells per line
-shop item,item foods01 / detail name,シナモンロ－ル,"CINNAMON
-ROLL",translated,7,item record field; max 8 cells per line
-shop item,item foods01 / list name,シナモンロ－ル,MILK ROLL,translated,7,item record field; max 13 cells per line
-shop item,item foods02 / description,"ふんわり
-しっとりした
-ケ－キです","Soft,
-fluffy
-cake.",translated,4+6+5,item record field; max 8 cells per line
-shop item,item foods02 / detail name,シフォンケ－キ,"CHIFFON
-CAKE",translated,7,item record field; max 8 cells per line
-shop item,item foods02 / list name,シフォンケ－キ,SOFT CAKE,translated,7,item record field; max 13 cells per line
-shop item,item foods03 / description,"チョコレ－トを
-まぜて
-やきあげた
-マフィンです","Baked
-choco
-muffin.",translated,7+3+5+6,item record field; max 8 cells per line
-shop item,item foods03 / detail name,チョコマフィン,"CHOCO
-MUFFIN",translated,7,item record field; max 8 cells per line
-shop item,item foods03 / list name,チョコマフィン,MUFFIN,translated,7,item record field; max 13 cells per line
-shop item,item foods04 / description,"チョコレートを
-たっぷり入れた
-フランス風の
-ケーキです","Rich
-choco
-cake.",translated,7+7+6+5,item record field; max 8 cells per line
-shop item,item foods04 / detail name,ガト－ショコラ,"GATEAU
-CHOCO",translated,7,item record field; max 8 cells per line
-shop item,item foods04 / list name,ガト－ショコラ,CHOCO CAKE,translated,7,item record field; max 13 cells per line
-shop item,item foods05 / description,"とっても
-おいしい
-プリンです","Sweet
-custard
-pud.",translated,4+4+5,item record field; max 8 cells per line
-shop item,item foods05 / detail name,カスタ－ドプリン,CUSTARD,translated,8,item record field; max 8 cells per line
-shop item,item foods05 / list name,カスタ－ドプリン,PUDDING,translated,8,item record field; max 13 cells per line
-shop item,item foods06 / description,"ひと口サイズで
-気がるに
-食べることが
-できるケ－キ","Tiny
-cake
-snack.",translated,7+4+6+6,item record field; max 8 cells per line
-shop item,item foods06 / detail name,プチケ－キ,"PETIT
-CAKE",translated,5,item record field; max 8 cells per line
-shop item,item foods06 / list name,プチケ－キ,PETIT CAKE,translated,5,item record field; max 13 cells per line
-shop item,item foods07 / description,"アイスクリ－ム
-にクリ－ムが
-たっぷりのった
-デザ－トです","Ice
-cream
-and
-cream.",translated,7+6+7+6,item record field; max 8 cells per line
-shop item,item foods07 / detail name,サンデ－,SUNDAE,translated,4,item record field; max 8 cells per line
-shop item,item foods07 / list name,サンデ－,SUNDAE,translated,4,item record field; max 13 cells per line
-shop item,item foods08 / description,"みんなの
-だいスキな
-あま～い
-ド－ナツです","Sweet
-fave
-donut.",translated,4+5+4+6,item record field; max 8 cells per line
-shop item,item foods08 / detail name,ド－ナツ,DONUT,translated,4,item record field; max 8 cells per line
-shop item,item foods08 / list name,ド－ナツ,DONUT,translated,4,item record field; max 13 cells per line
-shop item,item foods09 / description,"ラッキ－な
-ことがおこると
-言うでんせつの
-クッキ－です","A lucky
-cookie.",translated,5+7+7+6,item record field; max 8 cells per line
-shop item,item foods09 / detail name,"こううん
-　クッキ－","LUCKY
-COOKIE",translated,4+5,item record field; max 8 cells per line
-shop item,item foods09 / list name,こううんクッキ－,LUCKY COOKIE,translated,8,item record field; max 13 cells per line
-shop item,item fuku / description,"いろんなグッズが入っている
-おトクな袋です","Full of
-treats.",translated,13+7,item record field; max 8 cells per line
-shop item,item fuku / description,"ふくぶくろの
-初荷バ－ジョンです","First
-sale
-bag.",translated,6+9,item record field; max 8 cells per line
-shop item,item fuku / description,"ふくぶくろの
-バレンタイン
-バ－ジョンです","Love
-Day
-bag.",translated,6+6+7,item record field; max 8 cells per line
-shop item,item fuku / description,"ふくぶくろの
-ホワイトデ－
-バ－ジョンです","White
-Day
-bag.",translated,6+6+7,item record field; max 8 cells per line
-shop item,item fuku / description,"ふくぶくろの
-新学年
-バ－ジョンです","School
-bag.",translated,6+3+7,item record field; max 8 cells per line
-shop item,item fuku / description,"ふくぶくろの
-サマ－
-バ－ジョンです","Summer
-bag.",translated,6+3+7,item record field; max 8 cells per line
-shop item,item fuku / description,"ふくぶくろの
-秋のおたのしみバ－ジョンです","Autumn
-bag.",translated,6+14,item record field; max 8 cells per line
-shop item,item fuku / description,"ふくぶくろの
-クリスマス
-バ－ジョンです","Holiday
-bag.",translated,6+5+7,item record field; max 8 cells per line
-shop item,item fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
-shop item,item fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
-shop item,item fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
-shop item,item fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
-shop item,item fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
-shop item,item fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
-shop item,item fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
-shop item,item fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
-shop item,item fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
-shop item,item fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
-shop item,item fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
-shop item,item fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
-shop item,item fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
-shop item,item fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
-shop item,item fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
-shop item,item fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
-shop item,item pencil01 / description,"黒えんぴつを
+save / system,arm9:0x093E6C,ください,,untranslated,4,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093E78,きました,,untranslated,4,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093E9C,してください,,untranslated,6,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093EAC,なってきました,,untranslated,7,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093EBC,金にしてください,,untranslated,8,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093ED0,おこづかいちょうの,,untranslated,9,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093EE4,スケジュールのセーブ,,untranslated,10,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093EFC,エリアが少なくなって,,untranslated,10,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093F14,セーブエリアが少なく,,untranslated,10,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093F2C,少なくなってきました,,untranslated,10,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093F44,１年前の金額はくりこし,,untranslated,11,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093F5C,メモリーチェックで残り,,untranslated,11,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093F74,日数を確認してください,,untranslated,11,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093F8C,１年前のデータはクリア,,untranslated,11,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093FA4,にっきのセーブエリアが,,untranslated,11,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093FBC,メモリーチェックで残り,,untranslated,11,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093FD4,日数を確認してください,,untranslated,11,"in ARM9, not translated by the current build; still Japanese in game"
+save / system,arm9:0x093FEC,メモリーチェックで残り,,untranslated,11,"in ARM9, not translated by the current build; still Japanese in game"
+shop item,item 00 pencil01 / description,"黒えんぴつを
 選ぶとその日のにっきの文字を黒くします","Diary
 text in
 black.",translated,6+19,item record field; max 8 cells per line
-shop item,item pencil01 / detail name,黒えんぴつ,BLACK,translated,5,item record field; max 8 cells per line
-shop item,item pencil01 / list name,黒えんぴつ,BLACK PEN,translated,5,item record field; max 13 cells per line
-shop item,item pencil02 / description,"赤えんぴつを
+shop item,item 00 pencil01 / detail name,黒えんぴつ,BLACK,translated,5,item record field; max 8 cells per line
+shop item,item 00 pencil01 / list name,黒えんぴつ,BLACK PEN,translated,5,item record field; max 13 cells per line
+shop item,item 01 pencil02 / description,"赤えんぴつを
 選ぶとその日のにっきの文字を赤くします","Diary
 text in
 red.",translated,6+19,item record field; max 8 cells per line
-shop item,item pencil02 / detail name,赤えんぴつ,RED,translated,5,item record field; max 8 cells per line
-shop item,item pencil02 / list name,赤えんぴつ,RED PEN,translated,5,item record field; max 13 cells per line
-shop item,item pencil03 / description,"黄えんぴつを
+shop item,item 01 pencil02 / detail name,赤えんぴつ,RED,translated,5,item record field; max 8 cells per line
+shop item,item 01 pencil02 / list name,赤えんぴつ,RED PEN,translated,5,item record field; max 13 cells per line
+shop item,item 02 pencil03 / description,"黄えんぴつを
 選ぶとその日のにっきの文字を黄色くします","Diary
 text in
 yellow.",translated,6+20,item record field; max 8 cells per line
-shop item,item pencil03 / detail name,黄えんぴつ,YELLOW,translated,5,item record field; max 8 cells per line
-shop item,item pencil03 / list name,黄えんぴつ,YELLOW PEN,translated,5,item record field; max 13 cells per line
-shop item,item pencil04 / description,"緑えんぴつを
+shop item,item 02 pencil03 / detail name,黄えんぴつ,YELLOW,translated,5,item record field; max 8 cells per line
+shop item,item 02 pencil03 / list name,黄えんぴつ,YELLOW PEN,translated,5,item record field; max 13 cells per line
+shop item,item 03 pencil04 / description,"緑えんぴつを
 選ぶとその日のにっきの文字を緑にします","Diary
 text in
 green.",translated,6+19,item record field; max 8 cells per line
-shop item,item pencil04 / detail name,緑えんぴつ,GREEN,translated,5,item record field; max 8 cells per line
-shop item,item pencil04 / list name,緑えんぴつ,GREEN PEN,translated,5,item record field; max 13 cells per line
-shop item,item pencil05 / description,"水色えんぴつを
+shop item,item 03 pencil04 / detail name,緑えんぴつ,GREEN,translated,5,item record field; max 8 cells per line
+shop item,item 03 pencil04 / list name,緑えんぴつ,GREEN PEN,translated,5,item record field; max 13 cells per line
+shop item,item 04 pencil05 / description,"水色えんぴつを
 選ぶとその日の
 にっきの文字を水色にします","Diary
 text in
 cyan.",translated,7+7+13,item record field; max 8 cells per line
-shop item,item pencil05 / detail name,水色えんぴつ,SKY,translated,6,item record field; max 8 cells per line
-shop item,item pencil05 / list name,水色えんぴつ,SKY PEN,translated,6,item record field; max 13 cells per line
-shop item,item pencil06 / description,"青えんぴつを
+shop item,item 04 pencil05 / detail name,水色えんぴつ,SKY,translated,6,item record field; max 8 cells per line
+shop item,item 04 pencil05 / list name,水色えんぴつ,SKY PEN,translated,6,item record field; max 13 cells per line
+shop item,item 05 pencil06 / description,"青えんぴつを
 選ぶとその日のにっきの文字を青くします","Diary
 text in
 blue.",translated,6+19,item record field; max 8 cells per line
-shop item,item pencil06 / detail name,青えんぴつ,BLUE,translated,5,item record field; max 8 cells per line
-shop item,item pencil06 / list name,青えんぴつ,BLUE PEN,translated,5,item record field; max 13 cells per line
-shop item,item pencil07 / description,"茶えんぴつを
+shop item,item 05 pencil06 / detail name,青えんぴつ,BLUE,translated,5,item record field; max 8 cells per line
+shop item,item 05 pencil06 / list name,青えんぴつ,BLUE PEN,translated,5,item record field; max 13 cells per line
+shop item,item 06 pencil07 / description,"茶えんぴつを
 選ぶとその日のにっきの文字を茶色くします","Diary
 text in
 brown.",translated,6+20,item record field; max 8 cells per line
-shop item,item pencil07 / detail name,茶えんぴつ,BROWN,translated,5,item record field; max 8 cells per line
-shop item,item pencil07 / list name,茶えんぴつ,BROWN PEN,translated,5,item record field; max 13 cells per line
-shop item,item pencil08 / description,"紫えんぴつを
+shop item,item 06 pencil07 / detail name,茶えんぴつ,BROWN,translated,5,item record field; max 8 cells per line
+shop item,item 06 pencil07 / list name,茶えんぴつ,BROWN PEN,translated,5,item record field; max 13 cells per line
+shop item,item 07 pencil08 / description,"紫えんぴつを
 選ぶとその日のにっきの文字を紫色にします","Diary
 text in
 purple.",translated,6+20,item record field; max 8 cells per line
-shop item,item pencil08 / detail name,紫えんぴつ,PURPLE,translated,5,item record field; max 8 cells per line
-shop item,item pencil08 / list name,紫えんぴつ,PLUM PEN,translated,5,item record field; max 13 cells per line
-shop item,item seal01 / description,"シナモンの
+shop item,item 07 pencil08 / detail name,紫えんぴつ,PURPLE,translated,5,item record field; max 8 cells per line
+shop item,item 07 pencil08 / list name,紫えんぴつ,PLUM PEN,translated,5,item record field; max 13 cells per line
+shop item,item 08 seal01 / description,"シナモンの
 シ－ルです","Cinna
 seal.",translated,5+5,item record field; max 8 cells per line
-shop item,item seal01 / detail name,シナモンシ－ル,SEAL,translated,7,item record field; max 8 cells per line
-shop item,item seal01 / list name,シナモンシ－ル,CINNAMON SEAL,translated,7,item record field; max 13 cells per line
-shop item,item seal02 / description,"カプチ－ノの
+shop item,item 08 seal01 / detail name,シナモンシ－ル,SEAL,translated,7,item record field; max 8 cells per line
+shop item,item 08 seal01 / list name,シナモンシ－ル,CINNAMON SEAL,translated,7,item record field; max 13 cells per line
+shop item,item 09 seal02 / description,"カプチ－ノの
 シ－ルです","Cappu
 seal.",translated,6+5,item record field; max 8 cells per line
-shop item,item seal02 / detail name,"カプチ－ノ
+shop item,item 09 seal02 / detail name,"カプチ－ノ
 　　　シ－ル",SEAL,translated,5+6,item record field; max 8 cells per line
-shop item,item seal02 / list name,カプチ－ノシ－ル,CAPPU SEAL,translated,8,item record field; max 13 cells per line
-shop item,item seal03 / description,"モカの
+shop item,item 09 seal02 / list name,カプチ－ノシ－ル,CAPPU SEAL,translated,8,item record field; max 13 cells per line
+shop item,item 10 seal03 / description,"モカの
 シ－ルです","Mocha
 seal.",translated,3+5,item record field; max 8 cells per line
-shop item,item seal03 / detail name,モカシ－ル,SEAL,translated,5,item record field; max 8 cells per line
-shop item,item seal03 / list name,モカシ－ル,MOCHA SEAL,translated,5,item record field; max 13 cells per line
-shop item,item seal04 / description,"エスプレッソの
+shop item,item 10 seal03 / detail name,モカシ－ル,SEAL,translated,5,item record field; max 8 cells per line
+shop item,item 10 seal03 / list name,モカシ－ル,MOCHA SEAL,translated,5,item record field; max 13 cells per line
+shop item,item 11 seal04 / description,"エスプレッソの
 シ－ルです","Espre
 seal.",translated,7+5,item record field; max 8 cells per line
-shop item,item seal04 / detail name,"エスプレッソ
+shop item,item 11 seal04 / detail name,"エスプレッソ
 　　　　シ－ル",SEAL,translated,6+7,item record field; max 8 cells per line
-shop item,item seal04 / list name,エスプレッソシ－ル,ESPRE SEAL,translated,9,item record field; max 13 cells per line
-shop item,item seal05 / description,"シフォンの
+shop item,item 11 seal04 / list name,エスプレッソシ－ル,ESPRE SEAL,translated,9,item record field; max 13 cells per line
+shop item,item 12 seal05 / description,"シフォンの
 シ－ルです","Chiffon
 seal.",translated,5+5,item record field; max 8 cells per line
-shop item,item seal05 / detail name,シフォンシ－ル,SEAL,translated,7,item record field; max 8 cells per line
-shop item,item seal05 / list name,シフォンシ－ル,CHIFFON SEAL,translated,7,item record field; max 13 cells per line
-shop item,item seal06 / description,"みるくの
+shop item,item 12 seal05 / detail name,シフォンシ－ル,SEAL,translated,7,item record field; max 8 cells per line
+shop item,item 12 seal05 / list name,シフォンシ－ル,CHIFFON SEAL,translated,7,item record field; max 13 cells per line
+shop item,item 13 seal06 / description,"みるくの
 シ－ルです","Milk
 seal.",translated,4+5,item record field; max 8 cells per line
-shop item,item seal06 / detail name,みるくシ－ル,SEAL,translated,6,item record field; max 8 cells per line
-shop item,item seal06 / list name,みるくシ－ル,MILK SEAL,translated,6,item record field; max 13 cells per line
-shop item,item seal07 / description,"カップに入った
+shop item,item 13 seal06 / detail name,みるくシ－ル,SEAL,translated,6,item record field; max 8 cells per line
+shop item,item 13 seal06 / list name,みるくシ－ル,MILK SEAL,translated,6,item record field; max 13 cells per line
+shop item,item 14 seal07 / description,"カップに入った
 シナモンの
 シ－ルです","Cinna
 in a
 cup.",translated,7+5+5,item record field; max 8 cells per line
-shop item,item seal07 / detail name,カップシール１,CUP,translated,7,item record field; max 8 cells per line
-shop item,item seal07 / list name,カップシ－ル１,CUP SEAL 1,translated,7,item record field; max 13 cells per line
-shop item,item seal08 / description,"カップに入った
+shop item,item 14 seal07 / detail name,カップシール１,CUP,translated,7,item record field; max 8 cells per line
+shop item,item 14 seal07 / list name,カップシ－ル１,CUP SEAL 1,translated,7,item record field; max 13 cells per line
+shop item,item 15 seal08 / description,"カップに入った
 カプチ－ノの
 シ－ルです","Cappu
 in a
 cup.",translated,7+6+5,item record field; max 8 cells per line
-shop item,item seal08 / detail name,カップシール２,CUP,translated,7,item record field; max 8 cells per line
-shop item,item seal08 / list name,カップシ－ル２,CUP SEAL 2,translated,7,item record field; max 13 cells per line
-shop item,item seal09 / description,"カップに入った
+shop item,item 15 seal08 / detail name,カップシール２,CUP,translated,7,item record field; max 8 cells per line
+shop item,item 15 seal08 / list name,カップシ－ル２,CUP SEAL 2,translated,7,item record field; max 13 cells per line
+shop item,item 16 seal09 / description,"カップに入った
 モカの
 シ－ルです","Mocha
 in a
 cup.",translated,7+3+5,item record field; max 8 cells per line
-shop item,item seal09 / detail name,カップシール３,CUP,translated,7,item record field; max 8 cells per line
-shop item,item seal09 / list name,カップシール３,CUP SEAL 3,translated,7,item record field; max 13 cells per line
-shop item,item seal10 / description,"カップに入った
+shop item,item 16 seal09 / detail name,カップシール３,CUP,translated,7,item record field; max 8 cells per line
+shop item,item 16 seal09 / list name,カップシール３,CUP SEAL 3,translated,7,item record field; max 13 cells per line
+shop item,item 17 seal10 / description,"カップに入った
 エスプレッソの
 シ－ルです","Espre
 in a
 cup.",translated,7+7+5,item record field; max 8 cells per line
-shop item,item seal10 / detail name,カップシール４,CUP,translated,7,item record field; max 8 cells per line
-shop item,item seal10 / list name,カップシール４,CUP SEAL 4,translated,7,item record field; max 13 cells per line
-shop item,item seal11 / description,"カップに入った
+shop item,item 17 seal10 / detail name,カップシール４,CUP,translated,7,item record field; max 8 cells per line
+shop item,item 17 seal10 / list name,カップシール４,CUP SEAL 4,translated,7,item record field; max 13 cells per line
+shop item,item 18 seal11 / description,"カップに入った
 シフォンの
 シ－ルです","Chiffon
 in a
 cup.",translated,7+5+5,item record field; max 8 cells per line
-shop item,item seal11 / detail name,カップシール５,CUP,translated,7,item record field; max 8 cells per line
-shop item,item seal11 / list name,カップシール５,CUP SEAL 5,translated,7,item record field; max 13 cells per line
-shop item,item seal12 / description,"カップに入った
+shop item,item 18 seal11 / detail name,カップシール５,CUP,translated,7,item record field; max 8 cells per line
+shop item,item 18 seal11 / list name,カップシール５,CUP SEAL 5,translated,7,item record field; max 13 cells per line
+shop item,item 19 seal12 / description,"カップに入った
 みるくの
 シ－ルです","Milk
 in a
 cup.",translated,7+4+5,item record field; max 8 cells per line
-shop item,item seal12 / detail name,カップシール６,CUP,translated,7,item record field; max 8 cells per line
-shop item,item seal12 / list name,カップシール６,CUP SEAL 6,translated,7,item record field; max 13 cells per line
-shop item,item seal13 / description,"鳥さんの
+shop item,item 19 seal12 / detail name,カップシール６,CUP,translated,7,item record field; max 8 cells per line
+shop item,item 19 seal12 / list name,カップシール６,CUP SEAL 6,translated,7,item record field; max 13 cells per line
+shop item,item 20 seal13 / description,"鳥さんの
 シ－ルです","A tiny
 bird.",translated,4+5,item record field; max 8 cells per line
-shop item,item seal13 / detail name,鳥さんシ－ル,SEAL,translated,6,item record field; max 8 cells per line
-shop item,item seal13 / list name,鳥さんシ－ル,BIRD SEAL,translated,6,item record field; max 13 cells per line
-shop item,item seal14 / description,"とんでいる
+shop item,item 20 seal13 / detail name,鳥さんシ－ル,SEAL,translated,6,item record field; max 8 cells per line
+shop item,item 20 seal13 / list name,鳥さんシ－ル,BIRD SEAL,translated,6,item record field; max 13 cells per line
+shop item,item 21 seal14 / description,"とんでいる
 シナモンの
 シ－ルです","Cinna
 flying
 high.",translated,5+5+5,item record field; max 8 cells per line
-shop item,item seal14 / detail name,ふわふわシ－ル,SEAL,translated,7,item record field; max 8 cells per line
-shop item,item seal14 / list name,ふわふわシ－ル,FLUFFY SEAL,translated,7,item record field; max 13 cells per line
-shop item,item seal15 / description,"何かを
+shop item,item 21 seal14 / detail name,ふわふわシ－ル,SEAL,translated,7,item record field; max 8 cells per line
+shop item,item 21 seal14 / list name,ふわふわシ－ル,FLUFFY SEAL,translated,7,item record field; max 13 cells per line
+shop item,item 22 seal15 / description,"何かを
 ほうばっている
 シナモンの
 シ－ルです","Cinna
 eating
 snacks.",translated,3+7+5+5,item record field; max 8 cells per line
-shop item,item seal15 / detail name,もぐもぐシ－ル,SEAL,translated,7,item record field; max 8 cells per line
-shop item,item seal15 / list name,もぐもぐシ－ル,MUNCH SEAL,translated,7,item record field; max 13 cells per line
-shop item,item seal16 / description,"おねむな
+shop item,item 22 seal15 / detail name,もぐもぐシ－ル,SEAL,translated,7,item record field; max 8 cells per line
+shop item,item 22 seal15 / list name,もぐもぐシ－ル,MUNCH SEAL,translated,7,item record field; max 13 cells per line
+shop item,item 23 seal16 / description,"おねむな
 シナモンの
 シ－ルです","Sleepy
 Cinna.",translated,4+5+5,item record field; max 8 cells per line
-shop item,item seal16 / detail name,おやすみシ－ル,SEAL,translated,7,item record field; max 8 cells per line
-shop item,item seal16 / list name,おやすみシ－ル,NAP SEAL,translated,7,item record field; max 13 cells per line
-shop item,item seal17 / description,"おんがくを
+shop item,item 23 seal16 / detail name,おやすみシ－ル,SEAL,translated,7,item record field; max 8 cells per line
+shop item,item 23 seal16 / list name,おやすみシ－ル,NAP SEAL,translated,7,item record field; max 13 cells per line
+shop item,item 24 seal17 / description,"おんがくを
 きいている
 シナモンの
 シ－ルです","Cinna
 loves
 music.",translated,5+5+5+5,item record field; max 8 cells per line
-shop item,item seal17 / detail name,おんがくシ－ル,SEAL,translated,7,item record field; max 8 cells per line
-shop item,item seal17 / list name,おんがくシ－ル,MUSIC SEAL,translated,7,item record field; max 13 cells per line
-shop item,item seal18 / description,"ユニコーンと
+shop item,item 24 seal17 / detail name,おんがくシ－ル,SEAL,translated,7,item record field; max 8 cells per line
+shop item,item 24 seal17 / list name,おんがくシ－ル,MUSIC SEAL,translated,7,item record field; max 13 cells per line
+shop item,item 25 seal18 / description,"ユニコーンと
 シナモンの
 シールです","Unicorn
 and
 Cinna.",translated,6+5+5,item record field; max 8 cells per line
-shop item,item seal18 / detail name,"ユニコーン
+shop item,item 25 seal18 / detail name,"ユニコーン
 　　　シ－ル１",SEAL,translated,5+7,item record field; max 8 cells per line
-shop item,item seal18 / list name,ユニコーンシ－ル１,UNICORN 1,translated,9,item record field; max 13 cells per line
-shop item,item seal19 / description,"ユニコーンと
+shop item,item 25 seal18 / list name,ユニコーンシ－ル１,UNICORN 1,translated,9,item record field; max 13 cells per line
+shop item,item 26 seal19 / description,"ユニコーンと
 シナモンと
 モカの
 シールです","Unicorn
 Cinna
 and
 Mocha.",translated,6+5+3+5,item record field; max 8 cells per line
-shop item,item seal19 / detail name,"ユニコーン
+shop item,item 26 seal19 / detail name,"ユニコーン
 　　　シ－ル２",SEAL,translated,5+7,item record field; max 8 cells per line
-shop item,item seal19 / list name,ユニコーンシ－ル２,UNICORN 2,translated,9,item record field; max 13 cells per line
-shop item,item seal20 / description,"エスプレッソと
+shop item,item 26 seal19 / list name,ユニコーンシ－ル２,UNICORN 2,translated,9,item record field; max 13 cells per line
+shop item,item 27 seal20 / description,"エスプレッソと
 みるくの
 シールです","Espre
 and
 Milk.",translated,7+4+5,item record field; max 8 cells per line
-shop item,item seal20 / detail name,"なかよし
+shop item,item 27 seal20 / detail name,"なかよし
 　　　シ－ル１",SEAL,translated,4+7,item record field; max 8 cells per line
-shop item,item seal20 / list name,なかよしシール１,BEST 1,translated,8,item record field; max 13 cells per line
-shop item,item seal21 / description,"ユニコーンと
+shop item,item 27 seal20 / list name,なかよしシール１,BEST 1,translated,8,item record field; max 13 cells per line
+shop item,item 28 seal21 / description,"ユニコーンと
 シフォンの
 シールです","Unicorn
 and
 Chiffon",translated,6+5+5,item record field; max 8 cells per line
-shop item,item seal21 / detail name,"ユニコーン
+shop item,item 28 seal21 / detail name,"ユニコーン
 　　　シ－ル３",SEAL,translated,5+7,item record field; max 8 cells per line
-shop item,item seal21 / list name,ユニコーンシ－ル３,UNICORN 3,translated,9,item record field; max 13 cells per line
-shop item,item seal22 / description,"シナモンと
+shop item,item 28 seal21 / list name,ユニコーンシ－ル３,UNICORN 3,translated,9,item record field; max 13 cells per line
+shop item,item 29 seal22 / description,"シナモンと
 モカの
 シールです","Cinna
 and
 Mocha.",translated,5+3+5,item record field; max 8 cells per line
-shop item,item seal22 / detail name,"なかよし
+shop item,item 29 seal22 / detail name,"なかよし
 　　　シ－ル２",SEAL,translated,4+7,item record field; max 8 cells per line
-shop item,item seal22 / list name,なかよしシ－ル２,BEST 2,translated,8,item record field; max 13 cells per line
-shop item,item seal23 / description,"シナモンと
+shop item,item 29 seal22 / list name,なかよしシ－ル２,BEST 2,translated,8,item record field; max 13 cells per line
+shop item,item 30 seal23 / description,"シナモンと
 みるくの
 シールです","Cinna
 and
 Milk.",translated,5+4+5,item record field; max 8 cells per line
-shop item,item seal23 / detail name,"なかよし
+shop item,item 30 seal23 / detail name,"なかよし
 　　　シ－ル３",SEAL,translated,4+7,item record field; max 8 cells per line
-shop item,item seal23 / list name,なかよしシ－ル３,BEST 3,translated,8,item record field; max 13 cells per line
-shop item,item seal24 / description,"天使になった
+shop item,item 30 seal23 / list name,なかよしシ－ル３,BEST 3,translated,8,item record field; max 13 cells per line
+shop item,item 31 seal24 / description,"天使になった
 シナモンの
 シ－ルです","Cinna
 as an
 angel.",translated,6+5+5,item record field; max 8 cells per line
-shop item,item seal24 / detail name,"エンジェル
+shop item,item 31 seal24 / detail name,"エンジェル
 　　　シ－ル",SEAL,translated,5+6,item record field; max 8 cells per line
-shop item,item seal24 / list name,エンジェルシ－ル,ANGEL SEAL,translated,8,item record field; max 13 cells per line
+shop item,item 31 seal24 / list name,エンジェルシ－ル,ANGEL SEAL,translated,8,item record field; max 13 cells per line
+shop item,item 32 binsen01 / description,"ふつうの
+ノ－トタイプの
+リーフです","A plain
+diary
+page.",translated,4+7+5,item record field; max 8 cells per line
+shop item,item 32 binsen01 / detail name,"リーフ
+Ｎｏ．０１","LEAF
+NO.01",translated,3+5,item record field; max 8 cells per line
+shop item,item 32 binsen01 / list name,リーフＮｏ．０１,LEAF 01,translated,8,item record field; max 13 cells per line
+shop item,item 33 binsen02 / description,"ちょっと楽しい
+シナモンたちの
+リーフです","Themed
+with
+Cinna!",translated,7+7+5,item record field; max 8 cells per line
+shop item,item 33 binsen02 / detail name,"リーフ
+Ｎｏ．０２","LEAF
+NO.02",translated,3+5,item record field; max 8 cells per line
+shop item,item 33 binsen02 / list name,リーフＮｏ．０２,LEAF 02,translated,8,item record field; max 13 cells per line
+shop item,item 34 binsen03 / description,"水色ベ－スの
+シナモンたちの
+リーフです","Cinna
+page in
+cyan.",translated,6+7+5,item record field; max 8 cells per line
+shop item,item 34 binsen03 / detail name,"リーフ
+Ｎｏ．０３","LEAF
+NO.03",translated,3+5,item record field; max 8 cells per line
+shop item,item 34 binsen03 / list name,リーフＮｏ．０３,LEAF 03,translated,8,item record field; max 13 cells per line
+shop item,item 35 binsen04 / description,"ピンクベ－スの
+シナモンたちの
+リーフです","Cinna
+page in
+pink.",translated,7+7+5,item record field; max 8 cells per line
+shop item,item 35 binsen04 / detail name,"リーフ
+Ｎｏ．０４","LEAF
+NO.04",translated,3+5,item record field; max 8 cells per line
+shop item,item 35 binsen04 / list name,リーフＮｏ．０４,LEAF 04,translated,8,item record field; max 13 cells per line
+shop item,item 36 binsen05 / description,"水色と白の
+ストライプの
+リーフです","Blue
+and
+white.",translated,5+6+5,item record field; max 8 cells per line
+shop item,item 36 binsen05 / detail name,"リーフ
+Ｎｏ．０５","LEAF
+NO.05",translated,3+5,item record field; max 8 cells per line
+shop item,item 36 binsen05 / list name,リーフＮｏ．０５,LEAF 05,translated,8,item record field; max 13 cells per line
+shop item,item 37 binsen06 / description,"コ－ヒ－を
+イメ－ジさせる
+リーフです","Coffee
+colored
+page.",translated,5+7+5,item record field; max 8 cells per line
+shop item,item 37 binsen06 / detail name,"リーフ
+Ｎｏ．０６","LEAF
+NO.06",translated,3+5,item record field; max 8 cells per line
+shop item,item 37 binsen06 / list name,リーフＮｏ．０６,LEAF 06,translated,8,item record field; max 13 cells per line
+shop item,item 38 binsen07 / description,"夏を
+イメ－ジさせる
+リーフです","Summer
+page.",translated,2+7+5,item record field; max 8 cells per line
+shop item,item 38 binsen07 / detail name,"リーフ
+Ｎｏ．０７","LEAF
+NO.07",translated,3+5,item record field; max 8 cells per line
+shop item,item 38 binsen07 / list name,リーフＮｏ．０７,LEAF 07,translated,8,item record field; max 13 cells per line
+shop item,item 39 binsen08 / description,"秋を
+イメ－ジさせる
+リーフです","Autumn
+page.",translated,2+7+5,item record field; max 8 cells per line
+shop item,item 39 binsen08 / detail name,"リーフ
+Ｎｏ．０８","LEAF
+NO.08",translated,3+5,item record field; max 8 cells per line
+shop item,item 39 binsen08 / list name,リーフＮｏ．０８,LEAF 08,translated,8,item record field; max 13 cells per line
+shop item,item 40 binsen09 / description,"パステルカラーのすてきな
+リーフです","A cute
+pastel
+page.",translated,12+5,item record field; max 8 cells per line
+shop item,item 40 binsen09 / detail name,"リーフ
+Ｎｏ．０９","LEAF
+NO.09",translated,3+5,item record field; max 8 cells per line
+shop item,item 40 binsen09 / list name,リーフＮｏ．０９,LEAF 09,translated,8,item record field; max 13 cells per line
+shop item,item 41 binsen10 / description,"３色の
+オシャレな
+リーフです","Stylish
+3 color
+page.",translated,3+5+5,item record field; max 8 cells per line
+shop item,item 41 binsen10 / detail name,"リーフ
+Ｎｏ．１０","LEAF
+NO.10",translated,3+5,item record field; max 8 cells per line
+shop item,item 41 binsen10 / list name,リーフＮｏ．１０,LEAF 10,translated,8,item record field; max 13 cells per line
+shop item,item 42 binsen11 / description,"空と雲の
+かわいい
+リーフです","A cute
+sky and
+clouds.",translated,4+4+5,item record field; max 8 cells per line
+shop item,item 42 binsen11 / detail name,"リーフ
+Ｎｏ．１１","LEAF
+NO.11",translated,3+5,item record field; max 8 cells per line
+shop item,item 42 binsen11 / list name,リーフＮｏ．１１,LEAF 11,translated,8,item record field; max 13 cells per line
+shop item,item 43 binsen12 / description,"夜空を
+デザインした
+リーフです","A night
+sky.",translated,3+6+5,item record field; max 8 cells per line
+shop item,item 43 binsen12 / detail name,"リーフ
+Ｎｏ．１２","LEAF
+NO.12",translated,3+5,item record field; max 8 cells per line
+shop item,item 43 binsen12 / list name,リーフＮｏ．１２,LEAF 12,translated,8,item record field; max 13 cells per line
+shop item,item 44 drinks01 / description,"ミルクを
+いっぱい入れた
+エスプレッソ
+コ－ヒ－です","Espre
+and hot
+milk.",translated,4+7+6+6,item record field; max 8 cells per line
+shop item,item 44 drinks01 / detail name,カフェラテ,"CAFE
+LATTE",translated,5,item record field; max 8 cells per line
+shop item,item 44 drinks01 / list name,カフェラテ,CAFE LATTE,translated,5,item record field; max 13 cells per line
+shop item,item 45 drinks02 / description,"イタリアで
+飲まれている
+とってもにがい
+コ－ヒ－です","Strong,
+bitter
+coffee.",translated,5+6+7+6,item record field; max 8 cells per line
+shop item,item 45 drinks02 / detail name,エスプレッソ,ESPRESSO,translated,6,item record field; max 8 cells per line
+shop item,item 45 drinks02 / list name,エスプレッソ,ESPRESSO,translated,6,item record field; max 13 cells per line
+shop item,item 46 drinks03 / description,"あわだてた
+ミルクとシナモンパウダ－が
+入ったコ－ヒ－","Cappu
+and
+spice.",translated,5+13+7,item record field; max 8 cells per line
+shop item,item 46 drinks03 / detail name,カプチ－ノ,CAPUCINO,translated,5,item record field; max 8 cells per line
+shop item,item 46 drinks03 / list name,カプチ－ノ,CAPUCINO,translated,5,item record field; max 13 cells per line
+shop item,item 47 drinks04 / description,"かおりが
+とてもステキな
+コ－ヒ－です","Coffee
+with a
+sweet
+smell.",translated,4+7+6,item record field; max 8 cells per line
+shop item,item 47 drinks04 / detail name,モカ,MOCHA,translated,2,item record field; max 8 cells per line
+shop item,item 47 drinks04 / list name,モカ,MOCHA,translated,2,item record field; max 13 cells per line
+shop item,item 48 drinks05 / description,"あたたかい
+ミルクです
+のむと
+ホッとしますよ","Warm
+milk.
+Cozy.",translated,5+5+3+7,item record field; max 8 cells per line
+shop item,item 48 drinks05 / detail name,ホットミルク,HOT MILK,translated,6,item record field; max 8 cells per line
+shop item,item 48 drinks05 / list name,ホットミルク,HOT MILK,translated,6,item record field; max 13 cells per line
+shop item,item 49 drinks06 / description,"シナモンの
+かおりの
+する紅茶です","Tea
+with a
+mint
+scent.",translated,5+4+6,item record field; max 8 cells per line
+shop item,item 49 drinks06 / detail name,シナモンティ－,"CINNAMON
+TEA",translated,7,item record field; max 8 cells per line
+shop item,item 49 drinks06 / list name,シナモンティ－,MINT TEA,translated,7,item record field; max 13 cells per line
+shop item,item 50 drinks07 / description,"あたたかい
+チョコ風味の
+ドリンクです","Warm
+choco
+drink.",translated,5+6+6,item record field; max 8 cells per line
+shop item,item 50 drinks07 / detail name,ココア,COCOA,translated,3,item record field; max 8 cells per line
+shop item,item 50 drinks07 / list name,ココア,COCOA,translated,3,item record field; max 13 cells per line
+shop item,item 51 drinks08 / description,"モカ豆から
+作った
+アイスコ－ヒ－","Cold
+mocha
+coffee.",translated,5+3+7,item record field; max 8 cells per line
+shop item,item 51 drinks08 / detail name,"アイス
+カフェモカ","ICED
+MOCHA",translated,3+5,item record field; max 8 cells per line
+shop item,item 51 drinks08 / list name,アイスカフェモカ,ICE MOCHA,translated,8,item record field; max 13 cells per line
+shop item,item 52 foods01 / description,デニッシュにシナモンを入れてグルグルまきにしたパンです,"Sweet
+roll of
+milk.",translated,27,item record field; max 8 cells per line
+shop item,item 52 foods01 / detail name,シナモンロ－ル,"CINNAMON
+ROLL",translated,7,item record field; max 8 cells per line
+shop item,item 52 foods01 / list name,シナモンロ－ル,MILK ROLL,translated,7,item record field; max 13 cells per line
+shop item,item 53 foods02 / description,"ふんわり
+しっとりした
+ケ－キです","Soft,
+fluffy
+cake.",translated,4+6+5,item record field; max 8 cells per line
+shop item,item 53 foods02 / detail name,シフォンケ－キ,"CHIFFON
+CAKE",translated,7,item record field; max 8 cells per line
+shop item,item 53 foods02 / list name,シフォンケ－キ,SOFT CAKE,translated,7,item record field; max 13 cells per line
+shop item,item 54 foods03 / description,"チョコレ－トを
+まぜて
+やきあげた
+マフィンです","Baked
+choco
+muffin.",translated,7+3+5+6,item record field; max 8 cells per line
+shop item,item 54 foods03 / detail name,チョコマフィン,"CHOCO
+MUFFIN",translated,7,item record field; max 8 cells per line
+shop item,item 54 foods03 / list name,チョコマフィン,MUFFIN,translated,7,item record field; max 13 cells per line
+shop item,item 55 foods04 / description,"チョコレートを
+たっぷり入れた
+フランス風の
+ケーキです","Rich
+choco
+cake.",translated,7+7+6+5,item record field; max 8 cells per line
+shop item,item 55 foods04 / detail name,ガト－ショコラ,"GATEAU
+CHOCO",translated,7,item record field; max 8 cells per line
+shop item,item 55 foods04 / list name,ガト－ショコラ,CHOCO CAKE,translated,7,item record field; max 13 cells per line
+shop item,item 56 foods05 / description,"とっても
+おいしい
+プリンです","Sweet
+custard
+pud.",translated,4+4+5,item record field; max 8 cells per line
+shop item,item 56 foods05 / detail name,カスタ－ドプリン,CUSTARD,translated,8,item record field; max 8 cells per line
+shop item,item 56 foods05 / list name,カスタ－ドプリン,PUDDING,translated,8,item record field; max 13 cells per line
+shop item,item 57 foods06 / description,"ひと口サイズで
+気がるに
+食べることが
+できるケ－キ","Tiny
+cake
+snack.",translated,7+4+6+6,item record field; max 8 cells per line
+shop item,item 57 foods06 / detail name,プチケ－キ,"PETIT
+CAKE",translated,5,item record field; max 8 cells per line
+shop item,item 57 foods06 / list name,プチケ－キ,PETIT CAKE,translated,5,item record field; max 13 cells per line
+shop item,item 58 foods07 / description,"アイスクリ－ム
+にクリ－ムが
+たっぷりのった
+デザ－トです","Ice
+cream
+and
+cream.",translated,7+6+7+6,item record field; max 8 cells per line
+shop item,item 58 foods07 / detail name,サンデ－,SUNDAE,translated,4,item record field; max 8 cells per line
+shop item,item 58 foods07 / list name,サンデ－,SUNDAE,translated,4,item record field; max 13 cells per line
+shop item,item 59 foods08 / description,"みんなの
+だいスキな
+あま～い
+ド－ナツです","Sweet
+fave
+donut.",translated,4+5+4+6,item record field; max 8 cells per line
+shop item,item 59 foods08 / detail name,ド－ナツ,DONUT,translated,4,item record field; max 8 cells per line
+shop item,item 59 foods08 / list name,ド－ナツ,DONUT,translated,4,item record field; max 13 cells per line
+shop item,item 60 foods09 / description,"ラッキ－な
+ことがおこると
+言うでんせつの
+クッキ－です","A lucky
+cookie.",translated,5+7+7+6,item record field; max 8 cells per line
+shop item,item 60 foods09 / detail name,"こううん
+　クッキ－","LUCKY
+COOKIE",translated,4+5,item record field; max 8 cells per line
+shop item,item 60 foods09 / list name,こううんクッキ－,LUCKY COOKIE,translated,8,item record field; max 13 cells per line
+shop item,item 61 fuku / description,"いろんなグッズが入っている
+おトクな袋です","Full of
+treats.",translated,13+7,item record field; max 8 cells per line
+shop item,item 61 fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
+shop item,item 61 fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
+shop item,item 62 fuku / description,"ふくぶくろの
+初荷バ－ジョンです","First
+sale
+bag.",translated,6+9,item record field; max 8 cells per line
+shop item,item 62 fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
+shop item,item 62 fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
+shop item,item 63 fuku / description,"ふくぶくろの
+バレンタイン
+バ－ジョンです","Love
+Day
+bag.",translated,6+6+7,item record field; max 8 cells per line
+shop item,item 63 fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
+shop item,item 63 fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
+shop item,item 64 fuku / description,"ふくぶくろの
+ホワイトデ－
+バ－ジョンです","White
+Day
+bag.",translated,6+6+7,item record field; max 8 cells per line
+shop item,item 64 fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
+shop item,item 64 fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
+shop item,item 65 fuku / description,"ふくぶくろの
+新学年
+バ－ジョンです","School
+bag.",translated,6+3+7,item record field; max 8 cells per line
+shop item,item 65 fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
+shop item,item 65 fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
+shop item,item 66 fuku / description,"ふくぶくろの
+サマ－
+バ－ジョンです","Summer
+bag.",translated,6+3+7,item record field; max 8 cells per line
+shop item,item 66 fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
+shop item,item 66 fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
+shop item,item 67 fuku / description,"ふくぶくろの
+秋のおたのしみバ－ジョンです","Autumn
+bag.",translated,6+14,item record field; max 8 cells per line
+shop item,item 67 fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
+shop item,item 67 fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
+shop item,item 68 fuku / description,"ふくぶくろの
+クリスマス
+バ－ジョンです","Holiday
+bag.",translated,6+5+7,item record field; max 8 cells per line
+shop item,item 68 fuku / detail name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 8 cells per line
+shop item,item 68 fuku / list name,ふくぶくろ,GIFT BAG,translated,5,item record field; max 13 cells per line
 speech bubble,arm9:0x08F104,むだい,none,translated,3,relocated bubble; max 12 cells per line
 speech bubble,arm9:0x08F114,むだい,none,translated,3,relocated bubble; max 12 cells per line
 speech bubble,arm9:0x08F134,よていはありません,No plans!,translated,9,relocated bubble; max 12 cells per line
@@ -12173,63 +12142,64 @@ diary?",translated,6+6,relocated bubble; max 12 cells per line
 speech bubble,arm9:0x095108,"どのにっきを
 けしますか？","Which
 diary?",translated,6+6,relocated bubble; max 12 cells per line
-system / misc,arm9:0x094004,日数を確認してください,,untranslated,11,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x09401C,昔のにっきはクリアして,,untranslated,11,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+system / misc,arm9:0x094004,日数を確認してください,,untranslated,11,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x09401C,昔のにっきはクリアして,,untranslated,11,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x094408,"１年前のスケジュールの
 データを消して
-メモリーを空けますね",,untranslated,11+7+10,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+メモリーを空けますね",,untranslated,11+7+10,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x094444,"ホントに消しちゃって
-いいかな？",,untranslated,10+5,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+いいかな？",,untranslated,10+5,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x094464,"スケジュールの
-データを消しました！",,untranslated,7+10,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+データを消しました！",,untranslated,7+10,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x094488,"１年前の金額を
 まとめてくりこし金に
-してしまいますね",,untranslated,7+10+8,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+してしまいますね",,untranslated,7+10+8,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x0944C0,"ホントにくりこし金に
-してもいいかな？",,untranslated,10+8,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+してもいいかな？",,untranslated,10+8,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x0944E8,"くりこし金に
-まとめました！",,untranslated,6+7,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+まとめました！",,untranslated,6+7,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x094560,"「はい」をえらぶと
 ホントにホントに
-データがきえちゃうよ",,untranslated,9+8+10,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+データがきえちゃうよ",,untranslated,9+8+10,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x09459C,"ホントにクリア
-していいですか？",,untranslated,7+8,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+していいですか？",,untranslated,7+8,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x0945BC,"セーブデータを
 クリアしました　電源を
-ＯＦＦにしてくださいね",,untranslated,7+11+11,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x094700,友達ニックネーム,,untranslated,8,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x0948DC,ＤＳカードが見つかりません。,,untranslated,14,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x0948FC,このソフトの動作を停止します。,,untranslated,15,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x094930,ＯＮにしてください。,,untranslated,10,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x094948,さしなおしてから再度電源を,,untranslated,13,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x094984,バックアップデータを読み込めません,,untranslated,17,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+ＯＦＦにしてくださいね",,untranslated,7+11+11,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x094700,友達ニックネーム,,untranslated,8,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x0948DC,ＤＳカードが見つかりません。,,untranslated,14,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x0948FC,このソフトの動作を停止します。,,untranslated,15,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x094930,ＯＮにしてください。,,untranslated,10,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x094948,さしなおしてから再度電源を,,untranslated,13,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x094964,電源をＯＦＦにしてＤＳカードを,,untranslated,15,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x094984,バックアップデータを読み込めません,,untranslated,17,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x0949FC,"キミのにがおえは
-どれですか？",,untranslated,8+6,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+どれですか？",,untranslated,8+6,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x094CFC,"このデザインに
-してもいいかな？",,untranslated,7+8,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+してもいいかな？",,untranslated,7+8,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x094D1C,"文字の色を
-かえてもいいかな？",,untranslated,5+9,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+かえてもいいかな？",,untranslated,5+9,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x094D3C,"テスト文字です。
 
 テスト文字です。
 
-テスト文字です。",,untranslated,8+0+8+0+8,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+テスト文字です。",,untranslated,8+0+8+0+8,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x094D74,"シールは
-このいちでいいかな？",,untranslated,4+10,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+このいちでいいかな？",,untranslated,4+10,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x094D94,"シールを
 はりたいばしょを
-タッチしてね！",,untranslated,4+8+7,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+タッチしてね！",,untranslated,4+8+7,"in ARM9, not translated by the current build; still Japanese in game"
 system / misc,arm9:0x094E04,"このアイテムを
-つかいますか？",,untranslated,7+7,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x094E74,          なにもありません,,untranslated,18,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x094EC0,どのにっきがみたいかな？,,untranslated,12,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x0950B4,          なにもありません,,untranslated,18,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x095164,初期化します。,,untranslated,7,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x095174,ことができません。,,untranslated,9,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x095188,初期化しています。,,untranslated,9,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x09519C,初期化が終わりました。,,untranslated,11,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x0951CC,このままだとゲームをはじめる,,untranslated,14,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x0951EC,電源をいれなおしてください。,,untranslated,14,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x09520C,セーブデータがこわれています。,,untranslated,15,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x09522C,Ａボタンを押すとセーブデータを,,untranslated,15,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
-system / misc,arm9:0x09524C,電源をＯＦＦにしないでください。,,untranslated,16,"in ARM9, not covered by the current build - may be unused or shown in Japanese"
+つかいますか？",,untranslated,7+7,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x094E74,          なにもありません,,untranslated,18,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x094EC0,どのにっきがみたいかな？,,untranslated,12,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x0950B4,          なにもありません,,untranslated,18,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x095164,初期化します。,,untranslated,7,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x095174,ことができません。,,untranslated,9,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x095188,初期化しています。,,untranslated,9,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x09519C,初期化が終わりました。,,untranslated,11,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x0951CC,このままだとゲームをはじめる,,untranslated,14,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x0951EC,電源をいれなおしてください。,,untranslated,14,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x09520C,セーブデータがこわれています。,,untranslated,15,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x09522C,Ａボタンを押すとセーブデータを,,untranslated,15,"in ARM9, not translated by the current build; still Japanese in game"
+system / misc,arm9:0x09524C,電源をＯＦＦにしないでください。,,untranslated,16,"in ARM9, not translated by the current build; still Japanese in game"
