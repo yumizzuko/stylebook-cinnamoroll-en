@@ -47,8 +47,8 @@ in [`WORKSPACE.md`](WORKSPACE.md).
 
 ## Build it yourself
 
-Everything is rebuilt from the clean ROM by one script, so no binary art is
-edited by hand:
+Everything is rebuilt from the clean ROM by one script, which also writes the
+hand-painted PNGs back into the ROM's tiles:
 
 ```bash
 python -m pip install -r requirements.txt
@@ -73,10 +73,20 @@ What each tool does:
 `extracted/` (the unpacked ROM) is not in the repository — regenerating it is a
 local step, and it contains retail data.
 
+## Credits
+
+All translated text and all graphical changes were made by **yamizzuko**. Every
+label, button, banner, stamp, member card and help page whose text is baked into
+the game's images was repainted by hand in **IbisPaint**.
+
+The build stands on other people's work — ndspy, Pillow, xdelta3, dsd, Capstone,
+Python, melonDS and IbisPaint are credited with their authors and licenses in
+[`CREDITS.md`](CREDITS.md), together with the game's copyright notice.
+
 ## Legal
 
 Fan translation, non-commercial, no ROM included. *Style Book - Cinnamoroll* and
 all of its characters and artwork belong to Sanrio and the game's developers and
 publishers. The source code of the translation tools is MIT licensed (see
 `LICENSE`); the translated text and repainted art are shared for use with a
-legally owned copy of the game only.
+legally owned copy of the game only. Full attributions are in [`CREDITS.md`](CREDITS.md).
