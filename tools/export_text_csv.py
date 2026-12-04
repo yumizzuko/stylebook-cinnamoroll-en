@@ -229,7 +229,7 @@ def main(argv):
 
     for off, jp, en in BD.LEVELS:
         add('member card rank', 'arm9:0x%06X' % off, jp, en,
-            'rank name read in place', off)
+            'relocated rank name; fullwidth, max 11 cells', off)
 
     for off, jp, en in BD.MONEY_DATES + BD.SCHED_DATES:
         add('date format', 'arm9:0x%06X' % off, jp, en,
