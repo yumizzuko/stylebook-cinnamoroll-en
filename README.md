@@ -43,25 +43,34 @@ see [`PATCHING.md`](PATCHING.md) for a slower walkthrough with the GUI option �
 
 | Area | State |
 |---|---|
-| Diaries / comments (1,568 entries) | translated |
-| Intro, title screen, main menus, toolbar | translated |
-| Profiles: field labels, zodiac, blood type, favourites | translated |
-| Schedule bubbles and date lines | translated |
-| Schedule on-screen labels (TIME, DETAILS, TODAY, CALENDAR, BIRTHDAY, DIARY, DAY/WEEK/MONTH, TITLE, START/END, NOTE, H/M) | **still Japanese** — painted art in `images_to_translate/schedule/`, not yet imported by the build |
-| Shop item names, descriptions and dialogs | translated (prices are plain numbers) |
-| Tools and CONNECT screens | translated |
-| Help menu and how-to-play pages (help001–006) | translated / repainted |
+| DIARY / FRIEND messages — all 1,568 entries (still have to figure out why they don't show properly on screen tho...) | translated but don't show up in-game :/ |
+| INTRO, title screen, main menus and toolbar (MENU and SEARCH) | translated |
+| PROFILES: field labels, zodiac, blood type, favourites | translated |
+| SCHEDULE bubbles and date lines | translated |
+| SHOP: item names, descriptions and dialogs | translated |
+| TOOLS and CONNECT screens and dialogues | translated |
+| HELP menu and how-to-play pages (help001–006) | translated / repainted |
 | Member card, smile points, all eleven ranks | translated |
-| Diary stamps | 6 of 10 repainted; the other 4 keep their kana |
-| Calendar holiday names | still Japanese |
-| Money book: 万 / 億 amount units and the carry-over row | still Japanese |
+| Diary stamps | 6 of 10 repainted; the other 4 still need to be repainted (in-progress !) |
+| MEMBER CARD, smile points and all eleven rank names | translated |
+| Prompt buttons (Back, Yes, No) | translated |
+| and probably other stuff | _still gotta figure it out_ |
 
-Everything above that is still Japanese, plus the cosmetic limitations (the
+everything below that is still Japanese, plus the cosmetic limitations (the
 header date the schedule draws from code, the bubble font's missing glyphs, the
 item-name width and the speckle on some help pages), is listed in
-[`STATUS.md`](STATUS.md). How the build works internally — the three text
+[`STATUS.md`](STATUS.md). how the build works internally — the three text
 mechanisms, the data tables, the painting rules and the gotchas — is written up
 in [`WORKSPACE.md`](WORKSPACE.md).
+
+## what isn't translated yet / known bugs (that i know of)
+| Schedule on-screen field labels (TIME, DETAILS, TODAY, CALENDAR, DAY/WEEK/MONTH, TITLE, START/END, NOTE, H/M) | not translated (in progress) |
+| Calendar holiday names | not translated |
+| 4 of the 10 diary stamps | not translated (in progress) |
+| Money book 万 / 億 units and the carry-over row | not translated |
+| A little colour speckle on some repainted help pages | idk how to fix those... |
+| HELP tutorial images (from 007 to 025...) | not translated (in progress) |
+| ... and probably more (especially all of the Wireless DS Connection dialogue) | _still gotta figure it out_ |
 
 ## help review the English ! ꩜
 
