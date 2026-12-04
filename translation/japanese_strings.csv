@@ -11635,8 +11635,8 @@ that day!",translated,11+7+10,relocated bubble; max 12 cells per line
 speech bubble,arm9:0x08FA6C,"月の
 おこづかいは
 こんな感じでした"," month:
-pocket money
-at a glance!",translated,2+6+8,relocated bubble; max 12 cells per line
+see all your
+savings!",translated,2+6+8,relocated bubble; max 12 cells per line
 speech bubble,arm9:0x08FB40,"はじめて
 おこづかいちょうを
 つかうのね","First time
@@ -12069,7 +12069,7 @@ friend data?",translated,5+10,relocated bubble; max 12 cells per line
 speech bubble,arm9:0x0940B8,%sだよ！, is here!,translated,5,relocated bubble; max 12 cells per line
 speech bubble,arm9:0x0940C4,"スケジュ－ル%dコ
 あります
-"," plans
+"," event
 ",translated,9+4+0,relocated bubble; max 12 cells per line
 speech bubble,arm9:0x0940E0,"コメント%dコ
 あります

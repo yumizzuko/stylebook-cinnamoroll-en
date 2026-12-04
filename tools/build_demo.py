@@ -482,7 +482,7 @@ BUBBLES = [
     # the month number is printed before this string, so it opens on a space
     (0x1E5A4, 0x8FA6C,
      "月の\nおこづかいは\nこんな感じでした",
-     " month:\npocket money\nat a glance!"),
+     " month:\nsee all your\nsavings!"),
 
     # ---- DIARY section ---------------------------------------------------
     # the corner's own guide, its one-a-day rule, the title prompt and the
@@ -551,7 +551,7 @@ BUBBLES = [
     # Japanese original ended with a newline, which is what separates this
     # message from whatever is printed after it.
     (0x4EDD0, 0x940C4, "スケジュ－ル%dコ\nあります\n",
-     "\x02 plans\n"),
+     "\x02 event\n"),
     # the erase pair: the "done" bubble is the small oval, the question one
     # is the wide balloon, so their lines are 7 and 9 cells
     (0x7376C, 0x9507C, "にっきを\nけしました",
