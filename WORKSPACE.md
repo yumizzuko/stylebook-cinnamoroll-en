@@ -35,7 +35,7 @@ ROM before building.
 | `tools/` | the build and its libraries |
 | `work/` | one-off research/conversion scripts, plus `work/out/` renders |
 | `images_to_translate/` | PNG exports of baked art, painted by hand and read back |
-| `translated images/human modified/` | the finished painted PNGs |
+| `translated images/help and stamps/` | the finished painted PNGs |
 | `sequences/` | extracted text/csv dumps used during the survey |
 | `bugs and errors/` | screenshots of problems found while testing |
 | `stylebook_en_demo.nds` | the current build (same file as `work/out/stylebook_en_demo.nds`) |

@@ -993,7 +993,7 @@ STOP_PILLS = [(4, 15, 2), (5, 11, 1)]
 # of the 184x288 cell, hand-painted at 4x.  Only the row band that held the kana
 # is taken from it - the dots and the signal icon below / beside it are left as
 # the ROM has them, which keeps the cell-by-cell dot animation intact.
-COMMU_PANEL_PNG = os.path.join(ROOT, 'translated images', 'human modified',
+COMMU_PANEL_PNG = os.path.join(ROOT, 'translated images', 'help and stamps',
                                'connecting.png')
 COMMU_PANEL_CELLS = (0, 2, 3, 4, 5, 6, 7, 8, 9)
 COMMU_PANEL_Y0 = 230          # top of the panel crop inside the cell
