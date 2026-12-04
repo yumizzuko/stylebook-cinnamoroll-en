@@ -41,7 +41,9 @@ See [`PATCHING.md`](PATCHING.md) for a slower walkthrough with the GUI option.
 | How-to-play pages (help001–006) | repainted pictures |
 
 Things left in Japanese and known limitations are tracked in
-[`STATUS.md`](STATUS.md).
+[`STATUS.md`](STATUS.md). How the build works internally — the three text
+mechanisms, the data tables, the painting rules and the gotchas — is written up
+in [`WORKSPACE.md`](WORKSPACE.md).
 
 ## Build it yourself
 
