@@ -75,9 +75,14 @@ local step, and it contains retail data.
 
 ## Credits
 
-All translated text and all graphical changes were made by **yamizzuko**. Every
-label, button, banner, stamp, member card and help page whose text is baked into
-the game's images was repainted by hand in **IbisPaint**.
+**yamizzuko** — project lead: text hunting, testing in melonDS, translation
+decisions, and every graphical change. Each label, button, banner, stamp, member
+card and help page whose text is baked into the game's images was repainted by
+hand in **IbisPaint**.
+
+**Buffy, the Codebuff AI agent** — everything else: the reverse engineering, all
+of the code, the English text, the build and this documentation, written with
+free tools available online.
 
 The build stands on other people's work — ndspy, Pillow, xdelta3, dsd, Capstone,
 Python, melonDS and IbisPaint are credited with their authors and licenses in

@@ -2,16 +2,31 @@
 
 ## Project
 
-**yamizzuko** — project lead, translation and art.
+**yamizzuko** — project lead.
 
-* Wrote and edited **all translated text** in this project: the diary/comment
-  corpus (1,568 entries), menus, intro dialogue, schedule, shop, profiles,
-  member card and help pages.
-* Made **all graphical changes**: every label, button, banner, stamp, member
-  card and how-to-play page whose text is baked into the game's image data was
+* **Text hunting**: finding where the game keeps each piece of Japanese text.
+* **All graphical changes**: every label, button, banner, stamp, member card
+  and how-to-play page whose text is baked into the game's image data was
   repainted by hand in **IbisPaint**. The build only writes those finished PNGs
   back into the ROM's tiles; it does not redraw them.
-* Built, tested and packaged the translation.
+* **Testing**: playing the patched ROM in melonDS and reporting what still
+  looked wrong, which is what drove most of the fixes.
+* Translation decisions and review.
+
+**Buffy (the Codebuff AI agent)** — everything else.
+
+* Reverse engineering the ROM: ARM9 disassembly, pointer tables, tile and
+  sprite formats, the text converter.
+* All of the code: the build, the asset importers, the relocation arena and
+  every helper script in `tools/` and `work/`.
+* Writing the English text (the 1,568 diary entries, menus, intro, schedule,
+  shop, profiles and help bubbles), and encoding/relocating it to fit the
+  game's font and fixed slots.
+* Building, verifying and packaging the translation, and writing this
+documentation.
+
+This was done with free software freely available online — ndspy, Pillow,
+xdelta3, dsd, Capstone, Python and melonDS; they are credited below.
 
 ## Tools and libraries
 
