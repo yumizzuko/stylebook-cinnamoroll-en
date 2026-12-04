@@ -5,13 +5,21 @@
 * comment/diary corpus - 1,568 entries
 * intro, title, menus, tools, connection screens
 * profiles: name entry, zodiac, blood type, favourites, birthday picker
-* schedule: month view, day view, editor, all bubbles
-* shop: item names, descriptions, prices, buy dialog, points messages, gift bags
+* schedule: all bubbles and the date format lines (the on-screen field labels are still art - see the limitations)
+* shop: item names, descriptions, buy dialog, points messages, gift bags
 * member card: smile points, all eleven rank names
 * how-to-play pages help001a-006b (repainted art)
 
 ## Known limitations
 
+* **Schedule field labels.** The day view and the entry editor keep their
+  labels (TIME, DETAILS, TODAY, CALENDAR, BIRTHDAY, DIARY, DAY/WEEK/MONTH,
+  TITLE, START, END, NOTE, H/M) in the tile art. Exports ready to paint are in
+  `images_to_translate/schedule/`, but no painted PNG is imported by the build
+  yet, so those labels stay Japanese.
+* **Money book units.** `%d万` and `%d億` are format strings the code reads in
+  place and they still print Japanese units; the carry-over row (`くりこしきん`)
+  is untranslated for the same reason.
 * **Schedule header numbers.** The month view prints `12` and the day view `12/4`
   above the bubble on their own line. That number comes from a formatter inside
   the ARM9 code rather than a translatable string, so it stays. The bubble text
