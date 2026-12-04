@@ -8,7 +8,7 @@ You need two things: the Japanese ROM you own, and `xdelta3`.
 |---|---|
 | file name | `Style Book - Cinnamoroll (Japan).nds` |
 | size | 16,777,216 bytes |
-| sha1 | `cdba10b5240ea71e381ee635ee8f5724eab62210` |
+| sha1 | `0d6303819b4ce160fc4a2f608f89bd2ae4d4faa8` |
 
 On Windows, `certutil -hashfile "Style Book - Cinnamoroll (Japan).nds" SHA1` prints
 the hash. Any other hash means a trimmed, bad dump or a different region, and the

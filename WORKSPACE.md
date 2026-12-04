@@ -8,7 +8,7 @@ Everything here was produced from the untouched retail ROM:
 ```
 Style Book - Cinnamoroll (Japan).nds
 size  16,777,216 bytes
-sha1  cdba10b5240ea71e381ee635ee8f5724eab62210
+sha1  0d6303819b4ce160fc4a2f608f89bd2ae4d4faa8
 code  ABSJ   title "STYLEBOOK-CN"   maker B2
 ```
 
@@ -194,6 +194,21 @@ xdelta3 -f -d -s "Style Book - Cinnamoroll (Japan).nds" \
 
 The patch is ~147 KB even though 15 M bytes differ: the build re-packs the
 filesystem, so most of the difference is content that moved rather than changed.
+
+## Verifying a release
+
+`python work/verify_release.py` checks the patch before it is published:
+
+* hashes the clean ROM and the build against the values in this file;
+* decodes `stylebook_en.xdelta` and requires the result to be the build;
+* applies the patch to a deliberately corrupted source and requires xdelta3 to
+  refuse it;
+* compares both ROMs file by file: same 1,155 names, same size for every file,
+  and only the 93 translated game files differ.
+
+A patch is a VCDIFF binary diff, so it cannot add a file, a save or an appended
+blob: the decoded target is the build, byte for byte. The script prints
+`RESULT: OK` only when all of that holds.
 
 ## Facts worth not rediscovering
 

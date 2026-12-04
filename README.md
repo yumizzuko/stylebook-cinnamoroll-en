@@ -15,7 +15,7 @@ stylebook_en.xdelta      xdelta3 patch (147 KB)
 1. Get the Japanese ROM:
    - name: `Style Book - Cinnamoroll (Japan).nds`
    - size: `16,777,216` bytes
-   - sha1: `cdba10b5240ea71e381ee635ee8f5724eab62210`
+   - sha1: `0d6303819b4ce160fc4a2f608f89bd2ae4d4faa8`
    - ROM code `ABSJ`, title `STYLEBOOK-CN`, maker `B2`
 2. Install `xdelta3` (Windows builds: <https://github.com/jmacd/xdelta-gpl/releases>).
 3. Apply the patch:
