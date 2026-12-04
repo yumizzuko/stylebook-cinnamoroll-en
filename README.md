@@ -15,8 +15,13 @@ stylebook_en.xdelta      xdelta3 patch (147 KB)
 1. Get the Japanese ROM:
    - name: `Style Book - Cinnamoroll (Japan).nds`
    - size: `16,777,216` bytes
+   - format: **decrypted**
    - sha1: `0d6303819b4ce160fc4a2f608f89bd2ae4d4faa8`
    - ROM code `ABSJ`, title `STYLEBOOK-CN`, maker `B2`
+
+   The No-Intro set lists this game twice. Use the **decrypted** dump above.
+   The encrypted dump (`1e01a6e3171625daa3c21afac4780cabfc3892af`) is a different
+   file and the patch will refuse it.
 2. Apply the patch. Easiest is **Delta Patcher**, a free GUI with xdelta3 built
    in (<https://github.com/marco-calautti/DeltaPatcher/releases>): pick the ROM
    as *Original file*, `stylebook_en.xdelta` as *XDelta patch*, choose an output
