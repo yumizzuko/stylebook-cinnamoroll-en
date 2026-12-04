@@ -1,5 +1,3 @@
-૮₍ ˃ ⤙ ˂ ₎ა⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
-
 # 🪽 Style Book - Cinnamoroll / スタイルブック ～シナモロール～ — English fan translation 🪽
 
 an English translation of **Style Book - Cinnamoroll** - a Japanese-only release now available for all in English, delivered as an
