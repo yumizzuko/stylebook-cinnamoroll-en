@@ -41,7 +41,7 @@ see [`PATCHING.md`](PATCHING.md) for a slower walkthrough with the GUI option �
 
 | Area | State |
 |---|---|
-| DIARY / FRIEND messages — all 1,568 entries (still have to figure out why they don't show properly on screen tho...) | translated but don't show up in-game :/ |
+| DIARY / FRIEND messages — all 1,568 entries | translated |
 | INTRO, title screen, main menus and toolbar (MENU and SEARCH) | translated |
 | PROFILES: field labels, zodiac, blood type, favourites | translated |
 | SCHEDULE bubbles and date lines | translated |
