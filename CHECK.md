@@ -4,8 +4,9 @@
 checks two places: the files that git tracks now, and every commit that your
 branches and tags can reach. It stops on:
 
-- **private paths** — a folder from someone's computer, such as a user folder
-  or a home folder path
+- **private paths** — a folder from someone's computer, such as a user folder,
+  a home folder, or a folder on a local disk drive (Windows drive paths are
+  checked too; normal web URLs and Windows system folders are not flagged)
 - **email addresses** — any address except GitHub noreply addresses, the
   Codebuff/Freebuff bot address, and the reserved `example.com`, `example.org`
   and `example.net` domains

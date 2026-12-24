@@ -3,7 +3,7 @@
 
 Checks the files tracked by git and every commit reachable from any branch
 or tag for:
-  - private paths (user folders from a computer)
+  - private paths (user folders, home folders and local drive folder paths)
   - email addresses (GitHub, Codebuff/Freebuff and example.* addresses are allowed)
   - keys and tokens (private key blocks, secret files, GitHub/AWS tokens)
   - game files (ROMs, saves and emulator state)
@@ -27,12 +27,21 @@ ALLOWED_EMAILS = ("noreply@github.com",)
 ALLOWED_EMAIL_DOMAINS = ("github.com", "codebuff.com", "freebuff.com",
                          "example.com", "example.org", "example.net")
 
+DRIVE_PATH_RE = re.compile(
+    r"(?<![A-Za-z0-9_])[A-Za-z]:[\\/]+"
+    r"(?!(?:Windows(?:\.old)?|Program Files(?: \(x86\))?|ProgramData|Recovery|PerfLogs|"
+    r"MSOCache|\$Recycle\.Bin|System Volume Information|Users)(?![A-Za-z0-9_]))"
+    r"[^\s\"'<>|]+",
+    re.IGNORECASE,
+)
+
 TEXT_RULES = [
     ("email address", EMAIL_RE),
     ("private path", re.compile(r"[A-Za-z]:[\\/]+Users[\\/]+", re.IGNORECASE)),
     ("private path", re.compile(r"(?<![\w.])/[cC]/Users/")),
     ("private path", re.compile(r"(?<![\w.])/(?:home|Users)/[A-Za-z0-9._-]+")),
     ("private path", re.compile(r"AppData[\\/](?:Local|Roaming)[\\/]")),
+    ("private path", DRIVE_PATH_RE),
     ("private key", re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----")),
     ("token", re.compile(r"\b(?:gh[pousr]|github_pat)_[A-Za-z0-9_]{20,}")),
     ("token", re.compile(r"\bAKIA[0-9A-Z]{16}\b")),
