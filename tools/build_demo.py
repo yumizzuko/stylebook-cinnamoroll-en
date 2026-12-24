@@ -2589,6 +2589,7 @@ def save_render(sprite, cell, prefix, tag):
     im = sprite.image(idx)
     bg = Image.new('RGBA', im.size, (255, 255, 255, 255))
     bg.alpha_composite(im)
+    os.makedirs(os.path.dirname(prefix), exist_ok=True)
     bg.resize((w * 4, h * 4), Image.NEAREST).save(f"{prefix}_{cell}_{tag}.png")
 
 

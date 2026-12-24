@@ -33,3 +33,8 @@ __pycache__/
 # Editors / OS
 .DS_Store
 Thumbs.db
+
+# Debug renders written by the build; regenerated on demand
+/work/strings_report/*
+!/work/strings_report/filelist.txt
+!/work/strings_report/locations.md
