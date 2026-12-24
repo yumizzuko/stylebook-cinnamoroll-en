@@ -26,6 +26,8 @@ python tools/check_private.py
 Run it **before every push**. In GitHub Desktop, run it just before you press
 **Push origin**. If you add new commits, run it again.
 
+The same check also runs automatically in GitHub Actions on pushes and pull requests.
+
 - When the repository is clean, it prints `OK: no private data found. Safe to push.` and exits with code 0.
 - When it finds something, it prints `PROBLEMS FOUND` and lists the file, the commit (for history), the line and the reason. **Do not push.** Fix the file, or remove the data from history (ask for help before rewriting history), then run the check again.
 - It needs Python 3 and git. It uses only the Python standard library, so there is nothing to install.
