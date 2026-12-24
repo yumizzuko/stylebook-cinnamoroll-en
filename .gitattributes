@@ -1,0 +1,2 @@
+# hook scripts must keep LF line endings on every system
+.githooks/pre-push text eol=lf

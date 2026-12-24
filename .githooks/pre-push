@@ -1,0 +1,17 @@
+#!/bin/sh
+# Privacy check before every push. See CHECK.md.
+# Install once per clone:  git config core.hooksPath .githooks
+
+py=""
+for c in python python3 py; do
+    if command -v "$c" >/dev/null 2>&1; then
+        py="$c"
+        break
+    fi
+done
+if [ -z "$py" ]; then
+    echo "privacy check: Python 3 was not found, so the push is stopped." >&2
+    echo "Install Python 3, or push once without the hook: git push --no-verify" >&2
+    exit 1
+fi
+exec "$py" tools/check_private.py
