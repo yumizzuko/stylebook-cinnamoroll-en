@@ -135,6 +135,9 @@ what each tool does:
 `extracted/` (the unpacked ROM) is not in the repository — regenerating it is a
 local step, and it contains retail data.
 
+Before you push a change to GitHub, run the privacy check:
+`python tools/check_private.py` — see [CHECK.md](CHECK.md).
+
 ## where the translation comes from ꩜
 
 the Japanese was read straight out of the game — the Shift-JIS strings in ARM9,
